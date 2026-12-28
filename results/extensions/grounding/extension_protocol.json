@@ -1,0 +1,13 @@
+{
+  "phase": "exploratory_extension_existing_benchmark",
+  "script_sha256": "ee5b3a17b584e675cd1201b6024006cf6bc98f58fd34aba90f0bc157eea0f121",
+  "answer_config_sha256": "8b2e077ff194ef5b5e7ff8e0a7a33b9654c0749fe78d3861c6408d9ef625f181",
+  "visual_config_sha256": "f7d75504633d9c6d851f949699b7d6ac73d135360ad0fc08df14775774a3cf90",
+  "rrf_k": 60,
+  "candidate_depth": 20,
+  "top_k": 3,
+  "global_visual": "MaxSim over all 239 pages; use top 20 for RRF",
+  "component_scope": "exact explicit query part number; absent component yields deterministic rejection",
+  "region_selector": "caption-token overlap plus figure number, layout crop, at most one image crop; no gold inputs",
+  "warning": "existing dev/eval results examined; not new held-out evidence"
+}

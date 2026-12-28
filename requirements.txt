@@ -1,0 +1,14 @@
+torch
+sentence-transformers
+faiss-cpu
+rank-bm25
+PyMuPDF
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+Pillow
+PyYAML
+tqdm
+pytest

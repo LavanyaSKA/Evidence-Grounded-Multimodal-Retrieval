@@ -1,0 +1,5 @@
+config,split,category,question_count,recall_at_1,recall_at_3,recall_at_5,recall_at_10,recall_at_20,mrr_at_10,mean_latency_ms
+D_multimodal,eval,overall,30,0.5666666666666667,0.7,0.9,0.9333333333333333,0.9333333333333333,0.6705555555555556,110.99112366663728
+D_multimodal,eval,text,10,0.7,0.8,0.9,1,1,0.7916666666666666,119.59778759999153
+D_multimodal,eval,table,10,0.3,0.4,0.9,0.9,0.9,0.4533333333333333,91.480965799974
+D_multimodal,eval,diagram,10,0.7,0.9,0.9,0.9,0.9,0.7666666666666666,121.89461759994629

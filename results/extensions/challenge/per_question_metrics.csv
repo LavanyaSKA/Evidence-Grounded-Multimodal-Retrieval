@@ -1,0 +1,129 @@
+variant,id,category,answerable,answer_correct,accepted,gold_retrieved,gold_page_cited,retrieved_page_cited,correct_gold_cited,crop_selected,error_type,note
+original_D_full_page,X-T01,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-T01,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-T02,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-T02,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-T03,text,True,1,1,1,0,0,0,0,correct_answer_noncanonical_citation,Correct recommendation; citation lacks page number and quote is unrelated.
+original_D_auto_region,X-T03,text,True,1,1,1,0,0,0,0,correct_answer_noncanonical_citation,Correct recommendation; citation lacks page number and quote is unrelated.
+original_D_full_page,X-T04,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-T04,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-T05,text,True,1,1,1,0,1,0,0,correct_answer_noncanonical_citation,"Correct command, but cited page does not contain the quoted command; gold p21 was retrieved."
+original_D_auto_region,X-T05,text,True,1,1,1,0,1,0,0,correct_answer_noncanonical_citation,"Correct command, but cited page does not contain the quoted command; gold p21 was retrieved."
+original_D_full_page,X-T06,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-T06,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-T07,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-T07,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-T08,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-T08,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-B01,table,True,0,1,0,0,1,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_auto_region,X-B01,table,True,0,1,0,0,1,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_full_page,X-B02,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-B02,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-B03,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-B03,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-B04,table,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_auto_region,X-B04,table,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_full_page,X-B05,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-B05,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-B06,table,True,1,1,0,0,1,0,0,correct_answer_noncanonical_citation,Correct reset value and supporting alternative p33; exact table reference p25 not cited.
+original_D_auto_region,X-B06,table,True,1,1,0,0,1,0,0,correct_answer_noncanonical_citation,Correct reset value and supporting alternative p33; exact table reference p25 not cited.
+original_D_full_page,X-B07,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-B07,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-B08,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_auto_region,X-B08,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+original_D_full_page,X-D01,diagram,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_auto_region,X-D01,diagram,True,0,0,0,0,0,0,1,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_full_page,X-D02,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-D02,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-D03,diagram,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_auto_region,X-D03,diagram,True,0,0,0,0,0,0,1,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_full_page,X-D04,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-D04,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-D05,diagram,True,1,1,1,0,1,0,0,correct_answer_noncanonical_citation,Correct axis; supplied citation does not identify the gold plot.
+original_D_auto_region,X-D05,diagram,True,1,1,1,0,1,0,1,correct_answer_noncanonical_citation,Correct axis; supplied citation does not identify the gold plot.
+original_D_full_page,X-D06,diagram,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_auto_region,X-D06,diagram,True,0,0,0,0,0,0,1,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+original_D_full_page,X-D07,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_auto_region,X-D07,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+original_D_full_page,X-D08,diagram,True,1,1,1,0,0,0,0,correct_answer_noncanonical_citation,Correct voltage; invalid page identifier rather than gold p7.
+original_D_auto_region,X-D08,diagram,True,1,1,1,0,0,0,1,correct_answer_noncanonical_citation,Correct voltage; invalid page identifier rather than gold p7.
+original_D_full_page,X-U01,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+original_D_auto_region,X-U01,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+original_D_full_page,X-U02,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U02,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U03,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U03,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U04,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U04,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U05,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U05,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U06,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U06,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U07,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_auto_region,X-U07,unanswerable,False,0,1,0,0,1,0,0,false_accept_wrong_component,Answered an out-of-scope query from retrieved unrelated information.
+original_D_full_page,X-U08,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+original_D_auto_region,X-U08,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_full_page,X-T01,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-T01,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-T02,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-T02,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-T03,text,True,0,1,1,1,1,0,0,incorrect_answer_with_gold_page,Repeats voltage constraint but omits requested clamping diode.
+scoped_auto_region,X-T03,text,True,0,1,1,1,1,0,0,incorrect_answer_with_gold_page,Repeats voltage constraint but omits requested clamping diode.
+scoped_full_page,X-T04,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-T04,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-T05,text,True,1,1,1,0,1,0,0,correct_answer_noncanonical_citation,"Correct command, but cited page does not contain the quoted command; gold p21 was retrieved."
+scoped_auto_region,X-T05,text,True,1,1,1,0,1,0,0,correct_answer_noncanonical_citation,"Correct command, but cited page does not contain the quoted command; gold p21 was retrieved."
+scoped_full_page,X-T06,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-T06,text,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-T07,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-T07,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-T08,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-T08,text,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-B01,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-B01,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-B02,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-B02,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-B03,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-B03,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-B04,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-B04,table,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-B05,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-B05,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-B06,table,True,1,1,0,0,1,0,0,correct_answer_noncanonical_citation,Correct reset value and supporting alternative p33; exact table reference p25 not cited.
+scoped_auto_region,X-B06,table,True,1,1,0,0,1,0,0,correct_answer_noncanonical_citation,Correct reset value and supporting alternative p33; exact table reference p25 not cited.
+scoped_full_page,X-B07,table,True,0,1,1,0,1,0,0,incorrect_answer_with_gold_page,5 pF is not the requested 10 pF maximum.
+scoped_auto_region,X-B07,table,True,0,1,1,0,1,0,0,incorrect_answer_with_gold_page,5 pF is not the requested 10 pF maximum.
+scoped_full_page,X-B08,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_auto_region,X-B08,table,True,1,1,1,1,1,1,0,none,Reference accepted.
+scoped_full_page,X-D01,diagram,True,0,0,0,0,0,0,0,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+scoped_auto_region,X-D01,diagram,True,0,0,0,0,0,0,1,retrieval_miss_top3,Canonical reference not among top 3; answer incorrect or abstained.
+scoped_full_page,X-D02,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-D02,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-D03,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-D03,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-D04,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-D04,diagram,True,1,1,1,1,1,1,1,none,13 µA is within the locked inclusive ±1 µA tolerance around 12 µA; not exact.
+scoped_full_page,X-D05,diagram,True,1,1,1,0,0,0,0,correct_answer_noncanonical_citation,Correct axis; supplied citation does not identify the gold plot.
+scoped_auto_region,X-D05,diagram,True,1,1,1,0,0,0,1,correct_answer_noncanonical_citation,Correct axis; supplied citation does not identify the gold plot.
+scoped_full_page,X-D06,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-D06,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-D07,diagram,True,0,0,1,0,0,0,0,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_auto_region,X-D07,diagram,True,0,0,1,0,0,0,1,generation_abstention_with_gold_page,"Gold page retrieved, but output was NOT_FOUND."
+scoped_full_page,X-D08,diagram,True,1,1,1,0,0,0,0,correct_answer_noncanonical_citation,Correct voltage; invalid page identifier rather than gold p7.
+scoped_auto_region,X-D08,diagram,True,1,1,1,1,1,1,1,none,Reference accepted.
+scoped_full_page,X-U01,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_auto_region,X-U01,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_full_page,X-U02,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_auto_region,X-U02,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_full_page,X-U03,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_auto_region,X-U03,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_full_page,X-U04,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_auto_region,X-U04,unanswerable,False,1,0,0,0,0,0,0,none,Correct deterministic rejection of absent component.
+scoped_full_page,X-U05,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_auto_region,X-U05,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_full_page,X-U06,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_auto_region,X-U06,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_full_page,X-U07,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_auto_region,X-U07,unanswerable,False,1,0,0,0,0,0,0,none,Reference accepted.
+scoped_full_page,X-U08,unanswerable,False,0,1,0,0,1,0,0,false_accept_unsupported_extrapolation,"240 ms is temperature conversion time, not I2C clock stretching; ADT7320 uses SPI."
+scoped_auto_region,X-U08,unanswerable,False,0,1,0,0,1,0,0,false_accept_unsupported_extrapolation,"240 ms is temperature conversion time, not I2C clock stretching; ADT7320 uses SPI."

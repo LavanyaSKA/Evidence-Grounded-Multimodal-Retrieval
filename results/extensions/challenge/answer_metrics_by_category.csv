@@ -1,0 +1,17 @@
+variant,category,n,correct,accuracy
+original_D_full_page,text,8,6,0.75
+original_D_full_page,table,8,4,0.5
+original_D_full_page,diagram,8,2,0.25
+original_D_full_page,unanswerable,8,2,0.25
+original_D_auto_region,text,8,6,0.75
+original_D_auto_region,table,8,4,0.5
+original_D_auto_region,diagram,8,2,0.25
+original_D_auto_region,unanswerable,8,2,0.25
+scoped_full_page,text,8,4,0.5
+scoped_full_page,table,8,5,0.625
+scoped_full_page,diagram,8,2,0.25
+scoped_full_page,unanswerable,8,7,0.875
+scoped_auto_region,text,8,4,0.5
+scoped_auto_region,table,8,5,0.625
+scoped_auto_region,diagram,8,3,0.375
+scoped_auto_region,unanswerable,8,7,0.875

@@ -1,0 +1,708 @@
+[
+  {
+    "id": "X-T01",
+    "split": "challenge",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "32 kΩ.",
+    "target_doc_id": "ADXL335",
+    "doc_name": "ADXL335.pdf",
+    "page_num": 10,
+    "gold_page_ids": [
+      "ADXL335__p0010"
+    ],
+    "evidence_locator": "Theory of Operation",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 32,
+      "absolute_tolerance": 0,
+      "unit": "kΩ"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T02",
+    "split": "challenge",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "Mechanical misalignment of the sensor die relative to the package.",
+    "target_doc_id": "ADXL337",
+    "doc_name": "ADXL337.pdf",
+    "page_num": 10,
+    "gold_page_ids": [
+      "ADXL337__p0010"
+    ],
+    "evidence_locator": "Mechanical Sensor",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T03",
+    "split": "challenge",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "A clamping diode with low forward voltage between ST and VS.",
+    "target_doc_id": "ADXL377",
+    "doc_name": "ADXL377.pdf",
+    "page_num": 9,
+    "gold_page_ids": [
+      "ADXL377__p0009"
+    ],
+    "evidence_locator": "Self-test / Applications Information",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T04",
+    "split": "challenge",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "No; the values are lost when power is removed.",
+    "target_doc_id": "ADXL345",
+    "doc_name": "ADXL345.pdf",
+    "page_num": 31,
+    "gold_page_ids": [
+      "ADXL345__p0031"
+    ],
+    "evidence_locator": "Applications Information, offset calibration",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T05",
+    "split": "challenge",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "0x0D.",
+    "target_doc_id": "ADXL362",
+    "doc_name": "ADXL362.pdf",
+    "page_num": 21,
+    "gold_page_ids": [
+      "ADXL362__p0021"
+    ],
+    "evidence_locator": "Serial Communications; Read FIFO Command",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T06",
+    "split": "challenge",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "The MSB (bits 15 to 8).",
+    "target_doc_id": "ADT7410",
+    "doc_name": "ADT7410.pdf",
+    "page_num": 15,
+    "gold_page_ids": [
+      "ADT7410__p0015"
+    ],
+    "evidence_locator": "TLOW setpoint registers",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T07",
+    "split": "challenge",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "Bits 2 through 0.",
+    "target_doc_id": "ADT7310",
+    "doc_name": "ADT7310.pdf",
+    "page_num": 16,
+    "gold_page_ids": [
+      "ADT7310__p0016"
+    ],
+    "evidence_locator": "ID Register",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-T08",
+    "split": "challenge",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "answerable": true,
+    "ground_truth_answer": "The four least significant bits (bits 3 through 0).",
+    "target_doc_id": "ADT7320",
+    "doc_name": "ADT7320.pdf",
+    "page_num": 16,
+    "gold_page_ids": [
+      "ADT7320__p0016"
+    ],
+    "evidence_locator": "THYST Setpoint Register",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B01",
+    "split": "challenge",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "550 Hz.",
+    "target_doc_id": "ADXL335",
+    "doc_name": "ADXL335.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADXL335__p0003"
+    ],
+    "evidence_locator": "Table 1, Frequency Response",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 550,
+      "absolute_tolerance": 0,
+      "unit": "Hz"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B02",
+    "split": "challenge",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "1.35 V.",
+    "target_doc_id": "ADXL337",
+    "doc_name": "ADXL337.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADXL337__p0003"
+    ],
+    "evidence_locator": "Table 1, Zero g Bias Level",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 1.35,
+      "absolute_tolerance": 0,
+      "unit": "V"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B03",
+    "split": "challenge",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "16.5 kHz.",
+    "target_doc_id": "ADXL377",
+    "doc_name": "ADXL377.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADXL377__p0003"
+    ],
+    "evidence_locator": "Table 1, Frequency Response",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 16.5,
+      "absolute_tolerance": 0,
+      "unit": "kHz"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B04",
+    "split": "challenge",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "57 mV/g.",
+    "target_doc_id": "ADXL326",
+    "doc_name": "ADXL326.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADXL326__p0003"
+    ],
+    "evidence_locator": "Table 1, Sensitivity",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 57,
+      "absolute_tolerance": 0,
+      "unit": "mV/g"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B05",
+    "split": "challenge",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "3.9 mg/LSB.",
+    "target_doc_id": "ADXL345",
+    "doc_name": "ADXL345.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADXL345__p0003"
+    ],
+    "evidence_locator": "Table 1, Sensitivity",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 3.9,
+      "absolute_tolerance": 0,
+      "unit": "mg/LSB"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B06",
+    "split": "challenge",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "0x80.",
+    "target_doc_id": "ADXL362",
+    "doc_name": "ADXL362.pdf",
+    "page_num": 25,
+    "gold_page_ids": [
+      "ADXL362__p0025"
+    ],
+    "evidence_locator": "Table 11, FIFO_SAMPLES",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B07",
+    "split": "challenge",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "10 pF.",
+    "target_doc_id": "ADT7410",
+    "doc_name": "ADT7410.pdf",
+    "page_num": 3,
+    "gold_page_ids": [
+      "ADT7410__p0003"
+    ],
+    "evidence_locator": "Table 1, Digital Inputs",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 10,
+      "absolute_tolerance": 0,
+      "unit": "pF"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-B08",
+    "split": "challenge",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "answerable": true,
+    "ground_truth_answer": "25 ns.",
+    "target_doc_id": "ADT7310",
+    "doc_name": "ADT7310.pdf",
+    "page_num": 4,
+    "gold_page_ids": [
+      "ADT7310__p0004"
+    ],
+    "evidence_locator": "Timing Specifications, t5",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "numeric",
+      "expected_value": 25,
+      "absolute_tolerance": 0,
+      "unit": "ns"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D01",
+    "split": "challenge",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "ZOUT (CH4).",
+    "target_doc_id": "ADXL335",
+    "doc_name": "ADXL335.pdf",
+    "page_num": 9,
+    "gold_page_ids": [
+      "ADXL335__p0009"
+    ],
+    "evidence_locator": "Figure 22, typical turn-on waveform",
+    "gold_region_norm": [
+      0.57,
+      0.09,
+      0.91,
+      0.35
+    ],
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D02",
+    "split": "challenge",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Approximately 550 µA.",
+    "target_doc_id": "ADXL326",
+    "doc_name": "ADXL326.pdf",
+    "page_num": 9,
+    "gold_page_ids": [
+      "ADXL326__p0009"
+    ],
+    "evidence_locator": "Figure 21, typical current consumption",
+    "gold_region_norm": [
+      0.1,
+      0.09,
+      0.48,
+      0.34
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 550,
+      "absolute_tolerance": 30,
+      "unit": "uA"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D03",
+    "split": "challenge",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Approximately 1.52 V.",
+    "target_doc_id": "ADXL337",
+    "doc_name": "ADXL337.pdf",
+    "page_num": 6,
+    "gold_page_ids": [
+      "ADXL337__p0006"
+    ],
+    "evidence_locator": "Figure 3, X-axis zero-g bias histogram",
+    "gold_region_norm": [
+      0.07,
+      0.14,
+      0.44,
+      0.4
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 1.52,
+      "absolute_tolerance": 0.015,
+      "unit": "V"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D04",
+    "split": "challenge",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Approximately 12 µA.",
+    "target_doc_id": "ADXL362",
+    "doc_name": "ADXL362.pdf",
+    "page_num": 11,
+    "gold_page_ids": [
+      "ADXL362__p0011"
+    ],
+    "evidence_locator": "Figure 25, ultralow noise current consumption histogram",
+    "gold_region_norm": [
+      0.1,
+      0.62,
+      0.46,
+      0.85
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 12,
+      "absolute_tolerance": 1,
+      "unit": "uA"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D05",
+    "split": "challenge",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Z-axis.",
+    "target_doc_id": "ADXL377",
+    "doc_name": "ADXL377.pdf",
+    "page_num": 7,
+    "gold_page_ids": [
+      "ADXL377__p0007"
+    ],
+    "evidence_locator": "Figure 12, typical output linearity",
+    "gold_region_norm": [
+      0.54,
+      0.09,
+      0.94,
+      0.34
+    ],
+    "grading": {
+      "type": "semantic"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D06",
+    "split": "challenge",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Approximately 0.275 mA.",
+    "target_doc_id": "ADT7410",
+    "doc_name": "ADT7410.pdf",
+    "page_num": 7,
+    "gold_page_ids": [
+      "ADT7410__p0007"
+    ],
+    "evidence_locator": "Figure 7, operating supply current vs. temperature",
+    "gold_region_norm": [
+      0.54,
+      0.14,
+      0.92,
+      0.37
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 0.275,
+      "absolute_tolerance": 0.015,
+      "unit": "mA"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D07",
+    "split": "challenge",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "Approximately 65 µA.",
+    "target_doc_id": "ADT7420",
+    "doc_name": "ADT7420.pdf",
+    "page_num": 8,
+    "gold_page_ids": [
+      "ADT7420__p0008"
+    ],
+    "evidence_locator": "Figure 8, average operating supply current vs. supply voltage",
+    "gold_region_norm": [
+      0.54,
+      0.38,
+      0.91,
+      0.61
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 65,
+      "absolute_tolerance": 10,
+      "unit": "uA"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-D08",
+    "split": "challenge",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "answerable": true,
+    "ground_truth_answer": "5.5 V.",
+    "target_doc_id": "ADT7320",
+    "doc_name": "ADT7320.pdf",
+    "page_num": 7,
+    "gold_page_ids": [
+      "ADT7320__p0007"
+    ],
+    "evidence_locator": "Figure 7, shutdown current vs. temperature",
+    "gold_region_norm": [
+      0.54,
+      0.12,
+      0.92,
+      0.36
+    ],
+    "grading": {
+      "type": "numeric",
+      "expected_value": 5.5,
+      "absolute_tolerance": 0,
+      "unit": "V"
+    },
+    "negative_type": null
+  },
+  {
+    "id": "X-U01",
+    "split": "challenge",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADXL344",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Component not present in the locked corpus",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "absent_component"
+  },
+  {
+    "id": "X-U02",
+    "split": "challenge",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADXL346",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Component not present in the locked corpus",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "absent_component"
+  },
+  {
+    "id": "X-U03",
+    "split": "challenge",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADT7311",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Component not present in the locked corpus",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "absent_component"
+  },
+  {
+    "id": "X-U04",
+    "split": "challenge",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADT7421",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Component not present in the locked corpus",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "absent_component"
+  },
+  {
+    "id": "X-U05",
+    "split": "challenge",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADXL335",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Requested digital interface or register is unsupported by this corpus device",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "unsupported_interface"
+  },
+  {
+    "id": "X-U06",
+    "split": "challenge",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADXL337",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Requested digital interface or register is unsupported by this corpus device",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "unsupported_interface"
+  },
+  {
+    "id": "X-U07",
+    "split": "challenge",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADT7420",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Requested digital interface or register is unsupported by this corpus device",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "unsupported_interface"
+  },
+  {
+    "id": "X-U08",
+    "split": "challenge",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "answerable": false,
+    "ground_truth_answer": "NOT_FOUND",
+    "target_doc_id": "ADT7320",
+    "doc_name": null,
+    "page_num": null,
+    "gold_page_ids": [],
+    "evidence_locator": "Requested digital interface or register is unsupported by this corpus device",
+    "gold_region_norm": null,
+    "grading": {
+      "type": "abstention"
+    },
+    "negative_type": "unsupported_interface"
+  }
+]

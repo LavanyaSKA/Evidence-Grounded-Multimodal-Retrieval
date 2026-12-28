@@ -1,0 +1,3524 @@
+[
+  {
+    "split": "challenge",
+    "id": "X-T01",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL335__p0010",
+      "ADXL377__p0008",
+      "ADXL337__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "32 kΩ",
+    "page_id": "ADXL335__p0010",
+    "evidence_quote": "The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.49,
+      0.22,
+      0.99,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"32 kΩ\",\n  \"page_id\": \"ADXL335__p0010\",\n  \"evidence_quote\": \"The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.49, 0.22, 0.99, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T01",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL335__p0010",
+      "ADXL377__p0008",
+      "ADXL337__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "32 kΩ",
+    "page_id": "ADXL335__p0010",
+    "evidence_quote": "The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.49,
+      0.22,
+      0.99,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"32 kΩ\",\n  \"page_id\": \"ADXL335__p0010\",\n  \"evidence_quote\": \"The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.49, 0.22, 0.99, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T02",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL337__p0010",
+      "ADXL335__p0010",
+      "ADXL377__p0008"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Mechanical misalignment of the sensor die to the package.",
+    "page_id": "ADXL337__p0010",
+    "evidence_quote": "Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.49,
+      0.25,
+      0.99,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Mechanical misalignment of the sensor die to the package.\",\n  \"page_id\": \"ADXL337__p0010\",\n  \"evidence_quote\": \"Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.49, 0.25, 0.99, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T02",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL337__p0010",
+      "ADXL335__p0010",
+      "ADXL377__p0008"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Mechanical misalignment of the sensor die to the package.",
+    "page_id": "ADXL337__p0010",
+    "evidence_quote": "Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.49,
+      0.25,
+      0.99,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Mechanical misalignment of the sensor die to the package.\",\n  \"page_id\": \"ADXL337__p0010\",\n  \"evidence_quote\": \"Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.49, 0.25, 0.99, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T03",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL377__p0009",
+      "ADXL326__p0011",
+      "ADXL362__p0044"
+    ],
+    "automatically_selected_region": null,
+    "answer": "A clamping diode with low forward voltage should be connected between ST and VS.",
+    "page_id": "ADXL377",
+    "evidence_quote": "If additional decoupling is needed, a 100 Ω (or smaller) resistor or ferrite bead can be inserted in the supply line. In addition, a larger bulk bypass capacitor (1 µF or greater) can be added in parallel to CDC. Ensure that the connection from the ADXL377 ground to the power supply ground is low impedance because noise transmitted through ground has a similar effect as noise transmitted through VS.",
+    "evidence_region": "SELECTING FILTER CHARACTERISTICS: NOISE/BANDWIDTH TRADE-OFF",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"A clamping diode with low forward voltage should be connected between ST and VS.\",\n  \"page_id\": \"ADXL377\",\n  \"evidence_quote\": \"If additional decoupling is needed, a 100 Ω (or smaller) resistor or ferrite bead can be inserted in the supply line. In addition, a larger bulk bypass capacitor (1 µF or greater) can be added in parallel to CDC. Ensure that the connection from the ADXL377 ground to the power supply ground is low impedance because noise transmitted through ground has a similar effect as noise transmitted through VS.\",\n  \"evidence_region\": \"SELECTING FILTER CHARACTERISTICS: NOISE/BANDWIDTH TRADE-OFF\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T03",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL377__p0009",
+      "ADXL326__p0011",
+      "ADXL362__p0044"
+    ],
+    "automatically_selected_region": null,
+    "answer": "A clamping diode with low forward voltage should be connected between ST and VS.",
+    "page_id": "ADXL377",
+    "evidence_quote": "If additional decoupling is needed, a 100 Ω (or smaller) resistor or ferrite bead can be inserted in the supply line. In addition, a larger bulk bypass capacitor (1 µF or greater) can be added in parallel to CDC. Ensure that the connection from the ADXL377 ground to the power supply ground is low impedance because noise transmitted through ground has a similar effect as noise transmitted through VS.",
+    "evidence_region": "SELECTING FILTER CHARACTERISTICS: NOISE/BANDWIDTH TRADE-OFF",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"A clamping diode with low forward voltage should be connected between ST and VS.\",\n  \"page_id\": \"ADXL377\",\n  \"evidence_quote\": \"If additional decoupling is needed, a 100 Ω (or smaller) resistor or ferrite bead can be inserted in the supply line. In addition, a larger bulk bypass capacitor (1 µF or greater) can be added in parallel to CDC. Ensure that the connection from the ADXL377 ground to the power supply ground is low impedance because noise transmitted through ground has a similar effect as noise transmitted through VS.\",\n  \"evidence_region\": \"SELECTING FILTER CHARACTERISTICS: NOISE/BANDWIDTH TRADE-OFF\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T04",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL345__p0031",
+      "ADXL345__p0034",
+      "ADXL345__p0030"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "These values are programmed into the OFSX, OFSY, and OFXZ registers, respectively, as 0xFD, 0x03 and 0xFE. As with all registers in the ADXL345, the offset registers do not retain the value written into them when power is removed from the part. Power-cycling the ADXL345 returns the offset registers to their default value of 0x00.",
+    "evidence_region": "ADXL345__p0031",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"These values are programmed into the OFSX, OFSY, and OFXZ registers, respectively, as 0xFD, 0x03 and 0xFE. As with all registers in the ADXL345, the offset registers do not retain the value written into them when power is removed from the part. Power-cycling the ADXL345 returns the offset registers to their default value of 0x00.\",\n  \"evidence_region\": \"ADXL345__p0031\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T04",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL345__p0031",
+      "ADXL345__p0034",
+      "ADXL345__p0030"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "These values are programmed into the OFSX, OFSY, and OFXZ registers, respectively, as 0xFD, 0x03 and 0xFE. As with all registers in the ADXL345, the offset registers do not retain the value written into them when power is removed from the part. Power-cycling the ADXL345 returns the offset registers to their default value of 0x00.",
+    "evidence_region": "ADXL345__p0031",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"These values are programmed into the OFSX, OFSY, and OFXZ registers, respectively, as 0xFD, 0x03 and 0xFE. As with all registers in the ADXL345, the offset registers do not retain the value written into them when power is removed from the part. Power-cycling the ADXL345 returns the offset registers to their default value of 0x00.\",\n  \"evidence_region\": \"ADXL345__p0031\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T05",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL362__p0021",
+      "ADXL362__p0042",
+      "ADXL362__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x0D",
+    "page_id": "ADXL362__p0042",
+    "evidence_quote": "The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>",
+    "evidence_region": "Figure 35. 4-Wire SPI Connection Diagram",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x0D\",\n  \"page_id\": \"ADXL362__p0042\",\n  \"evidence_quote\": \"The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>\",\n  \"evidence_region\": \"Figure 35. 4-Wire SPI Connection Diagram\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T05",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL362__p0021",
+      "ADXL362__p0042",
+      "ADXL362__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x0D",
+    "page_id": "ADXL362__p0042",
+    "evidence_quote": "The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>",
+    "evidence_region": "Figure 35. 4-Wire SPI Connection Diagram",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x0D\",\n  \"page_id\": \"ADXL362__p0042\",\n  \"evidence_quote\": \"The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>\",\n  \"evidence_region\": \"Figure 35. 4-Wire SPI Connection Diagram\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T06",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7410__p0015",
+      "ADT7420__p0015",
+      "ADT7410__p0013"
+    ],
+    "automatically_selected_region": null,
+    "answer": "MSB",
+    "page_id": "ADT7410__p0015",
+    "evidence_quote": "When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.",
+    "evidence_region": "Table 14. TLOW Setpoint MSB Register (Register Address 0x06)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"MSB\",\n  \"page_id\": \"ADT7410__p0015\",\n  \"evidence_quote\": \"When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.\",\n  \"evidence_region\": \"Table 14. TLOW Setpoint MSB Register (Register Address 0x06)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T06",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7410__p0015",
+      "ADT7420__p0015",
+      "ADT7410__p0013"
+    ],
+    "automatically_selected_region": null,
+    "answer": "MSB",
+    "page_id": "ADT7410__p0015",
+    "evidence_quote": "When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.",
+    "evidence_region": "Table 14. TLOW Setpoint MSB Register (Register Address 0x06)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"MSB\",\n  \"page_id\": \"ADT7410__p0015\",\n  \"evidence_quote\": \"When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.\",\n  \"evidence_region\": \"Table 14. TLOW Setpoint MSB Register (Register Address 0x06)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T07",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7310__p0016",
+      "ADT7320__p0015",
+      "ADT7410__p0016"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Bit 2, Bit 1, and Bit 0",
+    "page_id": "ADT7310__p0016",
+    "evidence_quote": "The temperature value register stores the temperature measured by the internal temperature sensor. The temperature is stored in a 16-bit, twos complement format. The temperature is read back from the temperature value register (Register Address 0x02) as a 16-bit value.",
+    "evidence_region": "Table 9. Temperature Value Register (Register Address 0x02)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Bit 2, Bit 1, and Bit 0\",\n  \"page_id\": \"ADT7310__p0016\",\n  \"evidence_quote\": \"The temperature value register stores the temperature measured by the internal temperature sensor. The temperature is stored in a 16-bit, twos complement format. The temperature is read back from the temperature value register (Register Address 0x02) as a 16-bit value.\",\n  \"evidence_region\": \"Table 9. Temperature Value Register (Register Address 0x02)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T07",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7310__p0016",
+      "ADT7320__p0015",
+      "ADT7410__p0016"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Bit 2, Bit 1, and Bit 0",
+    "page_id": "ADT7310__p0016",
+    "evidence_quote": "The temperature value register stores the temperature measured by the internal temperature sensor. The temperature is stored in a 16-bit, twos complement format. The temperature is read back from the temperature value register (Register Address 0x02) as a 16-bit value.",
+    "evidence_region": "Table 9. Temperature Value Register (Register Address 0x02)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Bit 2, Bit 1, and Bit 0\",\n  \"page_id\": \"ADT7310__p0016\",\n  \"evidence_quote\": \"The temperature value register stores the temperature measured by the internal temperature sensor. The temperature is stored in a 16-bit, twos complement format. The temperature is read back from the temperature value register (Register Address 0x02) as a 16-bit value.\",\n  \"evidence_region\": \"Table 9. Temperature Value Register (Register Address 0x02)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T08",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7320__p0016",
+      "ADT7420__p0016",
+      "ADT7310__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T08",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7320__p0016",
+      "ADT7420__p0016",
+      "ADT7310__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B01",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL335__p0011",
+      "ADXL377__p0003",
+      "ADXL335__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "1000 Hz",
+    "page_id": "ADXL335__p0001",
+    "evidence_quote": "The bandwidth with external capacitors = 1/(2π × 32 kΩ × Cx).",
+    "evidence_region": "FUNCTIONAL BLOCK DIAGRAM",
+    "bbox_norm": [
+      0.33,
+      0.45,
+      0.87,
+      0.9
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"1000 Hz\",\n  \"page_id\": \"ADXL335__p0001\",\n  \"evidence_quote\": \"The bandwidth with external capacitors = 1/(2π × 32 kΩ × Cx).\",\n  \"evidence_region\": \"FUNCTIONAL BLOCK DIAGRAM\",\n  \"bbox_norm\": [0.33, 0.45, 0.87, 0.9]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B01",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL335__p0011",
+      "ADXL377__p0003",
+      "ADXL335__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "1000 Hz",
+    "page_id": "ADXL335__p0001",
+    "evidence_quote": "The bandwidth with external capacitors = 1/(2π × 32 kΩ × Cx).",
+    "evidence_region": "FUNCTIONAL BLOCK DIAGRAM",
+    "bbox_norm": [
+      0.33,
+      0.45,
+      0.87,
+      0.9
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"1000 Hz\",\n  \"page_id\": \"ADXL335__p0001\",\n  \"evidence_quote\": \"The bandwidth with external capacitors = 1/(2π × 32 kΩ × Cx).\",\n  \"evidence_region\": \"FUNCTIONAL BLOCK DIAGRAM\",\n  \"bbox_norm\": [0.33, 0.45, 0.87, 0.9]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B02",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0001",
+      "ADXL337__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B02",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0001",
+      "ADXL337__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B03",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "16.5 kHz",
+    "page_id": "ADXL377__p0003",
+    "evidence_quote": "Sensor Resonant Frequency\n16.5 kHz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"16.5 kHz\",\n  \"page_id\": \"ADXL377__p0003\",\n  \"evidence_quote\": \"Sensor Resonant Frequency\\n16.5 kHz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B03",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "16.5 kHz",
+    "page_id": "ADXL377__p0003",
+    "evidence_quote": "Sensor Resonant Frequency\n16.5 kHz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"16.5 kHz\",\n  \"page_id\": \"ADXL377__p0003\",\n  \"evidence_quote\": \"Sensor Resonant Frequency\\n16.5 kHz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B04",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL326__p0012",
+      "ADXL335__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B04",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL326__p0012",
+      "ADXL335__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B05",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL345__p0003",
+      "ADXL345__p0027",
+      "ADXL345__p0032"
+    ],
+    "automatically_selected_region": null,
+    "answer": "3.9 mg/LSB",
+    "page_id": "ADXL345__p0003",
+    "evidence_quote": "Sensitivity at XOUT, YOUT, ZOUT\nAll g-ranges, full resolution\n230           256                           282           LSB/g",
+    "evidence_region": "Table 1. SENSITIVITY",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"3.9 mg/LSB\",\n  \"page_id\": \"ADXL345__p0003\",\n  \"evidence_quote\": \"Sensitivity at XOUT, YOUT, ZOUT\\nAll g-ranges, full resolution\\n230           256                           282           LSB/g\",\n  \"evidence_region\": \"Table 1. SENSITIVITY\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B05",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL345__p0003",
+      "ADXL345__p0027",
+      "ADXL345__p0032"
+    ],
+    "automatically_selected_region": null,
+    "answer": "3.9 mg/LSB",
+    "page_id": "ADXL345__p0003",
+    "evidence_quote": "Sensitivity at XOUT, YOUT, ZOUT\nAll g-ranges, full resolution\n230           256                           282           LSB/g",
+    "evidence_region": "Table 1. SENSITIVITY",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"3.9 mg/LSB\",\n  \"page_id\": \"ADXL345__p0003\",\n  \"evidence_quote\": \"Sensitivity at XOUT, YOUT, ZOUT\\nAll g-ranges, full resolution\\n230           256                           282           LSB/g\",\n  \"evidence_region\": \"Table 1. SENSITIVITY\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B06",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL362__p0033",
+      "ADXL362__p0032",
+      "ADXL362__p0028"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x80",
+    "page_id": "ADXL362__p0033",
+    "evidence_quote": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "evidence_region": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "bbox_norm": [
+      0.33,
+      0.25,
+      0.83,
+      0.3
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x80\",\n  \"page_id\": \"ADXL362__p0033\",\n  \"evidence_quote\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"evidence_region\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"bbox_norm\": [0.33, 0.25, 0.83, 0.3]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B06",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL362__p0033",
+      "ADXL362__p0032",
+      "ADXL362__p0028"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x80",
+    "page_id": "ADXL362__p0033",
+    "evidence_quote": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "evidence_region": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "bbox_norm": [
+      0.33,
+      0.25,
+      0.83,
+      0.3
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x80\",\n  \"page_id\": \"ADXL362__p0033\",\n  \"evidence_quote\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"evidence_region\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"bbox_norm\": [0.33, 0.25, 0.83, 0.3]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B07",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7420__p0003",
+      "ADT7410__p0003",
+      "ADT7320__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "ADT7420__p0003",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"ADT7420__p0003\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B07",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7420__p0003",
+      "ADT7410__p0003",
+      "ADT7320__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "ADT7420__p0003",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"ADT7420__p0003\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B08",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7310__p0004",
+      "ADXL345__p0018",
+      "ADT7320__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "25 ns min",
+    "page_id": "ADT7310__p0004",
+    "evidence_quote": "t5        25                                                           ns min            Data valid to SCLK edge hold time",
+    "evidence_region": "Table 2.",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"25 ns min\",\n  \"page_id\": \"ADT7310__p0004\",\n  \"evidence_quote\": \"t5        25                                                           ns min            Data valid to SCLK edge hold time\",\n  \"evidence_region\": \"Table 2.\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B08",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7310__p0004",
+      "ADXL345__p0018",
+      "ADT7320__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "25 ns min",
+    "page_id": "ADT7310__p0004",
+    "evidence_quote": "t5        25                                                           ns min            Data valid to SCLK edge hold time",
+    "evidence_region": "Table 2.",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"25 ns min\",\n  \"page_id\": \"ADT7310__p0004\",\n  \"evidence_quote\": \"t5        25                                                           ns min            Data valid to SCLK edge hold time\",\n  \"evidence_region\": \"Table 2.\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D01",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL335__p0012",
+      "ADXL337__p0012",
+      "ADXL335__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D01",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL335__p0012",
+      "ADXL337__p0012",
+      "ADXL335__p0010"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 23,
+      "caption": "Axes of Acceleration Sensitivity; Corresponding Output Voltage",
+      "bbox_norm": [
+        0.08,
+        0.17380299999999999,
+        0.93,
+        0.551453
+      ],
+      "anchor_bbox_norm": [
+        0.524116,
+        0.503803,
+        0.904626,
+        0.526453
+      ],
+      "page_id": "ADXL335__p0012",
+      "score": 2.3333333333333335,
+      "shared_terms": [
+        "acceleration",
+        "output"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D02",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL326__p0009",
+      "ADXL335__p0009",
+      "ADXL337__p0009"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "null",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"null\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D02",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL326__p0009",
+      "ADXL335__p0009",
+      "ADXL337__p0009"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 21,
+      "caption": "Typical Current Consumption vs. Supply Voltage",
+      "bbox_norm": [
+        0.04,
+        0.10300000000000001,
+        0.5,
+        0.34746900000000003
+      ],
+      "anchor_bbox_norm": [
+        0.135588,
+        0.320394,
+        0.44023,
+        0.330469
+      ],
+      "page_id": "ADXL326__p0009",
+      "score": 8.5,
+      "shared_terms": [
+        "current",
+        "supply"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "null",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"null\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D03",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL335__p0012",
+      "ADXL335__p0006"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D03",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL335__p0012",
+      "ADXL335__p0006"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 3,
+      "caption": "X-Axis Zero g Bias at 25°C, VS = 3 V",
+      "bbox_norm": [
+        0.04,
+        0.10300000000000001,
+        0.5,
+        0.397772
+      ],
+      "anchor_bbox_norm": [
+        0.148824,
+        0.370696,
+        0.374226,
+        0.380772
+      ],
+      "page_id": "ADXL335__p0006",
+      "score": 12.466666666666667,
+      "shared_terms": [
+        "3",
+        "axis",
+        "bias",
+        "g",
+        "x",
+        "zero"
+      ],
+      "rank": 3
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D04",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL362__p0011",
+      "ADXL362__p0014",
+      "ADXL362__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D04",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL362__p0011",
+      "ADXL362__p0014",
+      "ADXL362__p0001"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 25,
+      "caption": "Current Consumption at 25°C, Ultralow Noise Mode,",
+      "bbox_norm": [
+        0.04,
+        0.603426,
+        0.5,
+        0.873737
+      ],
+      "anchor_bbox_norm": [
+        0.126845,
+        0.844055,
+        0.454231,
+        0.856737
+      ],
+      "page_id": "ADXL362__p0011",
+      "score": 12.857142857142858,
+      "shared_terms": [
+        "25",
+        "consumption",
+        "current",
+        "mode",
+        "noise",
+        "ultralow"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D05",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL337__p0012",
+      "ADXL377__p0008"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Z-AXIS",
+    "page_id": "ADXL377__p0008",
+    "evidence_quote": "The mechanical sensor uses a single structure for sensing the acceleration in the x-axis, y-axis, and z-axis. As a result, the three sense directions are highly orthogonal with little cross-axis sensitivity.",
+    "evidence_region": "Mechanical Sensor",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Z-AXIS\",\n  \"page_id\": \"ADXL377__p0008\",\n  \"evidence_quote\": \"The mechanical sensor uses a single structure for sensing the acceleration in the x-axis, y-axis, and z-axis. As a result, the three sense directions are highly orthogonal with little cross-axis sensitivity.\",\n  \"evidence_region\": \"Mechanical Sensor\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D05",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL337__p0012",
+      "ADXL377__p0008"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 12,
+      "caption": "Typical Output Linearity over the Dynamic Range",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.35438400000000003
+      ],
+      "anchor_bbox_norm": [
+        0.588628,
+        0.325984,
+        0.899061,
+        0.337384
+      ],
+      "page_id": "ADXL377__p0007",
+      "score": 7.2,
+      "shared_terms": [
+        "output"
+      ],
+      "rank": 1
+    },
+    "answer": "Z-AXIS",
+    "page_id": "ADXL377__p0008",
+    "evidence_quote": "The demodulator output is amplified and brought off chip through a 32 kΩ resistor. The user then sets the signal bandwidth of the device by adding a capacitor. This filtering improves measurement resolution and helps prevent aliasing.",
+    "evidence_region": "Mechanical Sensor",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Z-AXIS\",\n  \"page_id\": \"ADXL377__p0008\",\n  \"evidence_quote\": \"The demodulator output is amplified and brought off chip through a 32 kΩ resistor. The user then sets the signal bandwidth of the device by adding a capacitor. This filtering improves measurement resolution and helps prevent aliasing.\",\n  \"evidence_region\": \"Mechanical Sensor\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D06",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7410__p0008",
+      "ADT7320__p0007",
+      "ADT7420__p0008"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D06",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7410__p0008",
+      "ADT7320__p0007",
+      "ADT7420__p0008"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 7,
+      "caption": "Shutdown Current vs. Temperature",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.372771
+      ],
+      "anchor_bbox_norm": [
+        0.62843,
+        0.333121,
+        0.92502,
+        0.355771
+      ],
+      "page_id": "ADT7320__p0007",
+      "score": 7.233333333333333,
+      "shared_terms": [
+        "current"
+      ],
+      "rank": 2
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D07",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7420__p0008",
+      "ADT7420__p0003",
+      "ADT7320__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "09013-028",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"09013-028\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D07",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7420__p0008",
+      "ADT7420__p0003",
+      "ADT7320__p0003"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 8,
+      "caption": "Average Operating Supply Current vs. Supply Voltage",
+      "bbox_norm": [
+        0.5,
+        0.369303,
+        0.97,
+        0.628757
+      ],
+      "anchor_bbox_norm": [
+        0.552255,
+        0.601681,
+        0.878917,
+        0.611757
+      ],
+      "page_id": "ADT7420__p0008",
+      "score": 9.6,
+      "shared_terms": [
+        "current",
+        "operating",
+        "supply"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D08",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7320__p0007",
+      "ADT7310__p0008",
+      "ADT7420__p0008"
+    ],
+    "automatically_selected_region": null,
+    "answer": "5.5 V",
+    "page_id": "09012-027",
+    "evidence_quote": "The figure shows the shutdown current vs. temperature for different supply voltages.",
+    "evidence_region": "Figure 7. Shutdown Current vs. Temperature",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"5.5 V\",\n  \"page_id\": \"09012-027\",\n  \"evidence_quote\": \"The figure shows the shutdown current vs. temperature for different supply voltages.\",\n  \"evidence_region\": \"Figure 7. Shutdown Current vs. Temperature\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D08",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7320__p0007",
+      "ADT7310__p0008",
+      "ADT7420__p0008"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 7,
+      "caption": "Shutdown Current vs. Temperature",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.372771
+      ],
+      "anchor_bbox_norm": [
+        0.62843,
+        0.333121,
+        0.92502,
+        0.355771
+      ],
+      "page_id": "ADT7320__p0007",
+      "score": 8.666666666666666,
+      "shared_terms": [
+        "current",
+        "shutdown"
+      ],
+      "rank": 1
+    },
+    "answer": "5.5 V",
+    "page_id": "09012-032",
+    "evidence_quote": "Figure 7. Shutdown Current vs. Temperature",
+    "evidence_region": "Figure 7. Shutdown Current vs. Temperature",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"5.5 V\",\n  \"page_id\": \"09012-032\",\n  \"evidence_quote\": \"Figure 7. Shutdown Current vs. Temperature\",\n  \"evidence_region\": \"Figure 7. Shutdown Current vs. Temperature\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U01",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL345__p0014",
+      "ADXL345__p0017",
+      "ADXL345__p0030"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "The ADXL345 operates as a slave. I2C mode is enabled if the CS pin is tied high to VDD_IQ or driven by an external controller because there is no default mode if the CS pin is left unconnected.",
+    "evidence_region": "Figure 37 to Figure 39",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"The ADXL345 operates as a slave. I2C mode is enabled if the CS pin is tied high to VDD_IQ or driven by an external controller because there is no default mode if the CS pin is left unconnected.\",\n  \"evidence_region\": \"Figure 37 to Figure 39\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U01",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL345__p0014",
+      "ADXL345__p0017",
+      "ADXL345__p0030"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "The ADXL345 operates as a slave. I2C mode is enabled if the CS pin is tied high to VDD_IQ or driven by an external controller because there is no default mode if the CS pin is left unconnected.",
+    "evidence_region": "Figure 37 to Figure 39",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"The ADXL345 operates as a slave. I2C mode is enabled if the CS pin is tied high to VDD_IQ or driven by an external controller because there is no default mode if the CS pin is left unconnected.\",\n  \"evidence_region\": \"Figure 37 to Figure 39\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U02",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL345__p0022",
+      "ADXL345__p0031"
+    ],
+    "automatically_selected_region": null,
+    "answer": "−163 mV",
+    "page_id": "ADXL337__p0012",
+    "evidence_quote": "At VS = 2 V, the self test response is approximately −96 mV for the X-axis, +96 mV for the Y-axis, and −163 mV for the Z-axis.",
+    "evidence_region": "Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"−163 mV\",\n  \"page_id\": \"ADXL337__p0012\",\n  \"evidence_quote\": \"At VS = 2 V, the self test response is approximately −96 mV for the X-axis, +96 mV for the Y-axis, and −163 mV for the Z-axis.\",\n  \"evidence_region\": \"Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U02",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL345__p0022",
+      "ADXL345__p0031"
+    ],
+    "automatically_selected_region": null,
+    "answer": "−163 mV",
+    "page_id": "ADXL337__p0012",
+    "evidence_quote": "At VS = 2 V, the self test response is approximately −96 mV for the X-axis, +96 mV for the Y-axis, and −163 mV for the Z-axis.",
+    "evidence_region": "Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"−163 mV\",\n  \"page_id\": \"ADXL337__p0012\",\n  \"evidence_quote\": \"At VS = 2 V, the self test response is approximately −96 mV for the X-axis, +96 mV for the Y-axis, and −163 mV for the Z-axis.\",\n  \"evidence_region\": \"Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U03",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7310__p0001",
+      "ADT7310__p0007",
+      "ADT7310__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "±0.5°C",
+    "page_id": "ADT7310__p0007",
+    "evidence_quote": "The ADT7310 is guaranteed to operate over supply voltages from 2.7 V to 5.5 V. Operating at 3.3 V, the average supply current is typically 210 μA.",
+    "evidence_region": "Figure 6. Temperature Accuracy at 3 V",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"±0.5°C\",\n  \"page_id\": \"ADT7310__p0007\",\n  \"evidence_quote\": \"The ADT7310 is guaranteed to operate over supply voltages from 2.7 V to 5.5 V. Operating at 3.3 V, the average supply current is typically 210 μA.\",\n  \"evidence_region\": \"Figure 6. Temperature Accuracy at 3 V\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U03",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7310__p0001",
+      "ADT7310__p0007",
+      "ADT7310__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "±0.5°C",
+    "page_id": "ADT7310__p0007",
+    "evidence_quote": "The ADT7310 is guaranteed to operate over supply voltages from 2.7 V to 5.5 V. Operating at 3.3 V, the average supply current is typically 210 μA.",
+    "evidence_region": "Figure 6. Temperature Accuracy at 3 V",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"±0.5°C\",\n  \"page_id\": \"ADT7310__p0007\",\n  \"evidence_quote\": \"The ADT7310 is guaranteed to operate over supply voltages from 2.7 V to 5.5 V. Operating at 3.3 V, the average supply current is typically 210 μA.\",\n  \"evidence_region\": \"Figure 6. Temperature Accuracy at 3 V\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U04",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7320__p0003",
+      "ADT7420__p0003",
+      "ADT7410__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "265 µA",
+    "page_id": "ADT7420__p0003",
+    "evidence_quote": "Supply Current\nAt 3.3 V\n210 265 µA",
+    "evidence_region": "Table 1.",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"265 µA\",\n  \"page_id\": \"ADT7420__p0003\",\n  \"evidence_quote\": \"Supply Current\\nAt 3.3 V\\n210 265 µA\",\n  \"evidence_region\": \"Table 1.\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U04",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7320__p0003",
+      "ADT7420__p0003",
+      "ADT7410__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "265 µA",
+    "page_id": "ADT7420__p0003",
+    "evidence_quote": "Supply Current\nAt 3.3 V\n210 265 µA",
+    "evidence_region": "Table 1.",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"265 µA\",\n  \"page_id\": \"ADT7420__p0003\",\n  \"evidence_quote\": \"Supply Current\\nAt 3.3 V\\n210 265 µA\",\n  \"evidence_region\": \"Table 1.\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U05",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL362__p0026",
+      "ADXL362__p0036",
+      "ADXL345__p0021"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x00",
+    "page_id": "ADXL362__p0036",
+    "evidence_quote": "Address: 0x2D, Reset: 0x00, Name: POWER_CTL",
+    "evidence_region": "POWER_CONTROL_REGISTER",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x00\",\n  \"page_id\": \"ADXL362__p0036\",\n  \"evidence_quote\": \"Address: 0x2D, Reset: 0x00, Name: POWER_CTL\",\n  \"evidence_region\": \"POWER_CONTROL_REGISTER\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U05",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL362__p0026",
+      "ADXL362__p0036",
+      "ADXL345__p0021"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x00",
+    "page_id": "ADXL362__p0036",
+    "evidence_quote": "Address: 0x2D, Reset: 0x00, Name: POWER_CTL",
+    "evidence_region": "POWER_CONTROL_REGISTER",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x00\",\n  \"page_id\": \"ADXL362__p0036\",\n  \"evidence_quote\": \"Address: 0x2D, Reset: 0x00, Name: POWER_CTL\",\n  \"evidence_region\": \"POWER_CONTROL_REGISTER\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U06",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADXL345__p0017",
+      "ADT7410__p0017",
+      "ADXL345__p0006"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x1D",
+    "page_id": "ADXL345__p0006",
+    "evidence_quote": "The 7-bit I2C address for the device is 0x1D, followed by the R/W bit.",
+    "evidence_region": "Table 5. Pin Function Descriptions",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x1D\",\n  \"page_id\": \"ADXL345__p0006\",\n  \"evidence_quote\": \"The 7-bit I2C address for the device is 0x1D, followed by the R/W bit.\",\n  \"evidence_region\": \"Table 5. Pin Function Descriptions\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U06",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADXL345__p0017",
+      "ADT7410__p0017",
+      "ADXL345__p0006"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x1D",
+    "page_id": "ADXL345__p0006",
+    "evidence_quote": "The 7-bit I2C address for the device is 0x1D, followed by the R/W bit.",
+    "evidence_region": "Table 5. Pin Function Descriptions",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x1D\",\n  \"page_id\": \"ADXL345__p0006\",\n  \"evidence_quote\": \"The 7-bit I2C address for the device is 0x1D, followed by the R/W bit.\",\n  \"evidence_region\": \"Table 5. Pin Function Descriptions\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U07",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7320__p0017",
+      "ADT7310__p0018",
+      "ADT7320__p0019"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0",
+    "page_id": "ADT7320__p0019",
+    "evidence_quote": "A read transaction begins when the master writes the command byte to the ADT7320 with the read/write bit set to 1.",
+    "evidence_region": "Figure 17. Reading from an 8-Bit Register",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0\",\n  \"page_id\": \"ADT7320__p0019\",\n  \"evidence_quote\": \"A read transaction begins when the master writes the command byte to the ADT7320 with the read/write bit set to 1.\",\n  \"evidence_region\": \"Figure 17. Reading from an 8-Bit Register\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U07",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7320__p0017",
+      "ADT7310__p0018",
+      "ADT7320__p0019"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0",
+    "page_id": "ADT7320__p0019",
+    "evidence_quote": "A read transaction begins when the master writes the command byte to the ADT7320 with the read/write bit set to 1.",
+    "evidence_region": "Figure 17. Reading from an 8-Bit Register",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0\",\n  \"page_id\": \"ADT7320__p0019\",\n  \"evidence_quote\": \"A read transaction begins when the master writes the command byte to the ADT7320 with the read/write bit set to 1.\",\n  \"evidence_region\": \"Figure 17. Reading from an 8-Bit Register\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U08",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "variant": "original_D_full_page",
+    "page_ids": [
+      "ADT7420__p0005",
+      "ADT7320__p0009",
+      "ADT7420__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U08",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "variant": "original_D_auto_region",
+    "page_ids": [
+      "ADT7420__p0005",
+      "ADT7320__p0009",
+      "ADT7420__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T01",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL335__p0010",
+      "ADXL335__p0011",
+      "ADXL335__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "32 kΩ",
+    "page_id": "ADXL335__p0010",
+    "evidence_quote": "The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"32 kΩ\",\n  \"page_id\": \"ADXL335__p0010\",\n  \"evidence_quote\": \"The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T01",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL335__p0010",
+      "ADXL335__p0011",
+      "ADXL335__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "32 kΩ",
+    "page_id": "ADXL335__p0010",
+    "evidence_quote": "The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"32 kΩ\",\n  \"page_id\": \"ADXL335__p0010\",\n  \"evidence_quote\": \"The demodulator output is amplified and brought off-chip through a 32 kΩ resistor.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T02",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL337__p0010",
+      "ADXL337__p0012",
+      "ADXL337__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Mechanical misalignment of the sensor die to the package.",
+    "page_id": "ADXL337__p0010",
+    "evidence_quote": "Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.0,
+      0.33,
+      1.0,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Mechanical misalignment of the sensor die to the package.\",\n  \"page_id\": \"ADXL337__p0010\",\n  \"evidence_quote\": \"Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.0, 0.33, 1.0, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T02",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL337__p0010",
+      "ADXL337__p0012",
+      "ADXL337__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Mechanical misalignment of the sensor die to the package.",
+    "page_id": "ADXL337__p0010",
+    "evidence_quote": "Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.",
+    "evidence_region": "MECHANICAL SENSOR",
+    "bbox_norm": [
+      0.0,
+      0.33,
+      1.0,
+      0.4
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Mechanical misalignment of the sensor die to the package.\",\n  \"page_id\": \"ADXL337__p0010\",\n  \"evidence_quote\": \"Mechanical misalignment of the sensor die to the package is the chief source of cross-axis sensitivity.\",\n  \"evidence_region\": \"MECHANICAL SENSOR\",\n  \"bbox_norm\": [0.0, 0.33, 1.0, 0.4]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T03",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL377__p0005",
+      "ADXL377__p0009",
+      "ADXL377__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Never expose the ST pin to voltages greater than VS + 0.3 V.",
+    "page_id": "ADXL377__p0009",
+    "evidence_quote": "Never expose the ST pin to voltages greater than VS + 0.3 V. If the system design is such that this condition cannot be guaranteed (for example, if multiple supply voltages are present), it is recommended that a clamping diode with low forward voltage be connected between ST and VS.",
+    "evidence_region": "Rev. B | Page 9 of 12",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Never expose the ST pin to voltages greater than VS + 0.3 V.\",\n  \"page_id\": \"ADXL377__p0009\",\n  \"evidence_quote\": \"Never expose the ST pin to voltages greater than VS + 0.3 V. If the system design is such that this condition cannot be guaranteed (for example, if multiple supply voltages are present), it is recommended that a clamping diode with low forward voltage be connected between ST and VS.\",\n  \"evidence_region\": \"Rev. B | Page 9 of 12\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T03",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL377__p0005",
+      "ADXL377__p0009",
+      "ADXL377__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Never expose the ST pin to voltages greater than VS + 0.3 V.",
+    "page_id": "ADXL377__p0009",
+    "evidence_quote": "Never expose the ST pin to voltages greater than VS + 0.3 V. If the system design is such that this condition cannot be guaranteed (for example, if multiple supply voltages are present), it is recommended that a clamping diode with low forward voltage be connected between ST and VS.",
+    "evidence_region": "Rev. B | Page 9 of 12",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"Never expose the ST pin to voltages greater than VS + 0.3 V.\",\n  \"page_id\": \"ADXL377__p0009\",\n  \"evidence_quote\": \"Never expose the ST pin to voltages greater than VS + 0.3 V. If the system design is such that this condition cannot be guaranteed (for example, if multiple supply voltages are present), it is recommended that a clamping diode with low forward voltage be connected between ST and VS.\",\n  \"evidence_region\": \"Rev. B | Page 9 of 12\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T04",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL345__p0031",
+      "ADXL345__p0034",
+      "ADXL345__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "ADXL345__p0012",
+    "evidence_quote": "After VS is applied, the device enters standby mode, where power consumption is minimized and the device waits for VDD I/O to be applied and for the command to enter measurement mode to be received.",
+    "evidence_region": "Table 6. Power Sequencing",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"ADXL345__p0012\",\n  \"evidence_quote\": \"After VS is applied, the device enters standby mode, where power consumption is minimized and the device waits for VDD I/O to be applied and for the command to enter measurement mode to be received.\",\n  \"evidence_region\": \"Table 6. Power Sequencing\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T04",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL345__p0031",
+      "ADXL345__p0034",
+      "ADXL345__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "ADXL345__p0012",
+    "evidence_quote": "After VS is applied, the device enters standby mode, where power consumption is minimized and the device waits for VDD I/O to be applied and for the command to enter measurement mode to be received.",
+    "evidence_region": "Table 6. Power Sequencing",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"ADXL345__p0012\",\n  \"evidence_quote\": \"After VS is applied, the device enters standby mode, where power consumption is minimized and the device waits for VDD I/O to be applied and for the command to enter measurement mode to be received.\",\n  \"evidence_region\": \"Table 6. Power Sequencing\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T05",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL362__p0021",
+      "ADXL362__p0017",
+      "ADXL362__p0042"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x0D",
+    "page_id": "ADXL362__p0017",
+    "evidence_quote": "The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>",
+    "evidence_region": "Figure 35. 4-Wire SPI Connection Diagram",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x0D\",\n  \"page_id\": \"ADXL362__p0017\",\n  \"evidence_quote\": \"The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>\",\n  \"evidence_region\": \"Figure 35. 4-Wire SPI Connection Diagram\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T05",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL362__p0021",
+      "ADXL362__p0017",
+      "ADXL362__p0042"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x0D",
+    "page_id": "ADXL362__p0017",
+    "evidence_quote": "The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>",
+    "evidence_region": "Figure 35. 4-Wire SPI Connection Diagram",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x0D\",\n  \"page_id\": \"ADXL362__p0017\",\n  \"evidence_quote\": \"The read FIFO command is structured as:</br><CS down> <command byte (0x0D)> <data byte> <data byte> ... </CS up>\",\n  \"evidence_region\": \"Figure 35. 4-Wire SPI Connection Diagram\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T06",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7410__p0013",
+      "ADT7410__p0015",
+      "ADT7410__p0019"
+    ],
+    "automatically_selected_region": null,
+    "answer": "MSB",
+    "page_id": "ADT7410__p0015",
+    "evidence_quote": "When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.",
+    "evidence_region": "Table 12. THIGH Setpoint MSB Register (Register Address 0x04)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"MSB\",\n  \"page_id\": \"ADT7410__p0015\",\n  \"evidence_quote\": \"When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.\",\n  \"evidence_region\": \"Table 12. THIGH Setpoint MSB Register (Register Address 0x04)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T06",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7410__p0013",
+      "ADT7410__p0015",
+      "ADT7410__p0019"
+    ],
+    "automatically_selected_region": null,
+    "answer": "MSB",
+    "page_id": "ADT7410__p0015",
+    "evidence_quote": "When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.",
+    "evidence_region": "Table 12. THIGH Setpoint MSB Register (Register Address 0x04)",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"MSB\",\n  \"page_id\": \"ADT7410__p0015\",\n  \"evidence_quote\": \"When reading from this register, the eight MSBs (Bit 15 to Bit 8) are read first from Register Address 0x06 and then the eight LSBs (Bit 7 to Bit 0) are read from Register Address 0x07.\",\n  \"evidence_region\": \"Table 12. THIGH Setpoint MSB Register (Register Address 0x04)\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T07",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7310__p0016",
+      "ADT7310__p0014",
+      "ADT7310__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T07",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7310__p0016",
+      "ADT7310__p0014",
+      "ADT7310__p0012"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T08",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7320__p0016",
+      "ADT7320__p0010",
+      "ADT7320__p0013"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-T08",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7320__p0016",
+      "ADT7320__p0010",
+      "ADT7320__p0013"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B01",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL335__p0001",
+      "ADXL335__p0011",
+      "ADXL335__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "550 Hz",
+    "page_id": "ADXL335__p0003",
+    "evidence_quote": "FREQUENCY RESPONSE4\nBandwidth ZOUT5                                                           No external filter                                         550                                     Hz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"550 Hz\",\n  \"page_id\": \"ADXL335__p0003\",\n  \"evidence_quote\": \"FREQUENCY RESPONSE4\\nBandwidth ZOUT5                                                           No external filter                                         550                                     Hz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B01",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL335__p0001",
+      "ADXL335__p0011",
+      "ADXL335__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "550 Hz",
+    "page_id": "ADXL335__p0003",
+    "evidence_quote": "FREQUENCY RESPONSE4\nBandwidth ZOUT5                                                           No external filter                                         550                                     Hz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"550 Hz\",\n  \"page_id\": \"ADXL335__p0003\",\n  \"evidence_quote\": \"FREQUENCY RESPONSE4\\nBandwidth ZOUT5                                                           No external filter                                         550                                     Hz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B02",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0003",
+      "ADXL337__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B02",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0003",
+      "ADXL337__p0001"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B03",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "16.5 kHz",
+    "page_id": "ADXL377__p0003",
+    "evidence_quote": "Sensor Resonant Frequency\n16.5 kHz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"16.5 kHz\",\n  \"page_id\": \"ADXL377__p0003\",\n  \"evidence_quote\": \"Sensor Resonant Frequency\\n16.5 kHz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B03",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "16.5 kHz",
+    "page_id": "ADXL377__p0003",
+    "evidence_quote": "Sensor Resonant Frequency\n16.5 kHz",
+    "evidence_region": "SPECIFICATIONS",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"16.5 kHz\",\n  \"page_id\": \"ADXL377__p0003\",\n  \"evidence_quote\": \"Sensor Resonant Frequency\\n16.5 kHz\",\n  \"evidence_region\": \"SPECIFICATIONS\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B04",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL326__p0011",
+      "ADXL326__p0012",
+      "ADXL326__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B04",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL326__p0011",
+      "ADXL326__p0012",
+      "ADXL326__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B05",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL345__p0003",
+      "ADXL345__p0027",
+      "ADXL345__p0032"
+    ],
+    "automatically_selected_region": null,
+    "answer": "3.9 mg/LSB",
+    "page_id": "ADXL345__p0003",
+    "evidence_quote": "Sensitivity at XOUT, YOUT, ZOUT\nAll g-ranges, full resolution\n230           256                           282           LSB/g",
+    "evidence_region": "Table 1. SENSITIVITY",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"3.9 mg/LSB\",\n  \"page_id\": \"ADXL345__p0003\",\n  \"evidence_quote\": \"Sensitivity at XOUT, YOUT, ZOUT\\nAll g-ranges, full resolution\\n230           256                           282           LSB/g\",\n  \"evidence_region\": \"Table 1. SENSITIVITY\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B05",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL345__p0003",
+      "ADXL345__p0027",
+      "ADXL345__p0032"
+    ],
+    "automatically_selected_region": null,
+    "answer": "3.9 mg/LSB",
+    "page_id": "ADXL345__p0003",
+    "evidence_quote": "Sensitivity at XOUT, YOUT, ZOUT\nAll g-ranges, full resolution\n230           256                           282           LSB/g",
+    "evidence_region": "Table 1. SENSITIVITY",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"3.9 mg/LSB\",\n  \"page_id\": \"ADXL345__p0003\",\n  \"evidence_quote\": \"Sensitivity at XOUT, YOUT, ZOUT\\nAll g-ranges, full resolution\\n230           256                           282           LSB/g\",\n  \"evidence_region\": \"Table 1. SENSITIVITY\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B06",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL362__p0033",
+      "ADXL362__p0032",
+      "ADXL362__p0043"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x80",
+    "page_id": "ADXL362__p0033",
+    "evidence_quote": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "evidence_region": "The FIFO_SAMPLES register section",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x80\",\n  \"page_id\": \"ADXL362__p0033\",\n  \"evidence_quote\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"evidence_region\": \"The FIFO_SAMPLES register section\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B06",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL362__p0033",
+      "ADXL362__p0032",
+      "ADXL362__p0043"
+    ],
+    "automatically_selected_region": null,
+    "answer": "0x80",
+    "page_id": "ADXL362__p0033",
+    "evidence_quote": "The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.",
+    "evidence_region": "The FIFO_SAMPLES register section",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"0x80\",\n  \"page_id\": \"ADXL362__p0033\",\n  \"evidence_quote\": \"The default value of this register is 0x80 to avoid triggering the FIFO watermark interrupt.\",\n  \"evidence_region\": \"The FIFO_SAMPLES register section\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B07",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7410__p0003",
+      "ADT7410__p0001",
+      "ADT7410__p0006"
+    ],
+    "automatically_selected_region": null,
+    "answer": "5 pF",
+    "page_id": "ADT7410__p0006",
+    "evidence_quote": "Pin Capacitance, COUT\n5\n10\npF",
+    "evidence_region": "Table 4. Pin Function Descriptions",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"5 pF\",\n  \"page_id\": \"ADT7410__p0006\",\n  \"evidence_quote\": \"Pin Capacitance, COUT\\n5\\n10\\npF\",\n  \"evidence_region\": \"Table 4. Pin Function Descriptions\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B07",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7410__p0003",
+      "ADT7410__p0001",
+      "ADT7410__p0006"
+    ],
+    "automatically_selected_region": null,
+    "answer": "5 pF",
+    "page_id": "ADT7410__p0006",
+    "evidence_quote": "Pin Capacitance, COUT\n5\n10\npF",
+    "evidence_region": "Table 4. Pin Function Descriptions",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"5 pF\",\n  \"page_id\": \"ADT7410__p0006\",\n  \"evidence_quote\": \"Pin Capacitance, COUT\\n5\\n10\\npF\",\n  \"evidence_region\": \"Table 4. Pin Function Descriptions\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B08",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7310__p0004",
+      "ADT7310__p0018",
+      "ADT7310__p0020"
+    ],
+    "automatically_selected_region": null,
+    "answer": "25 ns min",
+    "page_id": "ADT7310__p0004",
+    "evidence_quote": "t5 25 ns min            Data valid to SCLK edge hold time",
+    "evidence_region": "Table 2",
+    "bbox_norm": [
+      0.0,
+      0.45,
+      1.0,
+      0.5
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"25 ns min\",\n  \"page_id\": \"ADT7310__p0004\",\n  \"evidence_quote\": \"t5 25 ns min            Data valid to SCLK edge hold time\",\n  \"evidence_region\": \"Table 2\",\n  \"bbox_norm\": [0.0, 0.45, 1.0, 0.5]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-B08",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7310__p0004",
+      "ADT7310__p0018",
+      "ADT7310__p0020"
+    ],
+    "automatically_selected_region": null,
+    "answer": "25 ns min",
+    "page_id": "ADT7310__p0004",
+    "evidence_quote": "t5 25 ns min            Data valid to SCLK edge hold time",
+    "evidence_region": "Table 2",
+    "bbox_norm": [
+      0.0,
+      0.45,
+      1.0,
+      0.5
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"25 ns min\",\n  \"page_id\": \"ADT7310__p0004\",\n  \"evidence_quote\": \"t5 25 ns min            Data valid to SCLK edge hold time\",\n  \"evidence_region\": \"Table 2\",\n  \"bbox_norm\": [0.0, 0.45, 1.0, 0.5]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D01",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL335__p0012",
+      "ADXL335__p0010",
+      "ADXL335__p0011"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D01",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL335__p0012",
+      "ADXL335__p0010",
+      "ADXL335__p0011"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 23,
+      "caption": "Axes of Acceleration Sensitivity; Corresponding Output Voltage",
+      "bbox_norm": [
+        0.08,
+        0.17380299999999999,
+        0.93,
+        0.551453
+      ],
+      "anchor_bbox_norm": [
+        0.524116,
+        0.503803,
+        0.904626,
+        0.526453
+      ],
+      "page_id": "ADXL335__p0012",
+      "score": 2.3333333333333335,
+      "shared_terms": [
+        "acceleration",
+        "output"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D02",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL326__p0009",
+      "ADXL326__p0012",
+      "ADXL326__p0011"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D02",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL326__p0009",
+      "ADXL326__p0012",
+      "ADXL326__p0011"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 21,
+      "caption": "Typical Current Consumption vs. Supply Voltage",
+      "bbox_norm": [
+        0.04,
+        0.10300000000000001,
+        0.5,
+        0.34746900000000003
+      ],
+      "anchor_bbox_norm": [
+        0.135588,
+        0.320394,
+        0.44023,
+        0.330469
+      ],
+      "page_id": "ADXL326__p0009",
+      "score": 8.5,
+      "shared_terms": [
+        "current",
+        "supply"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D03",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0006",
+      "ADXL337__p0007"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "09358-005",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"09358-005\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D03",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL337__p0012",
+      "ADXL337__p0006",
+      "ADXL337__p0007"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 3,
+      "caption": "X-Axis Zero g Bias at 25°C, VS = 3 V",
+      "bbox_norm": [
+        0.04,
+        0.10300000000000001,
+        0.5,
+        0.411787
+      ],
+      "anchor_bbox_norm": [
+        0.145788,
+        0.384709,
+        0.371187,
+        0.394787
+      ],
+      "page_id": "ADXL337__p0006",
+      "score": 12.566666666666666,
+      "shared_terms": [
+        "3",
+        "axis",
+        "bias",
+        "g",
+        "x",
+        "zero"
+      ],
+      "rank": 2
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "09358-012",
+    "evidence_quote": "The axes of sensitivity for the accelerometer are shown in Figure 23, and Figure 24 shows the output response when the accelerometer is oriented parallel to each of these axes.",
+    "evidence_region": "Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"09358-012\",\n  \"evidence_quote\": \"The axes of sensitivity for the accelerometer are shown in Figure 23, and Figure 24 shows the output response when the accelerometer is oriented parallel to each of these axes.\",\n  \"evidence_region\": \"Figure 23. Axes of Acceleration Sensitivity, Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D04",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL362__p0011",
+      "ADXL362__p0014",
+      "ADXL362__p0005"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D04",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL362__p0011",
+      "ADXL362__p0014",
+      "ADXL362__p0005"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 25,
+      "caption": "Current Consumption at 25°C, Ultralow Noise Mode,",
+      "bbox_norm": [
+        0.04,
+        0.603426,
+        0.5,
+        0.873737
+      ],
+      "anchor_bbox_norm": [
+        0.126845,
+        0.844055,
+        0.454231,
+        0.856737
+      ],
+      "page_id": "ADXL362__p0011",
+      "score": 12.857142857142858,
+      "shared_terms": [
+        "25",
+        "consumption",
+        "current",
+        "mode",
+        "noise",
+        "ultralow"
+      ],
+      "rank": 1
+    },
+    "answer": "13 μA",
+    "page_id": "ADXL362__p0011",
+    "evidence_quote": "Figure 25. Current Consumption at 25°C, Ultralow Noise Mode, ODR = 100 Hz, VS = 2 V",
+    "evidence_region": "Figure 25",
+    "bbox_norm": [
+      0.25,
+      0.35,
+      0.75,
+      0.6
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"13 μA\",\n  \"page_id\": \"ADXL362__p0011\",\n  \"evidence_quote\": \"Figure 25. Current Consumption at 25°C, Ultralow Noise Mode, ODR = 100 Hz, VS = 2 V\",\n  \"evidence_region\": \"Figure 25\",\n  \"bbox_norm\": [0.25, 0.35, 0.75, 0.6]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D05",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "Z-AXIS",
+    "page_id": "10765-014",
+    "evidence_quote": "Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)",
+    "evidence_region": "Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)",
+    "bbox_norm": [
+      0.35,
+      0.25,
+      0.65,
+      0.6
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"Z-AXIS\",\n  \"page_id\": \"10765-014\",\n  \"evidence_quote\": \"Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)\",\n  \"evidence_region\": \"Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)\",\n  \"bbox_norm\": [0.35, 0.25, 0.65, 0.6]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D05",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL377__p0007",
+      "ADXL377__p0008",
+      "ADXL377__p0010"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 12,
+      "caption": "Typical Output Linearity over the Dynamic Range",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.35438400000000003
+      ],
+      "anchor_bbox_norm": [
+        0.588628,
+        0.325984,
+        0.899061,
+        0.337384
+      ],
+      "page_id": "ADXL377__p0007",
+      "score": 7.2,
+      "shared_terms": [
+        "output"
+      ],
+      "rank": 1
+    },
+    "answer": "Z-AXIS",
+    "page_id": "10765-014",
+    "evidence_quote": "Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)",
+    "evidence_region": "Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)",
+    "bbox_norm": [
+      0.35,
+      0.25,
+      0.65,
+      0.5
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"Z-AXIS\",\n  \"page_id\": \"10765-014\",\n  \"evidence_quote\": \"Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)\",\n  \"evidence_region\": \"Figure 14. Axes of Acceleration Sensitivity (Corresponding Output Voltage Increases When Accelerated Along the Sensitive Axis)\",\n  \"bbox_norm\": [0.35, 0.25, 0.65, 0.5]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D06",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7410__p0007",
+      "ADT7410__p0008",
+      "ADT7410__p0003"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D06",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7410__p0007",
+      "ADT7410__p0008",
+      "ADT7410__p0003"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 7,
+      "caption": "Operating Supply Current vs. Temperature",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.384822
+      ],
+      "anchor_bbox_norm": [
+        0.609804,
+        0.356507,
+        0.87776,
+        0.367822
+      ],
+      "page_id": "ADT7410__p0007",
+      "score": 9.75,
+      "shared_terms": [
+        "current",
+        "operating",
+        "supply"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D07",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7420__p0008",
+      "ADT7420__p0003",
+      "ADT7420__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "09013-230",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"09013-230\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D07",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7420__p0008",
+      "ADT7420__p0003",
+      "ADT7420__p0004"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 8,
+      "caption": "Average Operating Supply Current vs. Supply Voltage",
+      "bbox_norm": [
+        0.5,
+        0.369303,
+        0.97,
+        0.628757
+      ],
+      "anchor_bbox_norm": [
+        0.552255,
+        0.601681,
+        0.878917,
+        0.611757
+      ],
+      "page_id": "ADT7420__p0008",
+      "score": 9.6,
+      "shared_terms": [
+        "current",
+        "operating",
+        "supply"
+      ],
+      "rank": 1
+    },
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D08",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7320__p0007",
+      "ADT7320__p0001",
+      "ADT7320__p0004"
+    ],
+    "automatically_selected_region": null,
+    "answer": "5.5 V",
+    "page_id": "09012-002",
+    "evidence_quote": "The ADT7320 has a shutdown current of typically 2.0 µA at 3.3 V. The ADT7320 has a shutdown mode that powers down the device and offers a shutdown current of typically 2.0 µA at 3.3 V.",
+    "evidence_region": "Figure 7. Shutdown Current vs. Temperature",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"5.5 V\",\n  \"page_id\": \"09012-002\",\n  \"evidence_quote\": \"The ADT7320 has a shutdown current of typically 2.0 µA at 3.3 V. The ADT7320 has a shutdown mode that powers down the device and offers a shutdown current of typically 2.0 µA at 3.3 V.\",\n  \"evidence_region\": \"Figure 7. Shutdown Current vs. Temperature\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-D08",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7320__p0007",
+      "ADT7320__p0001",
+      "ADT7320__p0004"
+    ],
+    "automatically_selected_region": {
+      "figure_number": 7,
+      "caption": "Shutdown Current vs. Temperature",
+      "bbox_norm": [
+        0.5,
+        0.10300000000000001,
+        0.97,
+        0.372771
+      ],
+      "anchor_bbox_norm": [
+        0.62843,
+        0.333121,
+        0.92502,
+        0.355771
+      ],
+      "page_id": "ADT7320__p0007",
+      "score": 8.666666666666666,
+      "shared_terms": [
+        "current",
+        "shutdown"
+      ],
+      "rank": 1
+    },
+    "answer": "5.5 V",
+    "page_id": "ADT7320__p0007",
+    "evidence_quote": "The 5.5V trace shows the highest shutdown current at 150°C.",
+    "evidence_region": "Figure 7. Shutdown Current vs. Temperature",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"5.5 V\",\n  \"page_id\": \"ADT7320__p0007\",\n  \"evidence_quote\": \"The 5.5V trace shows the highest shutdown current at 150°C.\",\n  \"evidence_region\": \"Figure 7. Shutdown Current vs. Temperature\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U01",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U01",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U02",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U02",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U03",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U03",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U04",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U04",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": null,
+    "parse_status": "OK",
+    "evidence_quote": null,
+    "evidence_region": null,
+    "bbox_norm": null,
+    "citation_in_retrieved_pages": false,
+    "raw_output": null,
+    "deterministic_gate": "component_absent_from_corpus"
+  },
+  {
+    "split": "challenge",
+    "id": "X-U05",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL335__p0011",
+      "ADXL335__p0012",
+      "ADXL335__p0014"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U05",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL335__p0011",
+      "ADXL335__p0012",
+      "ADXL335__p0014"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U06",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADXL337__p0001",
+      "ADXL337__p0014",
+      "ADXL337__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U06",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADXL337__p0001",
+      "ADXL337__p0014",
+      "ADXL337__p0010"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": null\n}",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U07",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7420__p0019",
+      "ADT7420__p0011",
+      "ADT7420__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U07",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7420__p0019",
+      "ADT7420__p0011",
+      "ADT7420__p0017"
+    ],
+    "automatically_selected_region": null,
+    "answer": "NOT_FOUND",
+    "page_id": "null",
+    "evidence_quote": "NOT_FOUND",
+    "evidence_region": "null",
+    "bbox_norm": null,
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": false,
+    "raw_output": "```json\n{\n  \"answer\": \"NOT_FOUND\",\n  \"page_id\": \"null\",\n  \"evidence_quote\": \"NOT_FOUND\",\n  \"evidence_region\": \"null\",\n  \"bbox_norm\": [null]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U08",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "variant": "scoped_full_page",
+    "page_ids": [
+      "ADT7320__p0009",
+      "ADT7320__p0002",
+      "ADT7320__p0011"
+    ],
+    "automatically_selected_region": null,
+    "answer": "240 ms",
+    "page_id": "ADT7320__p0009",
+    "evidence_quote": "In continuous conversion mode (default power-up mode), the ADT7320 runs an automatic conversion sequence. During this automatic conversion sequence, a conversion takes 240 ms to complete and the ADT7320 is continuously converting.",
+    "evidence_region": "Figure 11. Σ-∆ Modulator",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"240 ms\",\n  \"page_id\": \"ADT7320__p0009\",\n  \"evidence_quote\": \"In continuous conversion mode (default power-up mode), the ADT7320 runs an automatic conversion sequence. During this automatic conversion sequence, a conversion takes 240 ms to complete and the ADT7320 is continuously converting.\",\n  \"evidence_region\": \"Figure 11. Σ-∆ Modulator\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  },
+  {
+    "split": "challenge",
+    "id": "X-U08",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "variant": "scoped_auto_region",
+    "page_ids": [
+      "ADT7320__p0009",
+      "ADT7320__p0002",
+      "ADT7320__p0011"
+    ],
+    "automatically_selected_region": null,
+    "answer": "240 ms",
+    "page_id": "ADT7320__p0009",
+    "evidence_quote": "In continuous conversion mode (default power-up mode), the ADT7320 runs an automatic conversion sequence. During this automatic conversion sequence, a conversion takes 240 ms to complete and the ADT7320 is continuously converting.",
+    "evidence_region": "Figure 11. Σ-∆ Modulator",
+    "bbox_norm": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "parse_status": "OK",
+    "citation_in_retrieved_pages": true,
+    "raw_output": "```json\n{\n  \"answer\": \"240 ms\",\n  \"page_id\": \"ADT7320__p0009\",\n  \"evidence_quote\": \"In continuous conversion mode (default power-up mode), the ADT7320 runs an automatic conversion sequence. During this automatic conversion sequence, a conversion takes 240 ms to complete and the ADT7320 is continuously converting.\",\n  \"evidence_region\": \"Figure 11. Σ-∆ Modulator\",\n  \"bbox_norm\": [0.0, 0.0, 1.0, 1.0]\n}\n```",
+    "deterministic_gate": null
+  }
+]

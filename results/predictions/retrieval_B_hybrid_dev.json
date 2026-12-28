@@ -1,0 +1,4181 @@
+[
+    {
+        "id": "D-T01",
+        "query": "Component: ADXL335. How is displacement of the internal moving mass converted into an electrical sensing signal?",
+        "category": "text",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL335__p0010"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL335__p0010",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 10,
+                "score": 0.03252247488101534,
+                "dense_rank": 2,
+                "bm25_rank": 1,
+                "dense_score": 0.5550148487091064,
+                "bm25_score": 22.129470598690165,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0010__c002",
+                    "ADXL335__p0010__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0010__c002",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL337__p0010",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 10,
+                "score": 0.031746031746031744,
+                "dense_rank": 3,
+                "bm25_rank": 3,
+                "dense_score": 0.5528303980827332,
+                "bm25_score": 21.291837589042522,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0010__c003"
+                ],
+                "best_chunk_id": "ADXL337__p0010__c003",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL326__p0010",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 10,
+                "score": 0.0315136476426799,
+                "dense_rank": 5,
+                "bm25_rank": 2,
+                "dense_score": 0.4974220395088196,
+                "bm25_score": 21.45313255405998,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0010__c003"
+                ],
+                "best_chunk_id": "ADXL326__p0010__c003",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL377__p0008",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 8,
+                "score": 0.030303030303030304,
+                "dense_rank": 6,
+                "bm25_rank": 6,
+                "dense_score": 0.4837459623813629,
+                "bm25_score": 18.460173309684507,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0008__c001",
+                    "ADXL377__p0008__c003"
+                ],
+                "best_chunk_id": "ADXL377__p0008__c001",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL335__p0011",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 11,
+                "score": 0.03009207275993712,
+                "dense_rank": 1,
+                "bm25_rank": 13,
+                "dense_score": 0.5821945071220398,
+                "bm25_score": 14.459479323232522,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0011__c007",
+                    "ADXL335__p0011__c003"
+                ],
+                "best_chunk_id": "ADXL335__p0011__c007",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.029138513513513514,
+                "dense_rank": 14,
+                "bm25_rank": 4,
+                "dense_score": 0.43094927072525024,
+                "bm25_score": 20.99218304495073,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c002",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL335__p0001",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 1,
+                "score": 0.028991596638655463,
+                "dense_rank": 10,
+                "bm25_rank": 8,
+                "dense_score": 0.4548393487930298,
+                "bm25_score": 17.962496386505826,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0001__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0001__c001",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL345__p0012",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 12,
+                "score": 0.028991596638655463,
+                "dense_rank": 8,
+                "bm25_rank": 10,
+                "dense_score": 0.4769299030303955,
+                "bm25_score": 15.76820789476469,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0012__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0012__c003",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.027730294396961064,
+                "dense_rank": 21,
+                "bm25_rank": 5,
+                "dense_score": 0.41231513023376465,
+                "bm25_score": 18.893965094421777,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c006",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL337__p0001",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 1,
+                "score": 0.027071520029266508,
+                "dense_rank": 11,
+                "bm25_rank": 17,
+                "dense_score": 0.4507629871368408,
+                "bm25_score": 13.67138399595629,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0001__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0001__c001",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL326__p0001",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 1,
+                "score": 0.025478740668614087,
+                "dense_rank": 19,
+                "bm25_rank": 18,
+                "dense_score": 0.41527968645095825,
+                "bm25_score": 13.635738543103985,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0001__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0001__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL345__p0031",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 31,
+                "score": 0.025383141762452106,
+                "dense_rank": 12,
+                "bm25_rank": 27,
+                "dense_score": 0.4505128264427185,
+                "bm25_score": 12.528341194821312,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0031__c004",
+                    "ADXL345__p0031__c007"
+                ],
+                "best_chunk_id": "ADXL345__p0031__c004",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL345__p0001",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 1,
+                "score": 0.02538152610441767,
+                "dense_rank": 15,
+                "bm25_rank": 23,
+                "dense_score": 0.43032771348953247,
+                "bm25_score": 12.744052110343635,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0001__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0001__c003",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL377__p0009",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 9,
+                "score": 0.02418463239358762,
+                "dense_rank": 7,
+                "bm25_rank": 48,
+                "dense_score": 0.48140591382980347,
+                "bm25_score": 10.660012077377957,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0009__c007",
+                    "ADXL377__p0009__c004"
+                ],
+                "best_chunk_id": "ADXL377__p0009__c007",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0022",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 22,
+                "score": 0.024028361344537813,
+                "dense_rank": 4,
+                "bm25_rank": 59,
+                "dense_score": 0.5414875745773315,
+                "bm25_score": 9.613905958260862,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0022__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0022__c001",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL335__p0012",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 12,
+                "score": 0.023676099747828524,
+                "dense_rank": 23,
+                "bm25_rank": 26,
+                "dense_score": 0.39936596155166626,
+                "bm25_score": 12.55132418599331,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0012__c004",
+                    "ADXL335__p0012__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0012__c004",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL337__p0011",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 11,
+                "score": 0.0233423111453123,
+                "dense_rank": 9,
+                "bm25_rank": 53,
+                "dense_score": 0.4636897146701813,
+                "bm25_score": 10.365118052918255,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0011__c006",
+                    "ADXL337__p0011__c004"
+                ],
+                "best_chunk_id": "ADXL337__p0011__c006",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL362__p0043",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 43,
+                "score": 0.022856436866814926,
+                "dense_rank": 54,
+                "bm25_rank": 11,
+                "dense_score": 0.3263233006000519,
+                "bm25_score": 15.346301643686594,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0043__c005",
+                    "ADXL362__p0043__c007"
+                ],
+                "best_chunk_id": "ADXL362__p0043__c005",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL362__p0019",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 19,
+                "score": 0.022517394054395953,
+                "dense_rank": 33,
+                "bm25_rank": 25,
+                "dense_score": 0.3619610071182251,
+                "bm25_score": 12.567542037432824,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0019__c003",
+                    "ADXL362__p0019__c005"
+                ],
+                "best_chunk_id": "ADXL362__p0019__c003",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL362__p0016",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 16,
+                "score": 0.022352647352647352,
+                "dense_rank": 31,
+                "bm25_rank": 28,
+                "dense_score": 0.36287420988082886,
+                "bm25_score": 12.39464257384503,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0016__c001",
+                    "ADXL362__p0016__c006"
+                ],
+                "best_chunk_id": "ADXL362__p0016__c001",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03252247488101534,
+        "first_relevant_rank": 1,
+        "latency_ms": 15.60349999635946,
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 1.0
+    },
+    {
+        "id": "D-T02",
+        "query": "Component: ADXL345. When activity and inactivity detection are both enabled and the link bit is set, when does activity detection begin?",
+        "category": "text",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL345__p0026",
+            "ADXL345__p0030"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL345__p0026",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 26,
+                "score": 0.03252247488101534,
+                "dense_rank": 2,
+                "bm25_rank": 1,
+                "dense_score": 0.7310189008712769,
+                "bm25_score": 51.05197870343845,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0026__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0026__c002",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL362__p0016",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 16,
+                "score": 0.032018442622950824,
+                "dense_rank": 1,
+                "bm25_rank": 4,
+                "dense_score": 0.7825981974601746,
+                "bm25_score": 39.86445275468949,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0016__c006",
+                    "ADXL362__p0016__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0016__c006",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0015",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 15,
+                "score": 0.03200204813108039,
+                "dense_rank": 3,
+                "bm25_rank": 2,
+                "dense_score": 0.7290375232696533,
+                "bm25_score": 46.13831976633862,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0015__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0015__c004",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL362__p0031",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 31,
+                "score": 0.03125763125763126,
+                "dense_rank": 5,
+                "bm25_rank": 3,
+                "dense_score": 0.7139850854873657,
+                "bm25_score": 44.27236530205747,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0031__c002",
+                    "ADXL362__p0031__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0031__c002",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.030090497737556562,
+                "dense_rank": 8,
+                "bm25_rank": 5,
+                "dense_score": 0.6600592136383057,
+                "bm25_score": 38.48106401524258,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c001",
+                    "ADXL345__p0030__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL362__p0027",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 27,
+                "score": 0.029850746268656716,
+                "dense_rank": 7,
+                "bm25_rank": 7,
+                "dense_score": 0.6700748801231384,
+                "bm25_score": 34.54284583206969,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0027__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0027__c002",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL362__p0029",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 29,
+                "score": 0.029709507042253523,
+                "dense_rank": 4,
+                "bm25_rank": 11,
+                "dense_score": 0.7214472889900208,
+                "bm25_score": 31.933667672959146,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0029__c004",
+                    "ADXL362__p0029__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0029__c004",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL345__p0025",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 25,
+                "score": 0.02964426877470356,
+                "dense_rank": 6,
+                "bm25_rank": 9,
+                "dense_score": 0.6931834816932678,
+                "bm25_score": 33.06593347697512,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0025__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0025__c003",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL345__p0024",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 24,
+                "score": 0.02919863597612958,
+                "dense_rank": 9,
+                "bm25_rank": 8,
+                "dense_score": 0.6580040454864502,
+                "bm25_score": 34.19833732759674,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0024__c008"
+                ],
+                "best_chunk_id": "ADXL345__p0024__c008",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL362__p0043",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 43,
+                "score": 0.028850145288501453,
+                "dense_rank": 13,
+                "bm25_rank": 6,
+                "dense_score": 0.6226602792739868,
+                "bm25_score": 35.18784789296478,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0043__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0043__c003",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL362__p0036",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 36,
+                "score": 0.02857142857142857,
+                "dense_rank": 10,
+                "bm25_rank": 10,
+                "dense_score": 0.6458028554916382,
+                "bm25_score": 32.81379962931531,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0036__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0036__c002",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL362__p0017",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 17,
+                "score": 0.027402402402402402,
+                "dense_rank": 12,
+                "bm25_rank": 14,
+                "dense_score": 0.6243579387664795,
+                "bm25_score": 25.234635084126403,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0017__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0017__c002",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL345__p0020",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 20,
+                "score": 0.026875901875901876,
+                "dense_rank": 17,
+                "bm25_rank": 12,
+                "dense_score": 0.5408488512039185,
+                "bm25_score": 28.441197868868905,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0020__c001",
+                    "ADXL345__p0020__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0020__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL362__p0039",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 39,
+                "score": 0.02651914295749912,
+                "dense_rank": 18,
+                "bm25_rank": 13,
+                "dense_score": 0.5404157638549805,
+                "bm25_score": 27.1985922677243,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0039__c001",
+                    "ADXL362__p0039__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0039__c001",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL362__p0038",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 38,
+                "score": 0.0264301860545992,
+                "dense_rank": 11,
+                "bm25_rank": 21,
+                "dense_score": 0.6248105764389038,
+                "bm25_score": 22.31551136578554,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0038__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0038__c003",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL345__p0001",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 1,
+                "score": 0.025,
+                "dense_rank": 20,
+                "bm25_rank": 20,
+                "dense_score": 0.5227190256118774,
+                "bm25_score": 22.4341718059394,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0001__c003",
+                    "ADXL345__p0001__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0001__c003",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL345__p0023",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 23,
+                "score": 0.02452153110047847,
+                "dense_rank": 16,
+                "bm25_rank": 28,
+                "dense_score": 0.5659618973731995,
+                "bm25_score": 19.77015465063955,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0023__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0023__c002",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.024390243902439025,
+                "dense_rank": 22,
+                "bm25_rank": 22,
+                "dense_score": 0.514934778213501,
+                "bm25_score": 22.045036446265055,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c001",
+                    "ADXL362__p0013__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c001",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL362__p0041",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 41,
+                "score": 0.024222968043192763,
+                "dense_rank": 29,
+                "bm25_rank": 17,
+                "dense_score": 0.49268481135368347,
+                "bm25_score": 23.65941605075774,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0041__c003",
+                    "ADXL362__p0041__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0041__c003",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL345__p0027",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 27,
+                "score": 0.02381289865343728,
+                "dense_rank": 23,
+                "bm25_rank": 25,
+                "dense_score": 0.508393406867981,
+                "bm25_score": 20.988165070806215,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0027__c002",
+                    "ADXL345__p0027__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0027__c002",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03252247488101534,
+        "first_relevant_rank": 1,
+        "latency_ms": 15.676700000767596,
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 1.0
+    },
+    {
+        "id": "D-T03",
+        "query": "Component: ADXL362. What happens to the interrupt pins after executing a soft reset?",
+        "category": "text",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL362__p0028"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL362__p0028",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 28,
+                "score": 0.03278688524590164,
+                "dense_rank": 1,
+                "bm25_rank": 1,
+                "dense_score": 0.7066741585731506,
+                "bm25_score": 26.069884533743377,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0028__c006"
+                ],
+                "best_chunk_id": "ADXL362__p0028__c006",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL362__p0042",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 42,
+                "score": 0.030834914611005692,
+                "dense_rank": 2,
+                "bm25_rank": 8,
+                "dense_score": 0.6533102989196777,
+                "bm25_score": 16.125286354075854,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0042__c005",
+                    "ADXL362__p0042__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0042__c005",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0027",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 27,
+                "score": 0.03007688828584351,
+                "dense_rank": 6,
+                "bm25_rank": 7,
+                "dense_score": 0.5800632238388062,
+                "bm25_score": 16.244812350935277,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0027__c004",
+                    "ADXL362__p0027__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0027__c004",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.02964426877470356,
+                "dense_rank": 9,
+                "bm25_rank": 6,
+                "dense_score": 0.545803427696228,
+                "bm25_score": 17.69386199576103,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c002",
+                    "ADXL345__p0030__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c002",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL362__p0033",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 33,
+                "score": 0.029138513513513514,
+                "dense_rank": 4,
+                "bm25_rank": 14,
+                "dense_score": 0.6065676212310791,
+                "bm25_score": 14.378791277086885,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0033__c002",
+                    "ADXL362__p0033__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0033__c002",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL345__p0019",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 19,
+                "score": 0.028531243721117136,
+                "dense_rank": 3,
+                "bm25_rank": 19,
+                "dense_score": 0.6074908375740051,
+                "bm25_score": 13.153386466036858,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0019__c002",
+                    "ADXL345__p0019__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0019__c002",
+                "rank": 6
+            },
+            {
+                "page_id": "ADT7420__p0014",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 14,
+                "score": 0.027893738140417457,
+                "dense_rank": 25,
+                "bm25_rank": 2,
+                "dense_score": 0.48530134558677673,
+                "bm25_score": 20.02534964395645,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0014__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0014__c001",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL362__p0002",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 2,
+                "score": 0.027417840375586856,
+                "dense_rank": 11,
+                "bm25_rank": 15,
+                "dense_score": 0.5323809385299683,
+                "bm25_score": 14.168388258970252,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0002__c008"
+                ],
+                "best_chunk_id": "ADXL362__p0002__c008",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL345__p0021",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 21,
+                "score": 0.02690100430416069,
+                "dense_rank": 8,
+                "bm25_rank": 22,
+                "dense_score": 0.5545030832290649,
+                "bm25_score": 12.311482733506965,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0021__c006",
+                    "ADXL345__p0021__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0021__c006",
+                "rank": 9
+            },
+            {
+                "page_id": "ADT7410__p0014",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 14,
+                "score": 0.02580128205128205,
+                "dense_rank": 36,
+                "bm25_rank": 5,
+                "dense_score": 0.44903647899627686,
+                "bm25_score": 18.131306952970622,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0014__c005",
+                    "ADT7410__p0014__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0014__c005",
+                "rank": 10
+            },
+            {
+                "page_id": "ADT7310__p0014",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 14,
+                "score": 0.02513227513227513,
+                "dense_rank": 48,
+                "bm25_rank": 3,
+                "dense_score": 0.43222397565841675,
+                "bm25_score": 18.307267365237443,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0014__c001"
+                ],
+                "best_chunk_id": "ADT7310__p0014__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADT7320__p0020",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 20,
+                "score": 0.02501906941266209,
+                "dense_rank": 35,
+                "bm25_rank": 9,
+                "dense_score": 0.45237642526626587,
+                "bm25_score": 15.738606482375653,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0020__c002",
+                    "ADT7320__p0020__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0020__c002",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7320__p0013",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 13,
+                "score": 0.024474557522123894,
+                "dense_rank": 53,
+                "bm25_rank": 4,
+                "dense_score": 0.42463746666908264,
+                "bm25_score": 18.24782298008359,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0013__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0013__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADT7310__p0020",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 20,
+                "score": 0.024448419797257006,
+                "dense_rank": 26,
+                "bm25_rank": 18,
+                "dense_score": 0.4828234910964966,
+                "bm25_score": 13.72309696701419,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0020__c004"
+                ],
+                "best_chunk_id": "ADT7310__p0020__c004",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL362__p0016",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 16,
+                "score": 0.024322344322344324,
+                "dense_rank": 15,
+                "bm25_rank": 31,
+                "dense_score": 0.5159937739372253,
+                "bm25_score": 11.620791000895592,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0016__c005",
+                    "ADXL362__p0016__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0016__c005",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL362__p0041",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 41,
+                "score": 0.024089635854341734,
+                "dense_rank": 10,
+                "bm25_rank": 42,
+                "dense_score": 0.5345764756202698,
+                "bm25_score": 10.987996841961147,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0041__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0041__c001",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL362__p0039",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 39,
+                "score": 0.023952954675846242,
+                "dense_rank": 23,
+                "bm25_rank": 24,
+                "dense_score": 0.49049726128578186,
+                "bm25_score": 12.121312081153965,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0039__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0039__c001",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7320__p0019",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 19,
+                "score": 0.023856578204404292,
+                "dense_rank": 32,
+                "bm25_rank": 17,
+                "dense_score": 0.4639853835105896,
+                "bm25_score": 13.747135903206761,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0019__c003",
+                    "ADT7320__p0019__c004"
+                ],
+                "best_chunk_id": "ADT7320__p0019__c003",
+                "rank": 18
+            },
+            {
+                "page_id": "ADT7420__p0021",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 21,
+                "score": 0.023809523809523808,
+                "dense_rank": 45,
+                "bm25_rank": 10,
+                "dense_score": 0.43906843662261963,
+                "bm25_score": 15.560615992823688,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0021__c002",
+                    "ADT7420__p0021__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0021__c002",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.02369989165763814,
+                "dense_rank": 44,
+                "bm25_rank": 11,
+                "dense_score": 0.43948981165885925,
+                "bm25_score": 15.216533377398415,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c003",
+                    "ADXL362__p0013__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c003",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03278688524590164,
+        "first_relevant_rank": 1,
+        "latency_ms": 14.70109999354463,
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 1.0
+    },
+    {
+        "id": "D-B01",
+        "query": "Component: ADXL335. What storage temperature range is listed in the absolute maximum ratings table?",
+        "category": "table",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL335__p0004"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL335__p0004",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 4,
+                "score": 0.03278688524590164,
+                "dense_rank": 1,
+                "bm25_rank": 1,
+                "dense_score": 0.7169585227966309,
+                "bm25_score": 33.652285399106184,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0004__c001",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL326__p0004",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 4,
+                "score": 0.0315136476426799,
+                "dense_rank": 5,
+                "bm25_rank": 2,
+                "dense_score": 0.6824060678482056,
+                "bm25_score": 29.970876618071387,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0004__c001",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL337__p0004",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 4,
+                "score": 0.03149801587301587,
+                "dense_rank": 4,
+                "bm25_rank": 3,
+                "dense_score": 0.6858417987823486,
+                "bm25_score": 29.970876618071387,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0004__c001",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL362__p0006",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 6,
+                "score": 0.03125763125763126,
+                "dense_rank": 3,
+                "bm25_rank": 5,
+                "dense_score": 0.6950439214706421,
+                "bm25_score": 27.608606498673073,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0006__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0006__c001",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL345__p0005",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 5,
+                "score": 0.031054405392392875,
+                "dense_rank": 2,
+                "bm25_rank": 7,
+                "dense_score": 0.7155008316040039,
+                "bm25_score": 23.974667559484576,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0005__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0005__c002",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL377__p0004",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 4,
+                "score": 0.030117753623188408,
+                "dense_rank": 9,
+                "bm25_rank": 4,
+                "dense_score": 0.608182430267334,
+                "bm25_score": 29.279572278727247,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL377__p0004__c001",
+                "rank": 6
+            },
+            {
+                "page_id": "ADT7310__p0005",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 5,
+                "score": 0.027650648360030512,
+                "dense_rank": 16,
+                "bm25_rank": 9,
+                "dense_score": 0.5702030658721924,
+                "bm25_score": 21.84740406211107,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0005__c003",
+                    "ADT7310__p0005__c001"
+                ],
+                "best_chunk_id": "ADT7310__p0005__c003",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL377__p0002",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 2,
+                "score": 0.02749719416386083,
+                "dense_rank": 6,
+                "bm25_rank": 21,
+                "dense_score": 0.6348881721496582,
+                "bm25_score": 14.853223242755165,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0002__c012",
+                    "ADXL377__p0002__c006"
+                ],
+                "best_chunk_id": "ADXL377__p0002__c012",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL335__p0013",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 13,
+                "score": 0.02712049508554787,
+                "dense_rank": 7,
+                "bm25_rank": 22,
+                "dense_score": 0.6183207035064697,
+                "bm25_score": 14.188194334388756,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0013__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0013__c001",
+                "rank": 9
+            },
+            {
+                "page_id": "ADT7410__p0005",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 5,
+                "score": 0.02694394213381555,
+                "dense_rank": 19,
+                "bm25_rank": 10,
+                "dense_score": 0.5671187043190002,
+                "bm25_score": 21.347093017808884,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0005__c003",
+                    "ADT7410__p0005__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0005__c003",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL362__p0002",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 2,
+                "score": 0.025989268947015427,
+                "dense_rank": 11,
+                "bm25_rank": 24,
+                "dense_score": 0.5949077010154724,
+                "bm25_score": 13.909896977348414,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0002__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0002__c004",
+                "rank": 11
+            },
+            {
+                "page_id": "ADT7420__p0002",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 2,
+                "score": 0.025859192525859193,
+                "dense_rank": 21,
+                "bm25_rank": 14,
+                "dense_score": 0.5651220679283142,
+                "bm25_score": 15.818722467651979,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0002__c001",
+                    "ADT7420__p0002__c009"
+                ],
+                "best_chunk_id": "ADT7420__p0002__c001",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL337__p0013",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 13,
+                "score": 0.025458570524984188,
+                "dense_rank": 8,
+                "bm25_rank": 33,
+                "dense_score": 0.61417555809021,
+                "bm25_score": 12.073703571614619,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0013__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0013__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADT7420__p0006",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 6,
+                "score": 0.02507351803126451,
+                "dense_rank": 31,
+                "bm25_rank": 11,
+                "dense_score": 0.5571139454841614,
+                "bm25_score": 21.347093017808884,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0006__c003",
+                    "ADT7420__p0006__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0006__c003",
+                "rank": 14
+            },
+            {
+                "page_id": "ADT7320__p0005",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 5,
+                "score": 0.02501516070345664,
+                "dense_rank": 37,
+                "bm25_rank": 8,
+                "dense_score": 0.5481501221656799,
+                "bm25_score": 21.903932354087996,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0005__c003",
+                    "ADT7320__p0005__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0005__c003",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL326__p0013",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 13,
+                "score": 0.024758454106280192,
+                "dense_rank": 12,
+                "bm25_rank": 32,
+                "dense_score": 0.5943343639373779,
+                "bm25_score": 12.102629739438877,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0013__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0013__c001",
+                "rank": 16
+            },
+            {
+                "page_id": "ADT7320__p0002",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 2,
+                "score": 0.023333333333333334,
+                "dense_rank": 40,
+                "bm25_rank": 15,
+                "dense_score": 0.5409995317459106,
+                "bm25_score": 15.705290702318454,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0002__c002",
+                    "ADT7320__p0002__c009"
+                ],
+                "best_chunk_id": "ADT7320__p0002__c002",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7410__p0002",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 2,
+                "score": 0.02216690374585111,
+                "dense_rank": 51,
+                "bm25_rank": 16,
+                "dense_score": 0.5299713015556335,
+                "bm25_score": 15.483238500594346,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0002__c001",
+                    "ADT7410__p0002__c008"
+                ],
+                "best_chunk_id": "ADT7410__p0002__c001",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL337__p0002",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 2,
+                "score": 0.021994824747118325,
+                "dense_rank": 49,
+                "bm25_rank": 18,
+                "dense_score": 0.5314570665359497,
+                "bm25_score": 15.26737781249402,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0002__c006",
+                    "ADXL337__p0002__c007"
+                ],
+                "best_chunk_id": "ADXL337__p0002__c006",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL345__p0002",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 2,
+                "score": 0.02135388002201431,
+                "dense_rank": 55,
+                "bm25_rank": 19,
+                "dense_score": 0.5240663290023804,
+                "bm25_score": 14.954641000691502,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0002__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0002__c004",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03278688524590164,
+        "first_relevant_rank": 1,
+        "latency_ms": 13.097099988954142,
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 1.0
+    },
+    {
+        "id": "D-B02",
+        "query": "Component: ADXL345. Which FIFO mode is selected when bits D7 and D6 are both set to 1?",
+        "category": "table",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL345__p0028"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL345__p0021",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 21,
+                "score": 0.03225806451612903,
+                "dense_rank": 2,
+                "bm25_rank": 2,
+                "dense_score": 0.6716473698616028,
+                "bm25_score": 28.60612184467557,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0021__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0021__c001",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL345__p0028",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 28,
+                "score": 0.032018442622950824,
+                "dense_rank": 4,
+                "bm25_rank": 1,
+                "dense_score": 0.6657590866088867,
+                "bm25_score": 31.307336898074727,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0028__c001",
+                    "ADXL345__p0028__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0028__c001",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0041",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 41,
+                "score": 0.030886196246139225,
+                "dense_rank": 1,
+                "bm25_rank": 9,
+                "dense_score": 0.6966754198074341,
+                "bm25_score": 18.541527704310184,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0041__c004",
+                    "ADXL362__p0041__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0041__c004",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL345__p0027",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 27,
+                "score": 0.030330882352941176,
+                "dense_rank": 8,
+                "bm25_rank": 4,
+                "dense_score": 0.614332914352417,
+                "bm25_score": 23.71267512542128,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0027__c003",
+                    "ADXL345__p0027__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0027__c003",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL362__p0043",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 43,
+                "score": 0.030303030303030304,
+                "dense_rank": 6,
+                "bm25_rank": 6,
+                "dense_score": 0.6283751726150513,
+                "bm25_score": 19.42439872567251,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0043__c001",
+                    "ADXL362__p0043__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0043__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL362__p0033",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 33,
+                "score": 0.0288981288981289,
+                "dense_rank": 5,
+                "bm25_rank": 14,
+                "dense_score": 0.6559364199638367,
+                "bm25_score": 17.795760110600764,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0033__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0033__c001",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL345__p0025",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 25,
+                "score": 0.02871794871794872,
+                "dense_rank": 15,
+                "bm25_rank": 5,
+                "dense_score": 0.553120493888855,
+                "bm25_score": 22.399091814697062,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0025__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0025__c006",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL362__p0032",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 32,
+                "score": 0.028693528693528692,
+                "dense_rank": 3,
+                "bm25_rank": 18,
+                "dense_score": 0.6699425578117371,
+                "bm25_score": 17.073775499438412,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0032__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0032__c001",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL362__p0042",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 42,
+                "score": 0.027777777777777776,
+                "dense_rank": 12,
+                "bm25_rank": 12,
+                "dense_score": 0.5927517414093018,
+                "bm25_score": 18.05513860847613,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0042__c002",
+                    "ADXL362__p0042__c005"
+                ],
+                "best_chunk_id": "ADXL362__p0042__c002",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL345__p0026",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 26,
+                "score": 0.026742581090407176,
+                "dense_rank": 32,
+                "bm25_rank": 3,
+                "dense_score": 0.49364280700683594,
+                "bm25_score": 24.669254732652462,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0026__c006",
+                    "ADXL345__p0026__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0026__c006",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL362__p0040",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 40,
+                "score": 0.0261986301369863,
+                "dense_rank": 13,
+                "bm25_rank": 20,
+                "dense_score": 0.5742483139038086,
+                "bm25_score": 16.994945480184285,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0040__c004",
+                    "ADXL362__p0040__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0040__c004",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL345__p0032",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 32,
+                "score": 0.025978407557354925,
+                "dense_rank": 18,
+                "bm25_rank": 16,
+                "dense_score": 0.5336547493934631,
+                "bm25_score": 17.39146950183028,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0032__c005"
+                ],
+                "best_chunk_id": "ADXL345__p0032__c005",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7420__p0014",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 14,
+                "score": 0.02541827541827542,
+                "dense_rank": 14,
+                "bm25_rank": 24,
+                "dense_score": 0.567208468914032,
+                "bm25_score": 16.709999178891188,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0014__c004",
+                    "ADT7420__p0014__c003"
+                ],
+                "best_chunk_id": "ADT7420__p0014__c004",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL345__p0020",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 20,
+                "score": 0.025326537113730486,
+                "dense_rank": 26,
+                "bm25_rank": 13,
+                "dense_score": 0.5072468519210815,
+                "bm25_score": 17.912462267913817,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0020__c002",
+                    "ADXL345__p0020__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0020__c002",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.02482636323333826,
+                "dense_rank": 41,
+                "bm25_rank": 7,
+                "dense_score": 0.4825744926929474,
+                "bm25_score": 19.228710849034922,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c002",
+                    "ADXL345__p0030__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c002",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL362__p0027",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 27,
+                "score": 0.024593763724198508,
+                "dense_rank": 9,
+                "bm25_rank": 39,
+                "dense_score": 0.6120260953903198,
+                "bm25_score": 14.744024596300399,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0027__c004",
+                    "ADXL362__p0027__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0027__c004",
+                "rank": 16
+            },
+            {
+                "page_id": "ADT7410__p0014",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 14,
+                "score": 0.023965141612200435,
+                "dense_rank": 48,
+                "bm25_rank": 8,
+                "dense_score": 0.4752967357635498,
+                "bm25_score": 19.20745653967695,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0014__c005",
+                    "ADT7410__p0014__c003"
+                ],
+                "best_chunk_id": "ADT7410__p0014__c005",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7410__p0013",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 13,
+                "score": 0.02362531085935341,
+                "dense_rank": 34,
+                "bm25_rank": 17,
+                "dense_score": 0.49207374453544617,
+                "bm25_score": 17.084164971058286,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0013__c007"
+                ],
+                "best_chunk_id": "ADT7410__p0013__c007",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL345__p0024",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 24,
+                "score": 0.023518469306404464,
+                "dense_rank": 46,
+                "bm25_rank": 11,
+                "dense_score": 0.4804977774620056,
+                "bm25_score": 18.31158772702633,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0024__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0024__c006",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL362__p0031",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 31,
+                "score": 0.0227390180878553,
+                "dense_rank": 30,
+                "bm25_rank": 26,
+                "dense_score": 0.49869921803474426,
+                "bm25_score": 16.176930179820502,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0031__c003",
+                    "ADXL362__p0031__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0031__c003",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03225806451612903,
+        "first_relevant_rank": 2,
+        "latency_ms": 14.25069999822881,
+        "hit_at_1": 0,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 0.5
+    },
+    {
+        "id": "D-B03",
+        "query": "Component: ADT7410. What is the minimum SCL low pulse width in the I2C timing specifications?",
+        "category": "table",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADT7410__p0004"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADT7410__p0004",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 4,
+                "score": 0.03252247488101534,
+                "dense_rank": 2,
+                "bm25_rank": 1,
+                "dense_score": 0.6837117671966553,
+                "bm25_score": 33.1438383849144,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0004__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0004__c001",
+                "rank": 1
+            },
+            {
+                "page_id": "ADT7420__p0005",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 5,
+                "score": 0.03252247488101534,
+                "dense_rank": 1,
+                "bm25_rank": 2,
+                "dense_score": 0.7040621042251587,
+                "bm25_score": 30.56910924199007,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0005__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0005__c001",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL345__p0018",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 18,
+                "score": 0.030776515151515152,
+                "dense_rank": 4,
+                "bm25_rank": 6,
+                "dense_score": 0.586293637752533,
+                "bm25_score": 21.181644400455717,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0018__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0018__c004",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL345__p0016",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 16,
+                "score": 0.03055037313432836,
+                "dense_rank": 7,
+                "bm25_rank": 4,
+                "dense_score": 0.5511853098869324,
+                "bm25_score": 21.790481033307238,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0016__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0016__c002",
+                "rank": 4
+            },
+            {
+                "page_id": "ADT7410__p0017",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 17,
+                "score": 0.02976190476190476,
+                "dense_rank": 12,
+                "bm25_rank": 3,
+                "dense_score": 0.5158597230911255,
+                "bm25_score": 23.91355466814752,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0017__c003",
+                    "ADT7410__p0017__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0017__c003",
+                "rank": 5
+            },
+            {
+                "page_id": "ADT7420__p0017",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 17,
+                "score": 0.029418126757516764,
+                "dense_rank": 9,
+                "bm25_rank": 7,
+                "dense_score": 0.5260066390037537,
+                "bm25_score": 20.375743118616363,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0017__c003",
+                    "ADT7420__p0017__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0017__c003",
+                "rank": 6
+            },
+            {
+                "page_id": "ADT7310__p0004",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 4,
+                "score": 0.02904040404040404,
+                "dense_rank": 6,
+                "bm25_rank": 12,
+                "dense_score": 0.5651766061782837,
+                "bm25_score": 17.974444313574605,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0004__c001"
+                ],
+                "best_chunk_id": "ADT7310__p0004__c001",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL362__p0024",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 24,
+                "score": 0.02854251012145749,
+                "dense_rank": 5,
+                "bm25_rank": 16,
+                "dense_score": 0.568109393119812,
+                "bm25_score": 16.955007014234706,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0024__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0024__c001",
+                "rank": 8
+            },
+            {
+                "page_id": "ADT7320__p0004",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 4,
+                "score": 0.028370221327967807,
+                "dense_rank": 10,
+                "bm25_rank": 11,
+                "dense_score": 0.5250623822212219,
+                "bm25_score": 18.029916457883978,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0004__c002"
+                ],
+                "best_chunk_id": "ADT7320__p0004__c002",
+                "rank": 9
+            },
+            {
+                "page_id": "ADT7420__p0002",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 2,
+                "score": 0.027777777777777776,
+                "dense_rank": 3,
+                "bm25_rank": 24,
+                "dense_score": 0.6424847841262817,
+                "bm25_score": 15.243962253525844,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0002__c008"
+                ],
+                "best_chunk_id": "ADT7420__p0002__c008",
+                "rank": 10
+            },
+            {
+                "page_id": "ADT7410__p0006",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 6,
+                "score": 0.027364110201042444,
+                "dense_rank": 19,
+                "bm25_rank": 8,
+                "dense_score": 0.4941278100013733,
+                "bm25_score": 20.060834019752672,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0006__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0006__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADT7410__p0002",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 2,
+                "score": 0.026631393298059962,
+                "dense_rank": 21,
+                "bm25_rank": 10,
+                "dense_score": 0.49099233746528625,
+                "bm25_score": 18.054160272871137,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0002__c007"
+                ],
+                "best_chunk_id": "ADT7410__p0002__c007",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7420__p0007",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 7,
+                "score": 0.026334026334026334,
+                "dense_rank": 14,
+                "bm25_rank": 18,
+                "dense_score": 0.510494589805603,
+                "bm25_score": 16.177972072305415,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0007__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0007__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL345__p0014",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 14,
+                "score": 0.026153846153846153,
+                "dense_rank": 18,
+                "bm25_rank": 15,
+                "dense_score": 0.49620944261550903,
+                "bm25_score": 17.045627209834365,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0014__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0014__c002",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0021",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 21,
+                "score": 0.024961240310077522,
+                "dense_rank": 15,
+                "bm25_rank": 26,
+                "dense_score": 0.5053629875183105,
+                "bm25_score": 14.38805980099617,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0021__c005"
+                ],
+                "best_chunk_id": "ADXL345__p0021__c005",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL345__p0006",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 6,
+                "score": 0.024568195354377605,
+                "dense_rank": 32,
+                "bm25_rank": 13,
+                "dense_score": 0.4708253741264343,
+                "bm25_score": 17.39131588901145,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0006__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0006__c002",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL362__p0043",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 43,
+                "score": 0.024080267558528427,
+                "dense_rank": 55,
+                "bm25_rank": 5,
+                "dense_score": 0.4314384460449219,
+                "bm25_score": 21.31761302307644,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0043__c008",
+                    "ADXL362__p0043__c007"
+                ],
+                "best_chunk_id": "ADXL362__p0043__c008",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7410__p0001",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 1,
+                "score": 0.023976023976023976,
+                "dense_rank": 31,
+                "bm25_rank": 17,
+                "dense_score": 0.4729045629501343,
+                "bm25_score": 16.344885867185596,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0001__c003",
+                    "ADT7410__p0001__c004"
+                ],
+                "best_chunk_id": "ADT7410__p0001__c003",
+                "rank": 18
+            },
+            {
+                "page_id": "ADT7410__p0009",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 9,
+                "score": 0.023839931885908897,
+                "dense_rank": 27,
+                "bm25_rank": 21,
+                "dense_score": 0.4794003963470459,
+                "bm25_score": 15.779042310575285,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0009__c003",
+                    "ADT7410__p0009__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0009__c003",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL345__p0017",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 17,
+                "score": 0.023399014778325122,
+                "dense_rank": 24,
+                "bm25_rank": 27,
+                "dense_score": 0.48626524209976196,
+                "bm25_score": 14.106330383159854,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0017__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0017__c001",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03252247488101534,
+        "first_relevant_rank": 1,
+        "latency_ms": 13.202000001911074,
+        "hit_at_1": 1,
+        "hit_at_3": 1,
+        "hit_at_5": 1,
+        "hit_at_10": 1,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 1.0
+    },
+    {
+        "id": "D-D01",
+        "query": "Component: ADXL335. In the top-view pin configuration drawing, toward which edge of the package does the positive X-axis arrow point?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL335__p0005"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL335__p0011",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 11,
+                "score": 0.03128054740957967,
+                "dense_rank": 2,
+                "bm25_rank": 6,
+                "dense_score": 0.5165880918502808,
+                "bm25_score": 25.546732041394744,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0011__c007"
+                ],
+                "best_chunk_id": "ADXL335__p0011__c007",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL335__p0014",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 14,
+                "score": 0.03076923076923077,
+                "dense_rank": 5,
+                "bm25_rank": 5,
+                "dense_score": 0.47588270902633667,
+                "bm25_score": 25.731953228201753,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0014__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0014__c001",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0042",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 42,
+                "score": 0.03028233151183971,
+                "dense_rank": 12,
+                "bm25_rank": 1,
+                "dense_score": 0.44112855195999146,
+                "bm25_score": 29.404642827461885,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0042__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0042__c002",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL337__p0012",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 12,
+                "score": 0.02919863597612958,
+                "dense_rank": 8,
+                "bm25_rank": 9,
+                "dense_score": 0.4612526297569275,
+                "bm25_score": 24.261264083420542,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0012__c005",
+                    "ADXL337__p0012__c004"
+                ],
+                "best_chunk_id": "ADXL337__p0012__c005",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL337__p0014",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 14,
+                "score": 0.029138513513513514,
+                "dense_rank": 4,
+                "bm25_rank": 14,
+                "dense_score": 0.480133056640625,
+                "bm25_score": 22.605974023021226,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0014__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0014__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL345__p0031",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 31,
+                "score": 0.02904040404040404,
+                "dense_rank": 6,
+                "bm25_rank": 12,
+                "dense_score": 0.47001588344573975,
+                "bm25_score": 22.8874065146587,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0031__c001",
+                    "ADXL345__p0031__c008"
+                ],
+                "best_chunk_id": "ADXL345__p0031__c001",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL337__p0011",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 11,
+                "score": 0.02788769549651404,
+                "dense_rank": 1,
+                "bm25_rank": 27,
+                "dense_score": 0.558426022529602,
+                "bm25_score": 20.465175507154704,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0011__c007",
+                    "ADXL337__p0011__c006"
+                ],
+                "best_chunk_id": "ADXL337__p0011__c007",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL377__p0009",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 9,
+                "score": 0.027650648360030512,
+                "dense_rank": 9,
+                "bm25_rank": 16,
+                "dense_score": 0.4502655565738678,
+                "bm25_score": 22.51421640039562,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0009__c007"
+                ],
+                "best_chunk_id": "ADXL377__p0009__c007",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL335__p0012",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 12,
+                "score": 0.027583600982429624,
+                "dense_rank": 19,
+                "bm25_rank": 7,
+                "dense_score": 0.4183387756347656,
+                "bm25_score": 25.518529040940138,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0012__c004"
+                ],
+                "best_chunk_id": "ADXL335__p0012__c004",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL326__p0014",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 14,
+                "score": 0.026279628993473032,
+                "dense_rank": 11,
+                "bm25_rank": 22,
+                "dense_score": 0.4413954019546509,
+                "bm25_score": 20.910077137621972,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0014__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0014__c001",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL377__p0012",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 12,
+                "score": 0.026279628993473032,
+                "dense_rank": 22,
+                "bm25_rank": 11,
+                "dense_score": 0.4144023656845093,
+                "bm25_score": 23.539382016516697,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0012__c001"
+                ],
+                "best_chunk_id": "ADXL377__p0012__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL335__p0010",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 10,
+                "score": 0.024489795918367346,
+                "dense_rank": 38,
+                "bm25_rank": 10,
+                "dense_score": 0.3889060318470001,
+                "bm25_score": 24.13156643777504,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0010__c001",
+                    "ADXL335__p0010__c002"
+                ],
+                "best_chunk_id": "ADXL335__p0010__c001",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7420__p0024",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 24,
+                "score": 0.024224945926459983,
+                "dense_rank": 35,
+                "bm25_rank": 13,
+                "dense_score": 0.3958544135093689,
+                "bm25_score": 22.657102961191413,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0024__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0024__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL345__p0034",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 34,
+                "score": 0.02371967654986523,
+                "dense_rank": 10,
+                "bm25_rank": 46,
+                "dense_score": 0.4464663863182068,
+                "bm25_score": 18.503399665961943,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0034__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0034__c002",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL377__p0008",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 8,
+                "score": 0.02328042328042328,
+                "dense_rank": 75,
+                "bm25_rank": 3,
+                "dense_score": 0.34413644671440125,
+                "bm25_score": 27.154559550629813,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0008__c002"
+                ],
+                "best_chunk_id": "ADXL377__p0008__c002",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL345__p0033",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 33,
+                "score": 0.02303921568627451,
+                "dense_rank": 60,
+                "bm25_rank": 8,
+                "dense_score": 0.3631649613380432,
+                "bm25_score": 24.336056114656653,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0033__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0033__c004",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL337__p0010",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 10,
+                "score": 0.02262443438914027,
+                "dense_rank": 18,
+                "bm25_rank": 42,
+                "dense_score": 0.4194297790527344,
+                "bm25_score": 18.84899762551196,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0010__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0010__c001",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL335__p0005",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 5,
+                "score": 0.02226190476190476,
+                "dense_rank": 15,
+                "bm25_rank": 52,
+                "dense_score": 0.43253010511398315,
+                "bm25_score": 18.05355905300016,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0005__c002",
+                    "ADXL335__p0005__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0005__c002",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL377__p0005",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 5,
+                "score": 0.0222522744037374,
+                "dense_rank": 23,
+                "bm25_rank": 38,
+                "dense_score": 0.41416043043136597,
+                "bm25_score": 19.253801505239466,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0005__c001"
+                ],
+                "best_chunk_id": "ADXL377__p0005__c001",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL362__p0026",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 26,
+                "score": 0.02159090909090909,
+                "dense_rank": 50,
+                "bm25_rank": 20,
+                "dense_score": 0.3689318001270294,
+                "bm25_score": 21.37029052504729,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0026__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0026__c004",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03128054740957967,
+        "first_relevant_rank": 18,
+        "latency_ms": 15.002000000094995,
+        "hit_at_1": 0,
+        "hit_at_3": 0,
+        "hit_at_5": 0,
+        "hit_at_10": 0,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 0.0
+    },
+    {
+        "id": "D-D02",
+        "query": "Component: ADXL362. In the wake-up mode current consumption histogram, approximately what percentage of the population is represented by the tallest bin?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADXL362__p0011"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL362__p0015",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 15,
+                "score": 0.03177805800756621,
+                "dense_rank": 1,
+                "bm25_rank": 5,
+                "dense_score": 0.5353273153305054,
+                "bm25_score": 31.372023665204118,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0015__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0015__c002",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.03131881575727918,
+                "dense_rank": 7,
+                "bm25_rank": 1,
+                "dense_score": 0.4741672873497009,
+                "bm25_score": 42.59311946673984,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c002",
+                    "ADXL362__p0013__c006"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c002",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0036",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 36,
+                "score": 0.03128054740957967,
+                "dense_rank": 6,
+                "bm25_rank": 2,
+                "dense_score": 0.4777909815311432,
+                "bm25_score": 33.96784840006384,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0036__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0036__c002",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL362__p0001",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 1,
+                "score": 0.030536130536130537,
+                "dense_rank": 5,
+                "bm25_rank": 6,
+                "dense_score": 0.4797322452068329,
+                "bm25_score": 28.32730465458067,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0001__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0001__c002",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL362__p0029",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 29,
+                "score": 0.029910714285714284,
+                "dense_rank": 4,
+                "bm25_rank": 10,
+                "dense_score": 0.48582231998443604,
+                "bm25_score": 24.91436587655059,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0029__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0029__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL345__p0004",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 4,
+                "score": 0.028531243721117136,
+                "dense_rank": 19,
+                "bm25_rank": 3,
+                "dense_score": 0.43519264459609985,
+                "bm25_score": 33.381347105853294,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0004__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0004__c004",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL345__p0013",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 13,
+                "score": 0.02821939586645469,
+                "dense_rank": 8,
+                "bm25_rank": 14,
+                "dense_score": 0.4671560823917389,
+                "bm25_score": 22.842023088709926,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0013__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0013__c003",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL362__p0017",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 17,
+                "score": 0.028125,
+                "dense_rank": 20,
+                "bm25_rank": 4,
+                "dense_score": 0.43447738885879517,
+                "bm25_score": 31.421157393462916,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0017__c003",
+                    "ADXL362__p0017__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0017__c003",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL362__p0019",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 19,
+                "score": 0.02782608695652174,
+                "dense_rank": 15,
+                "bm25_rank": 9,
+                "dense_score": 0.44288843870162964,
+                "bm25_score": 26.263262686660653,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0019__c001",
+                    "ADXL362__p0019__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0019__c001",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL362__p0038",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 38,
+                "score": 0.027650648360030512,
+                "dense_rank": 9,
+                "bm25_rank": 16,
+                "dense_score": 0.46345803141593933,
+                "bm25_score": 22.307609172067934,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0038__c002",
+                    "ADXL362__p0038__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0038__c002",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL362__p0011",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 11,
+                "score": 0.027071520029266508,
+                "dense_rank": 17,
+                "bm25_rank": 11,
+                "dense_score": 0.4394490718841553,
+                "bm25_score": 24.84825734084387,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0011__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0011__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL362__p0040",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 40,
+                "score": 0.025035205758097326,
+                "dense_rank": 23,
+                "bm25_rank": 17,
+                "dense_score": 0.42201536893844604,
+                "bm25_score": 22.17380553190224,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0040__c005",
+                    "ADXL362__p0040__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0040__c005",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL362__p0014",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 14,
+                "score": 0.02490996398559424,
+                "dense_rank": 38,
+                "bm25_rank": 8,
+                "dense_score": 0.37838977575302124,
+                "bm25_score": 26.367968070579547,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0014__c001",
+                    "ADXL362__p0014__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0014__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL326__p0012",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 12,
+                "score": 0.02482636323333826,
+                "dense_rank": 41,
+                "bm25_rank": 7,
+                "dense_score": 0.3637462854385376,
+                "bm25_score": 27.429094801809107,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0012__c002",
+                    "ADXL326__p0012__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0012__c002",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.024696969696969696,
+                "dense_rank": 28,
+                "bm25_rank": 15,
+                "dense_score": 0.4084537923336029,
+                "bm25_score": 22.815704390412627,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c003",
+                    "ADXL345__p0030__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c003",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL362__p0026",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 26,
+                "score": 0.02454080096356519,
+                "dense_rank": 22,
+                "bm25_rank": 21,
+                "dense_score": 0.4225718677043915,
+                "bm25_score": 21.42851057598311,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0026__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0026__c001",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL337__p0012",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 12,
+                "score": 0.02441520467836257,
+                "dense_rank": 35,
+                "bm25_rank": 12,
+                "dense_score": 0.38111037015914917,
+                "bm25_score": 24.113125871807107,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0012__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0012__c001",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL362__p0016",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 16,
+                "score": 0.024184149184149184,
+                "dense_rank": 18,
+                "bm25_rank": 28,
+                "dense_score": 0.4360465407371521,
+                "bm25_score": 20.625158029550533,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0016__c003",
+                    "ADXL362__p0016__c005"
+                ],
+                "best_chunk_id": "ADXL362__p0016__c003",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL345__p0026",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 26,
+                "score": 0.022657450076804916,
+                "dense_rank": 24,
+                "bm25_rank": 33,
+                "dense_score": 0.42001596093177795,
+                "bm25_score": 20.216737712745672,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0026__c002",
+                    "ADXL345__p0026__c007"
+                ],
+                "best_chunk_id": "ADXL345__p0026__c002",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL335__p0012",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 12,
+                "score": 0.021586799276672695,
+                "dense_rank": 52,
+                "bm25_rank": 19,
+                "dense_score": 0.3470729887485504,
+                "bm25_score": 21.70589847245172,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0012__c002"
+                ],
+                "best_chunk_id": "ADXL335__p0012__c002",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03177805800756621,
+        "first_relevant_rank": 11,
+        "latency_ms": 15.64709999365732,
+        "hit_at_1": 0,
+        "hit_at_3": 0,
+        "hit_at_5": 0,
+        "hit_at_10": 0,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 0.0
+    },
+    {
+        "id": "D-D03",
+        "query": "Component: ADT7420. Which two temperature comparators feed the INT output in the functional block diagram?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_page_ids": [
+            "ADT7420__p0001"
+        ],
+        "ranked_pages": [
+            {
+                "page_id": "ADT7410__p0021",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 21,
+                "score": 0.02862400327131466,
+                "dense_rank": 7,
+                "bm25_rank": 13,
+                "dense_score": 0.6515814065933228,
+                "bm25_score": 16.09692484939384,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0021__c004",
+                    "ADT7410__p0021__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0021__c004",
+                "rank": 1
+            },
+            {
+                "page_id": "ADT7310__p0002",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 2,
+                "score": 0.028594771241830064,
+                "dense_rank": 8,
+                "bm25_rank": 12,
+                "dense_score": 0.6362630724906921,
+                "bm25_score": 16.667182483050773,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0002__c003"
+                ],
+                "best_chunk_id": "ADT7310__p0002__c003",
+                "rank": 2
+            },
+            {
+                "page_id": "ADT7420__p0011",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 11,
+                "score": 0.028381642512077296,
+                "dense_rank": 12,
+                "bm25_rank": 9,
+                "dense_score": 0.6334898471832275,
+                "bm25_score": 17.86094916448688,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0011__c003",
+                    "ADT7420__p0011__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0011__c003",
+                "rank": 3
+            },
+            {
+                "page_id": "ADT7420__p0021",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 21,
+                "score": 0.02803921568627451,
+                "dense_rank": 15,
+                "bm25_rank": 8,
+                "dense_score": 0.623638391494751,
+                "bm25_score": 18.262359452406386,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0021__c003",
+                    "ADT7420__p0021__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0021__c003",
+                "rank": 4
+            },
+            {
+                "page_id": "ADT7410__p0001",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 1,
+                "score": 0.027972027972027972,
+                "dense_rank": 18,
+                "bm25_rank": 6,
+                "dense_score": 0.6153433322906494,
+                "bm25_score": 18.638653865479615,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0001__c004"
+                ],
+                "best_chunk_id": "ADT7410__p0001__c004",
+                "rank": 5
+            },
+            {
+                "page_id": "ADT7310__p0001",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 1,
+                "score": 0.026973565905412694,
+                "dense_rank": 23,
+                "bm25_rank": 7,
+                "dense_score": 0.6023942828178406,
+                "bm25_score": 18.285398857908643,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0001__c004"
+                ],
+                "best_chunk_id": "ADT7310__p0001__c004",
+                "rank": 6
+            },
+            {
+                "page_id": "ADT7320__p0020",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 20,
+                "score": 0.025849212924606464,
+                "dense_rank": 11,
+                "bm25_rank": 25,
+                "dense_score": 0.6350831389427185,
+                "bm25_score": 14.729757322850759,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0020__c004",
+                    "ADT7320__p0020__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0020__c004",
+                "rank": 7
+            },
+            {
+                "page_id": "ADT7310__p0021",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 21,
+                "score": 0.025503573749187783,
+                "dense_rank": 21,
+                "bm25_rank": 16,
+                "dense_score": 0.6090221405029297,
+                "bm25_score": 15.852747082870142,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0021__c001"
+                ],
+                "best_chunk_id": "ADT7310__p0021__c001",
+                "rank": 8
+            },
+            {
+                "page_id": "ADT7420__p0022",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 22,
+                "score": 0.02532201405152225,
+                "dense_rank": 1,
+                "bm25_rank": 52,
+                "dense_score": 0.7089475989341736,
+                "bm25_score": 12.200317495528356,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0022__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0022__c001",
+                "rank": 9
+            },
+            {
+                "page_id": "ADT7410__p0014",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 14,
+                "score": 0.02528560548362529,
+                "dense_rank": 5,
+                "bm25_rank": 41,
+                "dense_score": 0.6609477400779724,
+                "bm25_score": 12.740253251504539,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0014__c003",
+                    "ADT7410__p0014__c005"
+                ],
+                "best_chunk_id": "ADT7410__p0014__c003",
+                "rank": 10
+            },
+            {
+                "page_id": "ADT7420__p0002",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 2,
+                "score": 0.025188536953242836,
+                "dense_rank": 42,
+                "bm25_rank": 5,
+                "dense_score": 0.560373067855835,
+                "bm25_score": 19.128229801513392,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0002__c001",
+                    "ADT7420__p0002__c004"
+                ],
+                "best_chunk_id": "ADT7420__p0002__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADT7420__p0001",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 1,
+                "score": 0.025007766387076732,
+                "dense_rank": 14,
+                "bm25_rank": 27,
+                "dense_score": 0.6269551515579224,
+                "bm25_score": 14.601804860781598,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0001__c004",
+                    "ADT7420__p0001__c005"
+                ],
+                "best_chunk_id": "ADT7420__p0001__c004",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL377__p0002",
+                "doc_id": "ADXL377",
+                "doc_name": "ADXL377.pdf",
+                "page_num": 2,
+                "score": 0.023889462809917356,
+                "dense_rank": 61,
+                "bm25_rank": 4,
+                "dense_score": 0.5245730876922607,
+                "bm25_score": 19.461418276347707,
+                "candidate_chunk_ids": [
+                    "ADXL377__p0002__c012",
+                    "ADXL377__p0002__c004"
+                ],
+                "best_chunk_id": "ADXL377__p0002__c012",
+                "rank": 13
+            },
+            {
+                "page_id": "ADT7420__p0014",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 14,
+                "score": 0.023558758314855877,
+                "dense_rank": 28,
+                "bm25_rank": 22,
+                "dense_score": 0.5861475467681885,
+                "bm25_score": 15.275743720063083,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0014__c002",
+                    "ADT7420__p0014__c004"
+                ],
+                "best_chunk_id": "ADT7420__p0014__c002",
+                "rank": 14
+            },
+            {
+                "page_id": "ADT7310__p0009",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 9,
+                "score": 0.02340736800106397,
+                "dense_rank": 13,
+                "bm25_rank": 43,
+                "dense_score": 0.6300866603851318,
+                "bm25_score": 12.641193951742522,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0009__c005"
+                ],
+                "best_chunk_id": "ADT7310__p0009__c005",
+                "rank": 15
+            },
+            {
+                "page_id": "ADT7320__p0009",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 9,
+                "score": 0.0233423111453123,
+                "dense_rank": 9,
+                "bm25_rank": 53,
+                "dense_score": 0.6360598206520081,
+                "bm25_score": 12.192122893903548,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0009__c005"
+                ],
+                "best_chunk_id": "ADT7320__p0009__c005",
+                "rank": 16
+            },
+            {
+                "page_id": "ADT7420__p0013",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 13,
+                "score": 0.023015873015873017,
+                "dense_rank": 24,
+                "bm25_rank": 30,
+                "dense_score": 0.6008349657058716,
+                "bm25_score": 14.246139310863494,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0013__c007",
+                    "ADT7420__p0013__c002"
+                ],
+                "best_chunk_id": "ADT7420__p0013__c007",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7420__p0010",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 10,
+                "score": 0.02286386203292396,
+                "dense_rank": 26,
+                "bm25_rank": 29,
+                "dense_score": 0.5925105810165405,
+                "bm25_score": 14.257652735120784,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0010__c004",
+                    "ADT7420__p0010__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0010__c004",
+                "rank": 18
+            },
+            {
+                "page_id": "ADT7420__p0006",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 6,
+                "score": 0.0226010101010101,
+                "dense_rank": 20,
+                "bm25_rank": 39,
+                "dense_score": 0.6103028059005737,
+                "bm25_score": 13.236046153596787,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0006__c004",
+                    "ADT7420__p0006__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0006__c004",
+                "rank": 19
+            },
+            {
+                "page_id": "ADT7310__p0011",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 11,
+                "score": 0.02255017709563164,
+                "dense_rank": 10,
+                "bm25_rank": 61,
+                "dense_score": 0.6351662278175354,
+                "bm25_score": 11.666138518467855,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0011__c002",
+                    "ADT7310__p0011__c001"
+                ],
+                "best_chunk_id": "ADT7310__p0011__c002",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.02862400327131466,
+        "first_relevant_rank": 12,
+        "latency_ms": 13.793999998597428,
+        "hit_at_1": 0,
+        "hit_at_3": 0,
+        "hit_at_5": 0,
+        "hit_at_10": 0,
+        "hit_at_20": 1,
+        "reciprocal_rank_at_10": 0.0
+    },
+    {
+        "id": "D-U01",
+        "query": "Component: ADXL312. What is the maximum selectable measurement range of this component?",
+        "category": "unanswerable",
+        "answerable": false,
+        "gold_page_ids": [],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.03200204813108039,
+                "dense_rank": 3,
+                "bm25_rank": 2,
+                "dense_score": 0.548141598701477,
+                "bm25_score": 18.80704565952477,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c004",
+                    "ADXL362__p0013__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c004",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL345__p0001",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 1,
+                "score": 0.03149801587301587,
+                "dense_rank": 4,
+                "bm25_rank": 3,
+                "dense_score": 0.5276631116867065,
+                "bm25_score": 16.234271764150872,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0001__c001",
+                    "ADXL345__p0001__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0001__c001",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0004",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 4,
+                "score": 0.02928692699490662,
+                "dense_rank": 2,
+                "bm25_rank": 16,
+                "dense_score": 0.5601575970649719,
+                "bm25_score": 12.445513545930227,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0004__c001",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL362__p0002",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 2,
+                "score": 0.029051670471052088,
+                "dense_rank": 1,
+                "bm25_rank": 19,
+                "dense_score": 0.5961993932723999,
+                "bm25_score": 11.614074350788696,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0002__c009"
+                ],
+                "best_chunk_id": "ADXL362__p0002__c009",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL345__p0003",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 3,
+                "score": 0.028484848484848488,
+                "dense_rank": 6,
+                "bm25_rank": 15,
+                "dense_score": 0.5179983377456665,
+                "bm25_score": 12.445513545930227,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0003__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0003__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL362__p0001",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 1,
+                "score": 0.028438886647841874,
+                "dense_rank": 7,
+                "bm25_rank": 14,
+                "dense_score": 0.5179747939109802,
+                "bm25_score": 12.784586439094777,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0001__c005"
+                ],
+                "best_chunk_id": "ADXL362__p0001__c005",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL345__p0032",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 32,
+                "score": 0.027425373134328357,
+                "dense_rank": 20,
+                "bm25_rank": 7,
+                "dense_score": 0.4886443614959717,
+                "bm25_score": 13.307468848529016,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0032__c005",
+                    "ADXL345__p0032__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0032__c005",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL335__p0004",
+                "doc_id": "ADXL335",
+                "doc_name": "ADXL335.pdf",
+                "page_num": 4,
+                "score": 0.026120660599932594,
+                "dense_rank": 26,
+                "bm25_rank": 9,
+                "dense_score": 0.4828115999698639,
+                "bm25_score": 13.130772297469246,
+                "candidate_chunk_ids": [
+                    "ADXL335__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL335__p0004__c001",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL326__p0004",
+                "doc_id": "ADXL326",
+                "doc_name": "ADXL326.pdf",
+                "page_num": 4,
+                "score": 0.025694893341952164,
+                "dense_rank": 31,
+                "bm25_rank": 8,
+                "dense_score": 0.4754258096218109,
+                "bm25_score": 13.130772297469246,
+                "candidate_chunk_ids": [
+                    "ADXL326__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL326__p0004__c001",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL345__p0031",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 31,
+                "score": 0.025,
+                "dense_rank": 44,
+                "bm25_rank": 5,
+                "dense_score": 0.46328049898147583,
+                "bm25_score": 13.70720432801994,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0031__c008",
+                    "ADXL345__p0031__c007"
+                ],
+                "best_chunk_id": "ADXL345__p0031__c008",
+                "rank": 10
+            },
+            {
+                "page_id": "ADXL362__p0044",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 44,
+                "score": 0.024489795918367346,
+                "dense_rank": 10,
+                "bm25_rank": 38,
+                "dense_score": 0.5042254328727722,
+                "bm25_score": 10.429558672573485,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0044__c007",
+                    "ADXL362__p0044__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0044__c007",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL345__p0027",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 27,
+                "score": 0.02441520467836257,
+                "dense_rank": 35,
+                "bm25_rank": 12,
+                "dense_score": 0.47078293561935425,
+                "bm25_score": 12.951676413246705,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0027__c002",
+                    "ADXL345__p0027__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0027__c002",
+                "rank": 12
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.024267458370982316,
+                "dense_rank": 67,
+                "bm25_rank": 1,
+                "dense_score": 0.44761037826538086,
+                "bm25_score": 21.234544426616694,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c005",
+                    "ADXL345__p0030__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c005",
+                "rank": 13
+            },
+            {
+                "page_id": "ADXL345__p0018",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 18,
+                "score": 0.023735955056179776,
+                "dense_rank": 29,
+                "bm25_rank": 20,
+                "dense_score": 0.47830092906951904,
+                "bm25_score": 11.28856382358292,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0018__c004",
+                    "ADXL345__p0018__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0018__c004",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL337__p0004",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 4,
+                "score": 0.023294723294723294,
+                "dense_rank": 51,
+                "bm25_rank": 10,
+                "dense_score": 0.4578931927680969,
+                "bm25_score": 13.130772297469246,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0004__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0004__c001",
+                "rank": 15
+            },
+            {
+                "page_id": "ADXL345__p0012",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 12,
+                "score": 0.02224751655629139,
+                "dense_rank": 91,
+                "bm25_rank": 4,
+                "dense_score": 0.42822301387786865,
+                "bm25_score": 14.45356879560004,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0012__c005",
+                    "ADXL345__p0012__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0012__c005",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL362__p0006",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 6,
+                "score": 0.021708683473389355,
+                "dense_rank": 24,
+                "bm25_rank": 42,
+                "dense_score": 0.48364555835723877,
+                "bm25_score": 10.373939857750326,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0006__c001",
+                    "ADXL362__p0006__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0006__c001",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL362__p0026",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 26,
+                "score": 0.021540916343742875,
+                "dense_rank": 47,
+                "bm25_rank": 22,
+                "dense_score": 0.461688756942749,
+                "bm25_score": 11.096954967942644,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0026__c002",
+                    "ADXL362__p0026__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0026__c002",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL345__p0005",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 5,
+                "score": 0.02149425287356322,
+                "dense_rank": 27,
+                "bm25_rank": 40,
+                "dense_score": 0.48040375113487244,
+                "bm25_score": 10.42199335530732,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0005__c001",
+                    "ADXL345__p0005__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0005__c001",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL337__p0011",
+                "doc_id": "ADXL337",
+                "doc_name": "ADXL337.pdf",
+                "page_num": 11,
+                "score": 0.02128623188405797,
+                "dense_rank": 32,
+                "bm25_rank": 36,
+                "dense_score": 0.4744029641151428,
+                "bm25_score": 10.487960292450097,
+                "candidate_chunk_ids": [
+                    "ADXL337__p0011__c004",
+                    "ADXL337__p0011__c001"
+                ],
+                "best_chunk_id": "ADXL337__p0011__c004",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03200204813108039,
+        "first_relevant_rank": null,
+        "latency_ms": 13.273400007165037
+    },
+    {
+        "id": "D-U02",
+        "query": "Component: ADXL326. What is the register address used to configure the digital interrupt mapping on this component?",
+        "category": "unanswerable",
+        "answerable": false,
+        "gold_page_ids": [],
+        "ranked_pages": [
+            {
+                "page_id": "ADXL362__p0033",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 33,
+                "score": 0.03252247488101534,
+                "dense_rank": 1,
+                "bm25_rank": 2,
+                "dense_score": 0.6910885572433472,
+                "bm25_score": 24.56692446911665,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0033__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0033__c001",
+                "rank": 1
+            },
+            {
+                "page_id": "ADXL345__p0019",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 19,
+                "score": 0.03125763125763126,
+                "dense_rank": 3,
+                "bm25_rank": 5,
+                "dense_score": 0.6565070152282715,
+                "bm25_score": 20.667046213350314,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0019__c002",
+                    "ADXL345__p0019__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0019__c002",
+                "rank": 2
+            },
+            {
+                "page_id": "ADXL362__p0042",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 42,
+                "score": 0.03021353930031804,
+                "dense_rank": 2,
+                "bm25_rank": 11,
+                "dense_score": 0.6614641547203064,
+                "bm25_score": 18.28592470038991,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0042__c002",
+                    "ADXL362__p0042__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0042__c002",
+                "rank": 3
+            },
+            {
+                "page_id": "ADXL362__p0021",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 21,
+                "score": 0.029211087420042643,
+                "dense_rank": 7,
+                "bm25_rank": 10,
+                "dense_score": 0.6024510860443115,
+                "bm25_score": 18.415789130043464,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0021__c005",
+                    "ADXL362__p0021__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0021__c005",
+                "rank": 4
+            },
+            {
+                "page_id": "ADXL362__p0043",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 43,
+                "score": 0.02728937728937729,
+                "dense_rank": 5,
+                "bm25_rank": 24,
+                "dense_score": 0.6526886224746704,
+                "bm25_score": 16.3678127598328,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0043__c001",
+                    "ADXL362__p0043__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0043__c001",
+                "rank": 5
+            },
+            {
+                "page_id": "ADXL345__p0030",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 30,
+                "score": 0.026919758412424506,
+                "dense_rank": 35,
+                "bm25_rank": 1,
+                "dense_score": 0.5118380784988403,
+                "bm25_score": 28.94147392414896,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0030__c003",
+                    "ADXL345__p0030__c006"
+                ],
+                "best_chunk_id": "ADXL345__p0030__c003",
+                "rank": 6
+            },
+            {
+                "page_id": "ADXL362__p0038",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 38,
+                "score": 0.025893752088205813,
+                "dense_rank": 13,
+                "bm25_rank": 22,
+                "dense_score": 0.5670815706253052,
+                "bm25_score": 16.46523231830454,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0038__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0038__c001",
+                "rank": 7
+            },
+            {
+                "page_id": "ADXL362__p0017",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 17,
+                "score": 0.025694893341952164,
+                "dense_rank": 31,
+                "bm25_rank": 8,
+                "dense_score": 0.5191031098365784,
+                "bm25_score": 18.495871519405732,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0017__c004",
+                    "ADXL362__p0017__c003"
+                ],
+                "best_chunk_id": "ADXL362__p0017__c004",
+                "rank": 8
+            },
+            {
+                "page_id": "ADXL362__p0039",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 39,
+                "score": 0.0246415770609319,
+                "dense_rank": 33,
+                "bm25_rank": 12,
+                "dense_score": 0.5132100582122803,
+                "bm25_score": 18.10446991897888,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0039__c003",
+                    "ADXL362__p0039__c004"
+                ],
+                "best_chunk_id": "ADXL362__p0039__c003",
+                "rank": 9
+            },
+            {
+                "page_id": "ADXL362__p0028",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 28,
+                "score": 0.024553571428571428,
+                "dense_rank": 4,
+                "bm25_rank": 52,
+                "dense_score": 0.6543562412261963,
+                "bm25_score": 14.856487232100068,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0028__c006"
+                ],
+                "best_chunk_id": "ADXL362__p0028__c006",
+                "rank": 10
+            },
+            {
+                "page_id": "ADT7320__p0015",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 15,
+                "score": 0.024393743722198307,
+                "dense_rank": 41,
+                "bm25_rank": 9,
+                "dense_score": 0.5024610757827759,
+                "bm25_score": 18.43972199404781,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0015__c001",
+                    "ADT7320__p0015__c002"
+                ],
+                "best_chunk_id": "ADT7320__p0015__c001",
+                "rank": 11
+            },
+            {
+                "page_id": "ADXL362__p0013",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 13,
+                "score": 0.023391812865497075,
+                "dense_rank": 73,
+                "bm25_rank": 3,
+                "dense_score": 0.4510387182235718,
+                "bm25_score": 23.570135160293376,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0013__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0013__c001",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7420__p0013",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 13,
+                "score": 0.02319109461966605,
+                "dense_rank": 38,
+                "bm25_rank": 17,
+                "dense_score": 0.5076066255569458,
+                "bm25_score": 16.66439007435748,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0013__c001",
+                    "ADT7420__p0013__c003"
+                ],
+                "best_chunk_id": "ADT7420__p0013__c001",
+                "rank": 13
+            },
+            {
+                "page_id": "ADT7410__p0013",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 13,
+                "score": 0.023044424529509666,
+                "dense_rank": 47,
+                "bm25_rank": 13,
+                "dense_score": 0.4913395345211029,
+                "bm25_score": 18.005441608199177,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0013__c001",
+                    "ADT7410__p0013__c005"
+                ],
+                "best_chunk_id": "ADT7410__p0013__c001",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0020",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 20,
+                "score": 0.02303732303732304,
+                "dense_rank": 14,
+                "bm25_rank": 45,
+                "dense_score": 0.5652624368667603,
+                "bm25_score": 15.366305966221136,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0020__c002"
+                ],
+                "best_chunk_id": "ADXL345__p0020__c002",
+                "rank": 15
+            },
+            {
+                "page_id": "ADT7310__p0016",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 16,
+                "score": 0.022677311118824484,
+                "dense_rank": 69,
+                "bm25_rank": 7,
+                "dense_score": 0.45490333437919617,
+                "bm25_score": 19.059017584196223,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0016__c002"
+                ],
+                "best_chunk_id": "ADT7310__p0016__c002",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL362__p0041",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 41,
+                "score": 0.022397891963109356,
+                "dense_rank": 6,
+                "bm25_rank": 78,
+                "dense_score": 0.6029914021492004,
+                "bm25_score": 13.929423718994734,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0041__c004",
+                    "ADXL362__p0041__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0041__c004",
+                "rank": 17
+            },
+            {
+                "page_id": "ADXL345__p0012",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 12,
+                "score": 0.021954113924050632,
+                "dense_rank": 98,
+                "bm25_rank": 4,
+                "dense_score": 0.4224424660205841,
+                "bm25_score": 21.210239754358863,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0012__c003"
+                ],
+                "best_chunk_id": "ADXL345__p0012__c003",
+                "rank": 18
+            },
+            {
+                "page_id": "ADXL345__p0021",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 21,
+                "score": 0.02190385981529718,
+                "dense_rank": 22,
+                "bm25_rank": 43,
+                "dense_score": 0.5504717230796814,
+                "bm25_score": 15.451502926134323,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0021__c006",
+                    "ADXL345__p0021__c001"
+                ],
+                "best_chunk_id": "ADXL345__p0021__c006",
+                "rank": 19
+            },
+            {
+                "page_id": "ADXL362__p0026",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 26,
+                "score": 0.021748400852878463,
+                "dense_rank": 10,
+                "bm25_rank": 74,
+                "dense_score": 0.5821744203567505,
+                "bm25_score": 14.298255429157951,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0026__c001"
+                ],
+                "best_chunk_id": "ADXL362__p0026__c001",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03252247488101534,
+        "first_relevant_rank": null,
+        "latency_ms": 16.70590000867378
+    },
+    {
+        "id": "D-U03",
+        "query": "Component: ADT7320. What is the I2C address of this component when A0 is low and A1 is high?",
+        "category": "unanswerable",
+        "answerable": false,
+        "gold_page_ids": [],
+        "ranked_pages": [
+            {
+                "page_id": "ADT7420__p0017",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 17,
+                "score": 0.03252247488101534,
+                "dense_rank": 2,
+                "bm25_rank": 1,
+                "dense_score": 0.6247431039810181,
+                "bm25_score": 29.266790467727013,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0017__c002",
+                    "ADT7420__p0017__c003"
+                ],
+                "best_chunk_id": "ADT7420__p0017__c002",
+                "rank": 1
+            },
+            {
+                "page_id": "ADT7410__p0017",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 17,
+                "score": 0.030834914611005692,
+                "dense_rank": 8,
+                "bm25_rank": 2,
+                "dense_score": 0.5913529992103577,
+                "bm25_score": 28.939896549775494,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0017__c002",
+                    "ADT7410__p0017__c003"
+                ],
+                "best_chunk_id": "ADT7410__p0017__c002",
+                "rank": 2
+            },
+            {
+                "page_id": "ADT7420__p0001",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 1,
+                "score": 0.03047794966520434,
+                "dense_rank": 1,
+                "bm25_rank": 11,
+                "dense_score": 0.6524569392204285,
+                "bm25_score": 23.147608891646772,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0001__c003"
+                ],
+                "best_chunk_id": "ADT7420__p0001__c003",
+                "rank": 3
+            },
+            {
+                "page_id": "ADT7410__p0006",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 6,
+                "score": 0.030117753623188408,
+                "dense_rank": 9,
+                "bm25_rank": 4,
+                "dense_score": 0.5786522626876831,
+                "bm25_score": 27.142521959525585,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0006__c002",
+                    "ADT7410__p0006__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0006__c002",
+                "rank": 4
+            },
+            {
+                "page_id": "ADT7410__p0019",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 19,
+                "score": 0.029437229437229435,
+                "dense_rank": 6,
+                "bm25_rank": 10,
+                "dense_score": 0.5963883399963379,
+                "bm25_score": 23.485696016259176,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0019__c002",
+                    "ADT7410__p0019__c004"
+                ],
+                "best_chunk_id": "ADT7410__p0019__c002",
+                "rank": 5
+            },
+            {
+                "page_id": "ADT7410__p0001",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 1,
+                "score": 0.029273504273504274,
+                "dense_rank": 5,
+                "bm25_rank": 12,
+                "dense_score": 0.600545346736908,
+                "bm25_score": 22.903561526672625,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0001__c003"
+                ],
+                "best_chunk_id": "ADT7410__p0001__c003",
+                "rank": 6
+            },
+            {
+                "page_id": "ADT7420__p0019",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 19,
+                "score": 0.028309409888357256,
+                "dense_rank": 16,
+                "bm25_rank": 6,
+                "dense_score": 0.5555468797683716,
+                "bm25_score": 25.733698842254164,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0019__c004"
+                ],
+                "best_chunk_id": "ADT7420__p0019__c004",
+                "rank": 7
+            },
+            {
+                "page_id": "ADT7420__p0007",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 7,
+                "score": 0.028205128205128206,
+                "dense_rank": 18,
+                "bm25_rank": 5,
+                "dense_score": 0.5498324632644653,
+                "bm25_score": 26.171597332823715,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0007__c002"
+                ],
+                "best_chunk_id": "ADT7420__p0007__c002",
+                "rank": 8
+            },
+            {
+                "page_id": "ADT7420__p0020",
+                "doc_id": "ADT7420",
+                "doc_name": "ADT7420.pdf",
+                "page_num": 20,
+                "score": 0.02667140825035562,
+                "dense_rank": 14,
+                "bm25_rank": 16,
+                "dense_score": 0.5590802431106567,
+                "bm25_score": 21.831074331504382,
+                "candidate_chunk_ids": [
+                    "ADT7420__p0020__c001"
+                ],
+                "best_chunk_id": "ADT7420__p0020__c001",
+                "rank": 9
+            },
+            {
+                "page_id": "ADT7410__p0020",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 20,
+                "score": 0.025678061306371368,
+                "dense_rank": 33,
+                "bm25_rank": 7,
+                "dense_score": 0.5243039131164551,
+                "bm25_score": 25.259131455595824,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0020__c001"
+                ],
+                "best_chunk_id": "ADT7410__p0020__c001",
+                "rank": 10
+            },
+            {
+                "page_id": "ADT7310__p0018",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 18,
+                "score": 0.024127906976744187,
+                "dense_rank": 26,
+                "bm25_rank": 20,
+                "dense_score": 0.5323102474212646,
+                "bm25_score": 20.391003572870922,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0018__c004",
+                    "ADT7310__p0018__c003"
+                ],
+                "best_chunk_id": "ADT7310__p0018__c004",
+                "rank": 11
+            },
+            {
+                "page_id": "ADT7410__p0013",
+                "doc_id": "ADT7410",
+                "doc_name": "ADT7410.pdf",
+                "page_num": 13,
+                "score": 0.022856436866814926,
+                "dense_rank": 11,
+                "bm25_rank": 54,
+                "dense_score": 0.5668802857398987,
+                "bm25_score": 17.62246459116988,
+                "candidate_chunk_ids": [
+                    "ADT7410__p0013__c008",
+                    "ADT7410__p0013__c007"
+                ],
+                "best_chunk_id": "ADT7410__p0013__c008",
+                "rank": 12
+            },
+            {
+                "page_id": "ADT7310__p0006",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 6,
+                "score": 0.02261178861788618,
+                "dense_rank": 36,
+                "bm25_rank": 22,
+                "dense_score": 0.5228627920150757,
+                "bm25_score": 20.240905502630618,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0006__c002"
+                ],
+                "best_chunk_id": "ADT7310__p0006__c002",
+                "rank": 13
+            },
+            {
+                "page_id": "ADT7320__p0015",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 15,
+                "score": 0.0225,
+                "dense_rank": 20,
+                "bm25_rank": 40,
+                "dense_score": 0.546965479850769,
+                "bm25_score": 18.896667501395008,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0015__c001",
+                    "ADT7320__p0015__c003"
+                ],
+                "best_chunk_id": "ADT7320__p0015__c001",
+                "rank": 14
+            },
+            {
+                "page_id": "ADXL345__p0018",
+                "doc_id": "ADXL345",
+                "doc_name": "ADXL345.pdf",
+                "page_num": 18,
+                "score": 0.022474747474747474,
+                "dense_rank": 30,
+                "bm25_rank": 28,
+                "dense_score": 0.5272760987281799,
+                "bm25_score": 19.696325089137922,
+                "candidate_chunk_ids": [
+                    "ADXL345__p0018__c004"
+                ],
+                "best_chunk_id": "ADXL345__p0018__c004",
+                "rank": 15
+            },
+            {
+                "page_id": "ADT7320__p0016",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 16,
+                "score": 0.022403003754693368,
+                "dense_rank": 34,
+                "bm25_rank": 25,
+                "dense_score": 0.5240428447723389,
+                "bm25_score": 19.94294791378641,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0016__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0016__c001",
+                "rank": 16
+            },
+            {
+                "page_id": "ADXL362__p0042",
+                "doc_id": "ADXL362",
+                "doc_name": "ADXL362.pdf",
+                "page_num": 42,
+                "score": 0.022363818090954522,
+                "dense_rank": 32,
+                "bm25_rank": 27,
+                "dense_score": 0.525760293006897,
+                "bm25_score": 19.87248051255657,
+                "candidate_chunk_ids": [
+                    "ADXL362__p0042__c002"
+                ],
+                "best_chunk_id": "ADXL362__p0042__c002",
+                "rank": 17
+            },
+            {
+                "page_id": "ADT7320__p0011",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 11,
+                "score": 0.02234567901234568,
+                "dense_rank": 40,
+                "bm25_rank": 21,
+                "dense_score": 0.5181884765625,
+                "bm25_score": 20.31740731868396,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0011__c002",
+                    "ADT7320__p0011__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0011__c002",
+                "rank": 18
+            },
+            {
+                "page_id": "ADT7310__p0012",
+                "doc_id": "ADT7310",
+                "doc_name": "ADT7310.pdf",
+                "page_num": 12,
+                "score": 0.02224666911135558,
+                "dense_rank": 21,
+                "bm25_rank": 41,
+                "dense_score": 0.5451211333274841,
+                "bm25_score": 18.862022043307185,
+                "candidate_chunk_ids": [
+                    "ADT7310__p0012__c001",
+                    "ADT7310__p0012__c003"
+                ],
+                "best_chunk_id": "ADT7310__p0012__c001",
+                "rank": 19
+            },
+            {
+                "page_id": "ADT7320__p0012",
+                "doc_id": "ADT7320",
+                "doc_name": "ADT7320.pdf",
+                "page_num": 12,
+                "score": 0.02188995215311005,
+                "dense_rank": 28,
+                "bm25_rank": 35,
+                "dense_score": 0.5293052792549133,
+                "bm25_score": 19.210711616484616,
+                "candidate_chunk_ids": [
+                    "ADT7320__p0012__c006",
+                    "ADT7320__p0012__c001"
+                ],
+                "best_chunk_id": "ADT7320__p0012__c006",
+                "rank": 20
+            }
+        ],
+        "top_score": 0.03252247488101534,
+        "first_relevant_rank": null,
+        "latency_ms": 13.028000001213513
+    }
+]

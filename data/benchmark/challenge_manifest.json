@@ -1,0 +1,14 @@
+{
+  "benchmark_name": "same-corpus fresh challenge v1",
+  "question_count": 32,
+  "categories": {
+    "text": 8,
+    "table": 8,
+    "diagram": 8,
+    "unanswerable": 8
+  },
+  "benchmark_sha256": "2689011ffdaabbcdf71453c29a1be80a5cb6b2b567e4b6c08d46b1f0d1a7f5e2",
+  "annotation": "AI-assisted source text and supplied rendered page review; not independently human verified",
+  "purpose": "New questions authored after exploratory pipeline development; same corpus, not cross-corpus validation",
+  "do_not_tune_on_challenge": true
+}

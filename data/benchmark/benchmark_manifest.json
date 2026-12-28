@@ -1,0 +1,20 @@
+{
+    "development_questions": 12,
+    "evaluation_questions": 40,
+    "total_questions": 52,
+    "page_numbering": "1-based",
+    "annotation_method": "AI-assisted source review and visual inspection",
+    "region_annotation": "Approximate figure-level boxes",
+    "independent_human_review": false,
+    "files": {
+        "dev_set.json": "47b92ed51c31434d6f8aa21c2d4b4ea33f9763c18821e453a8e49b609debf02b",
+        "eval_set.json": "3aa6f5247fce9fec8aa18d5fcfcf6f2417ed9b6c8f95351439c5befda0d3d70e"
+    },
+    "benchmark_version": 2,
+    "parent_version": 1,
+    "parent_file_hashes": {
+        "dev_set.json": "20ba43c0013caca3df387dbc9fc6d78a2e85aff03a19a86453e3b133b67f945d",
+        "eval_set.json": "40f7d5dc53fd23963e37e6c8ad650d6c8abe5666b1a2c258184350202e72be55"
+    },
+    "revision_reason": "Explicit component identification to eliminate cross-document query ambiguity. Answers, categories, gold pages and grading criteria remain unchanged."
+}

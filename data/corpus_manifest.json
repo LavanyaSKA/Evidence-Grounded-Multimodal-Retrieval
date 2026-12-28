@@ -1,0 +1,107 @@
+{
+    "corpus_name": "Analog Devices Sensor Datasheets",
+    "document_count": 10,
+    "total_pages": 239,
+    "documents": [
+        {
+            "doc_id": "ADXL335",
+            "doc_name": "ADXL335.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf",
+            "local_path": "data/raw/ADXL335.pdf",
+            "page_count": 16,
+            "file_size_bytes": 434715,
+            "sha256": "9b3e4dea71d6bdb21bea7221c9b7132eef511c002420160504bffb8025c53e79"
+        },
+        {
+            "doc_id": "ADXL337",
+            "doc_name": "ADXL337.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf",
+            "local_path": "data/raw/ADXL337.pdf",
+            "page_count": 16,
+            "file_size_bytes": 359746,
+            "sha256": "8fe1d6ce4ebcdc641ad85eaf0e20314d092f0db170ed5ad66876b3e505dd965e"
+        },
+        {
+            "doc_id": "ADXL377",
+            "doc_name": "ADXL377.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL377.pdf",
+            "local_path": "data/raw/ADXL377.pdf",
+            "page_count": 12,
+            "file_size_bytes": 264568,
+            "sha256": "3a99201c4a6775b57e3277e2200e507e52720174540f00f0b6265b904be87ab0"
+        },
+        {
+            "doc_id": "ADXL326",
+            "doc_name": "ADXL326.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL326.pdf",
+            "local_path": "data/raw/ADXL326.pdf",
+            "page_count": 16,
+            "file_size_bytes": 309403,
+            "sha256": "21f3c1e020f298018567c034bc4547f9d5107db86037bd56ffe1f09c669a379e"
+        },
+        {
+            "doc_id": "ADXL345",
+            "doc_name": "ADXL345.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf",
+            "local_path": "data/raw/ADXL345.pdf",
+            "page_count": 36,
+            "file_size_bytes": 1487158,
+            "sha256": "87ae2212498c35a6759d8732adee0ec9b9d8d60fa95688bc5904f1f07ceb8ff6"
+        },
+        {
+            "doc_id": "ADXL362",
+            "doc_name": "ADXL362.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL362.pdf",
+            "local_path": "data/raw/ADXL362.pdf",
+            "page_count": 47,
+            "file_size_bytes": 1728067,
+            "sha256": "895468ab604df0a02c9f9c9cee31531eac764980f8ebc1812fbe61d9d6b1172b"
+        },
+        {
+            "doc_id": "ADT7410",
+            "doc_name": "ADT7410.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf",
+            "local_path": "data/raw/ADT7410.pdf",
+            "page_count": 24,
+            "file_size_bytes": 437494,
+            "sha256": "851fccff72ea7020979a3ec38950f7f5b31901686699613a14e001b758762af7"
+        },
+        {
+            "doc_id": "ADT7420",
+            "doc_name": "ADT7420.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADT7420.pdf",
+            "local_path": "data/raw/ADT7420.pdf",
+            "page_count": 24,
+            "file_size_bytes": 445096,
+            "sha256": "e506f327da4d2aa5862687eed954a9c961fcf39938f54febdd759dedcc25e890"
+        },
+        {
+            "doc_id": "ADT7310",
+            "doc_name": "ADT7310.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADT7310.pdf",
+            "local_path": "data/raw/ADT7310.pdf",
+            "page_count": 24,
+            "file_size_bytes": 402614,
+            "sha256": "fb0898cef1d109e453511092138981e40b11e4a501ae507684e38cccef15cbc7"
+        },
+        {
+            "doc_id": "ADT7320",
+            "doc_name": "ADT7320.pdf",
+            "manufacturer": "Analog Devices",
+            "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ADT7320.pdf",
+            "local_path": "data/raw/ADT7320.pdf",
+            "page_count": 24,
+            "file_size_bytes": 427452,
+            "sha256": "3709e03ddba8d5b4bec87bbe7d43dc806cbfff69d77e05f0ae5cba7234c5418b"
+        }
+    ]
+}

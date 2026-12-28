@@ -1,0 +1,14 @@
+{
+    "model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "candidate_depth": 20,
+    "max_chunks_per_page": 2,
+    "max_length": 512,
+    "batch_size": 16,
+    "activation": "identity",
+    "score_type": "raw_logit",
+    "page_aggregation": "maximum_chunk_logit",
+    "device": "cpu",
+    "model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "dense_index_hash": "1466212dd73d144d451c4ece0c6dfd03010855953ee8123cc1884bfd2338993d",
+    "benchmark_version": 2
+}

@@ -1,0 +1,14 @@
+{
+  "phase": "post_hoc_oracle_diagnostic",
+  "not_deployable": true,
+  "original_generation_config_sha256": "8b2e077ff194ef5b5e7ff8e0a7a33b9654c0749fe78d3861c6408d9ef625f181",
+  "script_sha256": "8584448988e3c917ef64985fa0bdab5477b38a739a919c7f4308720d477cfd4b",
+  "crop_margin_normalized_page": 0.02,
+  "text_condition": "same canonical gold page text in every arm",
+  "visual_condition": "original locked visual token cap for full page and crop",
+  "gold_page_source": "benchmark canonical page_num, target_doc_id",
+  "gold_region_source": "benchmark approximate figure boxes; oracle only",
+  "scope": "table and diagram questions; crop only for diagrams",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "note": "Existing benchmark has been evaluated before. No new held-out claims."
+}

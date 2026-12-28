@@ -1,0 +1,81 @@
+id,variant,category,answer,reference,correct,review_method
+E-T01,scoped_full_page,text,An electrostatic force is exerted on the accelerometer beam.,An electrostatic force moves the beam.,1,AI-assisted strict comparison
+E-T01,scoped_auto_region,text,An electrostatic force is exerted on the accelerometer beam.,An electrostatic force moves the beam.,1,AI-assisted strict comparison
+E-T02,scoped_full_page,text,100 Ω (or smaller) resistor or ferrite bead,"A resistor of 100 ohms or less, or a ferrite bead.",1,AI-assisted strict comparison
+E-T02,scoped_auto_region,text,100 Ω (or smaller) resistor or ferrite bead,"A resistor of 100 ohms or less, or a ferrite bead.",1,AI-assisted strict comparison
+E-T03,scoped_full_page,text,The ST pin can be left open circuit or connected to ground (GND) in normal use.,It may be left open or connected to ground.,1,AI-assisted strict comparison
+E-T03,scoped_auto_region,text,The ST pin can be left open circuit or connected to ground (GND) in normal use.,It may be left open or connected to ground.,1,AI-assisted strict comparison
+E-T04,scoped_full_page,text,"To set the bandwidth using CX, CY, and CZ capacitors.",They provide low-pass filtering to reduce noise and aliasing.,0,AI-assisted strict comparison
+E-T04,scoped_auto_region,text,"To set the bandwidth using CX, CY, and CZ capacitors.",They provide low-pass filtering to reduce noise and aliasing.,0,AI-assisted strict comparison
+E-T05,scoped_full_page,text,"To avoid reading acceleration registers while they are being updated, it is recommended to either enable stream mode or to synchronize the SPI/I2C transaction to the DATA_READY interrupt functionality.",Enable stream mode or synchronize the serial transaction with the DATA_READY interrupt.,1,AI-assisted strict comparison
+E-T05,scoped_auto_region,text,"To avoid reading acceleration registers while they are being updated, it is recommended to either enable stream mode or to synchronize the SPI/I2C transaction to the DATA_READY interrupt functionality.",Enable stream mode or synchronize the serial transaction with the DATA_READY interrupt.,1,AI-assisted strict comparison
+E-T06,scoped_full_page,text,The ADXL362 continuously samples the full bandwidth of its sensor at all data rates.,It samples the full sensor bandwidth at all output data rates.,1,AI-assisted strict comparison
+E-T06,scoped_auto_region,text,The ADXL362 continuously samples the full bandwidth of its sensor at all data rates.,It samples the full sensor bandwidth at all output data rates.,1,AI-assisted strict comparison
+E-T07,scoped_full_page,text,shutdown mode,Shutdown mode.,1,AI-assisted strict comparison
+E-T07,scoped_auto_region,text,shutdown mode,Shutdown mode.,1,AI-assisted strict comparison
+E-T08,scoped_full_page,text,The fault count is reset back to zero.,The fault count is reset to zero.,1,AI-assisted strict comparison
+E-T08,scoped_auto_region,text,The fault count is reset back to zero.,The fault count is reset to zero.,1,AI-assisted strict comparison
+E-T09,scoped_full_page,text,All 0s,All zeros are returned.,1,AI-assisted strict comparison
+E-T09,scoped_auto_region,text,All 0s,All zeros are returned.,1,AI-assisted strict comparison
+E-T10,scoped_full_page,text,Yes,"Yes, the last completed conversion result remains readable.",1,AI-assisted strict comparison
+E-T10,scoped_auto_region,text,Yes,"Yes, the last completed conversion result remains readable.",1,AI-assisted strict comparison
+E-B01,scoped_full_page,table,1.5 V,1.8 V.,0,AI-assisted strict comparison
+E-B01,scoped_auto_region,table,1.5 V,1.8 V.,0,AI-assisted strict comparison
+E-B02,scoped_full_page,table,NOT_FOUND,Plus or minus 1.6 mg per degree Celsius.,0,AI-assisted strict comparison
+E-B02,scoped_auto_region,table,NOT_FOUND,Plus or minus 1.6 mg per degree Celsius.,0,AI-assisted strict comparison
+E-B03,scoped_full_page,table,5.8 mV/g,5.8 mV/g.,1,AI-assisted strict comparison
+E-B03,scoped_auto_region,table,5.8 mV/g,5.8 mV/g.,1,AI-assisted strict comparison
+E-B04,scoped_full_page,table,-107 mV,Positive 105 mV.,0,AI-assisted strict comparison
+E-B04,scoped_auto_region,table,-107 mV,Positive 105 mV.,0,AI-assisted strict comparison
+E-B05,scoped_full_page,table,11,11 bits.,1,AI-assisted strict comparison
+E-B05,scoped_auto_region,table,11,11 bits.,1,AI-assisted strict comparison
+E-B06,scoped_full_page,table,NOT_FOUND,550 micrograms per square root hertz.,0,AI-assisted strict comparison
+E-B06,scoped_auto_region,table,NOT_FOUND,550 micrograms per square root hertz.,0,AI-assisted strict comparison
+E-B07,scoped_full_page,table,-0.6°C,Plus or minus 0.8 degrees Celsius.,0,AI-assisted strict comparison
+E-B07,scoped_auto_region,table,-0.6°C,Plus or minus 0.8 degrees Celsius.,0,AI-assisted strict comparison
+E-B08,scoped_full_page,table,±0.25°C,Plus or minus 0.66 degrees Celsius.,0,AI-assisted strict comparison
+E-B08,scoped_auto_region,table,±0.25°C,Plus or minus 0.66 degrees Celsius.,0,AI-assisted strict comparison
+E-B09,scoped_full_page,table,80 ns max,80 ns.,1,AI-assisted strict comparison
+E-B09,scoped_auto_region,table,80 ns max,80 ns.,1,AI-assisted strict comparison
+E-B10,scoped_full_page,table,5.2 µA,25 microamperes.,0,AI-assisted strict comparison
+E-B10,scoped_auto_region,table,5.2 µA,25 microamperes.,0,AI-assisted strict comparison
+E-D01,scoped_full_page,diagram,NOT_FOUND,Approximately 280 microamperes.,0,AI-assisted strict comparison
+E-D01,scoped_auto_region,diagram,200 µA,Approximately 280 microamperes.,0,AI-assisted strict comparison
+E-D02,scoped_full_page,diagram,NOT_FOUND,Approximately 52 percent.,0,AI-assisted strict comparison
+E-D02,scoped_auto_region,diagram,,Approximately 52 percent.,0,AI-assisted strict comparison
+E-D03,scoped_full_page,diagram,Z-axis response,The X/Y-axis response.,0,AI-assisted strict comparison
+E-D03,scoped_auto_region,diagram,Z-axis response,The X/Y-axis response.,0,AI-assisted strict comparison
+E-D04,scoped_full_page,diagram,NOT_FOUND,Approximately 5 milliseconds.,0,AI-assisted strict comparison
+E-D04,scoped_auto_region,diagram,NOT_FOUND,Approximately 5 milliseconds.,0,AI-assisted strict comparison
+E-D05,scoped_full_page,diagram,ADC,The digital filter.,0,AI-assisted strict comparison
+E-D05,scoped_auto_region,diagram,DIGITAL FILTER,The digital filter.,1,AI-assisted strict comparison
+E-D06,scoped_full_page,diagram,The axis demodulator outputs are received before multiplexing.,The antialiasing filters.,0,AI-assisted strict comparison
+E-D06,scoped_auto_region,diagram,The axis demodulator outputs are received before multiplexing.,The antialiasing filters.,0,AI-assisted strict comparison
+E-D07,scoped_full_page,diagram,NOT_FOUND,Approximately 24 microamperes.,0,AI-assisted strict comparison
+E-D07,scoped_auto_region,diagram,NOT_FOUND,Approximately 24 microamperes.,0,AI-assisted strict comparison
+E-D08,scoped_full_page,diagram,NOT_FOUND,Approximately 3.6 microamperes.,0,AI-assisted strict comparison
+E-D08,scoped_auto_region,diagram,NOT_FOUND,Approximately 3.6 microamperes.,0,AI-assisted strict comparison
+E-D09,scoped_full_page,diagram,NOT_FOUND,"GND, pin 7.",0,AI-assisted strict comparison
+E-D09,scoped_auto_region,diagram,NOT_FOUND,"GND, pin 7.",0,AI-assisted strict comparison
+E-D10,scoped_full_page,diagram,NOT_FOUND,Approximately 185 microamperes.,0,AI-assisted strict comparison
+E-D10,scoped_auto_region,diagram,NOT_FOUND,Approximately 185 microamperes.,0,AI-assisted strict comparison
+E-U01,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U01,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U02,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U02,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U03,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U03,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U04,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U04,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U05,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U05,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U06,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U06,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U07,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U07,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U08,scoped_full_page,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U08,scoped_auto_region,unanswerable,NOT_FOUND,NOT_FOUND,1,AI-assisted strict comparison
+E-U09,scoped_full_page,unanswerable,0x54,NOT_FOUND,0,AI-assisted strict comparison
+E-U09,scoped_auto_region,unanswerable,0x54,NOT_FOUND,0,AI-assisted strict comparison
+E-U10,scoped_full_page,unanswerable,0.6 µs,NOT_FOUND,0,AI-assisted strict comparison
+E-U10,scoped_auto_region,unanswerable,0.6 µs,NOT_FOUND,0,AI-assisted strict comparison

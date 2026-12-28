@@ -1,0 +1,12 @@
+{
+    "benchmark_version": 2,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dense_index_hash": "1466212dd73d144d451c4ece0c6dfd03010855953ee8123cc1884bfd2338993d",
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "rrf_k": 60,
+    "page_aggregation": "maximum_chunk_score",
+    "reranker_candidate_depth": 20,
+    "final_retrieval_depth": 3
+}

@@ -1,0 +1,11 @@
+split,config,candidate_pool_miss,citation_mismatch_despite_correct_answer,diagram_text_only_error,entity_code_mismatch,false_abstention_with_gold_page,incomplete_answer,malformed_output,success,table_value_or_condition_error,top3_retrieval_miss,visual_interpretation_error
+dev,A_dense,0,2,0,3,4,0,0,0,0,3,0
+dev,B_hybrid,0,1,0,3,3,0,0,3,0,2,0
+dev,C_reranked,0,2,0,3,4,0,0,2,1,0,0
+dev,D_multimodal,0,3,0,3,4,1,0,0,1,0,0
+dev,D_text_diagnostic,0,2,0,2,4,0,0,3,1,0,0
+eval,A_dense,2,4,1,4,10,0,0,13,1,5,0
+eval,B_hybrid,2,1,2,4,7,0,0,17,0,7,0
+eval,C_reranked,2,1,2,5,11,0,0,13,1,5,0
+eval,D_multimodal,2,4,0,4,7,1,1,11,2,6,2
+eval,D_text_diagnostic,2,2,1,4,12,0,0,12,1,6,0

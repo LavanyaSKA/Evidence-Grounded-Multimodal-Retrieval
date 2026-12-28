@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.pyc
+*.zip
+*.pdf
+*.safetensors
+artifacts/
+data/raw/
+data/processed/*
+!data/processed/preprocessing_summary.json
+data/page_images/
+data/visual_review/

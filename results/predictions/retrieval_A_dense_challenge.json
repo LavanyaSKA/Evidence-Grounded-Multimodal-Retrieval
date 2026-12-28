@@ -1,0 +1,6162 @@
+[
+  {
+    "id": "X-T01",
+    "query": "Component: ADXL335. Through what resistor value is the amplified demodulator output brought off-chip before the user adds a filter capacitor?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL335__p0010"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL337__p0010",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL337__p0010__c003",
+        "score": 0.6008052229881287,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL377__p0009",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL377__p0009__c002",
+        "score": 0.5461776256561279,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL326__p0010",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL326__p0010__c003",
+        "score": 0.543250322341919,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL362__p0039",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 39,
+        "best_chunk_id": "ADXL362__p0039__c006",
+        "score": 0.5413368940353394,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c002",
+        "score": 0.5347605347633362,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL377__p0003",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL377__p0003__c003",
+        "score": 0.5322523713111877,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0029",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 29,
+        "best_chunk_id": "ADXL345__p0029__c001",
+        "score": 0.5302187204360962,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL335__p0011",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL335__p0011__c005",
+        "score": 0.5296088457107544,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c003",
+        "score": 0.527649998664856,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0012",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL345__p0012__c003",
+        "score": 0.5205768346786499,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c003",
+        "score": 0.5178420543670654,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c005",
+        "score": 0.5156121850013733,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL362__p0013",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL362__p0013__c005",
+        "score": 0.5139377117156982,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL362__p0014",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL362__p0014__c002",
+        "score": 0.5132685899734497,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c004",
+        "score": 0.5115069150924683,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL337__p0001",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL337__p0001__c003",
+        "score": 0.5076794624328613,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL335__p0016",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADXL335__p0016__c002",
+        "score": 0.5062856078147888,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0035",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL362__p0035__c002",
+        "score": 0.5055319666862488,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.5028692483901978,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL326__p0003",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL326__p0003__c003",
+        "score": 0.5022671818733215,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6008052229881287
+  },
+  {
+    "id": "X-T02",
+    "query": "Component: ADXL337. What is identified as the chief source of cross-axis sensitivity in the mechanical sensor?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL337__p0010"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL337__p0010",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL337__p0010__c001",
+        "score": 0.7411693930625916,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL326__p0010",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL326__p0010__c001",
+        "score": 0.6921658515930176,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL335__p0010",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL335__p0010__c002",
+        "score": 0.6786384582519531,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL377__p0008",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL377__p0008__c002",
+        "score": 0.6525729298591614,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c001",
+        "score": 0.6259447336196899,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c001",
+        "score": 0.6212939620018005,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL337__p0008",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL337__p0008__c002",
+        "score": 0.6163502931594849,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.6112420558929443,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL335__p0011",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL335__p0011__c007",
+        "score": 0.6046794652938843,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL335__p0001",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL335__p0001__c001",
+        "score": 0.6004663109779358,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL335__p0008",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL335__p0008__c001",
+        "score": 0.5990602374076843,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0012",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL345__p0012__c001",
+        "score": 0.592434287071228,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL337__p0001",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL337__p0001__c001",
+        "score": 0.5902636051177979,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL326__p0003",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL326__p0003__c001",
+        "score": 0.5895172953605652,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c004",
+        "score": 0.5839093923568726,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL326__p0008",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL326__p0008__c002",
+        "score": 0.5799468755722046,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL377__p0003",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL377__p0003__c001",
+        "score": 0.5780303478240967,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL377__p0010",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL377__p0010__c001",
+        "score": 0.5780080556869507,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0030",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 30,
+        "best_chunk_id": "ADXL345__p0030__c006",
+        "score": 0.5717161893844604,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0035",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL345__p0035__c001",
+        "score": 0.5708080530166626,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 1,
+    "top_score": 0.7411693930625916
+  },
+  {
+    "id": "X-T03",
+    "query": "Component: ADXL377. What protection is recommended if the self-test input might be driven above the supply voltage plus 0.3 V?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL377__p0009"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0044",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 44,
+        "best_chunk_id": "ADXL362__p0044__c006",
+        "score": 0.5250173807144165,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0022",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADXL345__p0022__c001",
+        "score": 0.5128422975540161,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL345__p0005",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL345__p0005__c005",
+        "score": 0.5053408145904541,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c001",
+        "score": 0.5007340908050537,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7310__p0006",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7310__p0006__c003",
+        "score": 0.49798649549484253,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c001",
+        "score": 0.48145443201065063,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0039",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 39,
+        "best_chunk_id": "ADXL362__p0039__c006",
+        "score": 0.4733715355396271,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c003",
+        "score": 0.4724119305610657,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c003",
+        "score": 0.4718385338783264,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c003",
+        "score": 0.4715920686721802,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL337__p0004",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL337__p0004__c001",
+        "score": 0.46945881843566895,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL362__p0005",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL362__p0005__c003",
+        "score": 0.46626222133636475,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7320__p0005",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7320__p0005__c001",
+        "score": 0.46095016598701477,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c002",
+        "score": 0.4574292302131653,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL335__p0004",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL335__p0004__c001",
+        "score": 0.45632505416870117,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7310__p0005",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7310__p0005__c001",
+        "score": 0.4549708962440491,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c006",
+        "score": 0.4536687731742859,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL377__p0004",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL377__p0004__c001",
+        "score": 0.4481167495250702,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL377__p0001",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL377__p0001__c003",
+        "score": 0.4450605511665344,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL377__p0005",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL377__p0005__c002",
+        "score": 0.4450360834598541,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.5250173807144165
+  },
+  {
+    "id": "X-T04",
+    "query": "Component: ADXL345. Do the values programmed into the offset registers persist when power is removed?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL345__p0031"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c001",
+        "score": 0.6741703748703003,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c001",
+        "score": 0.6554261445999146,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL345__p0012",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL345__p0012__c004",
+        "score": 0.6054821014404297,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0024",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL345__p0024__c004",
+        "score": 0.5961518287658691,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c006",
+        "score": 0.591050386428833,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0036",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 36,
+        "best_chunk_id": "ADXL362__p0036__c001",
+        "score": 0.5895807147026062,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0030",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 30,
+        "best_chunk_id": "ADXL345__p0030__c003",
+        "score": 0.5886693000793457,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0029",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 29,
+        "best_chunk_id": "ADXL362__p0029__c002",
+        "score": 0.571988582611084,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0026",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL345__p0026__c002",
+        "score": 0.5661770105361938,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL362__p0027",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL362__p0027__c001",
+        "score": 0.565373420715332,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c003",
+        "score": 0.563024640083313,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0013",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL345__p0013__c005",
+        "score": 0.5623490810394287,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c001",
+        "score": 0.5578755736351013,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0025",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 25,
+        "best_chunk_id": "ADXL345__p0025__c002",
+        "score": 0.5516123175621033,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0038",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 38,
+        "best_chunk_id": "ADXL362__p0038__c005",
+        "score": 0.5506376624107361,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0020",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADXL345__p0020__c001",
+        "score": 0.5496906042098999,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0040",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 40,
+        "best_chunk_id": "ADXL362__p0040__c003",
+        "score": 0.5484710931777954,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0019",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADXL345__p0019__c002",
+        "score": 0.5443617701530457,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL362__p0019",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADXL362__p0019__c006",
+        "score": 0.5420929193496704,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0032",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL345__p0032__c002",
+        "score": 0.5370835065841675,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 1,
+    "top_score": 0.6741703748703003
+  },
+  {
+    "id": "X-T05",
+    "query": "Component: ADXL362. Which SPI command byte reads data from the FIFO, rather than from a register?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL362__p0021"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0041",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 41,
+        "best_chunk_id": "ADXL362__p0041__c002",
+        "score": 0.7140439748764038,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0021",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL362__p0021__c003",
+        "score": 0.6783572435379028,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c001",
+        "score": 0.6709680557250977,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0021",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL345__p0021__c001",
+        "score": 0.6612142324447632,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0032",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL362__p0032__c001",
+        "score": 0.6534000635147095,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL345__p0028",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL345__p0028__c001",
+        "score": 0.6191619038581848,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0033",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL362__p0033__c001",
+        "score": 0.6098051071166992,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0043",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 43,
+        "best_chunk_id": "ADXL362__p0043__c001",
+        "score": 0.6091996431350708,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0027",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL345__p0027__c005",
+        "score": 0.6088608503341675,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL362__p0027",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL362__p0027__c004",
+        "score": 0.6080669164657593,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL362__p0042",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 42,
+        "best_chunk_id": "ADXL362__p0042__c001",
+        "score": 0.5984101295471191,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL362__p0018",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADXL362__p0018__c001",
+        "score": 0.5960692167282104,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL362__p0017",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADXL362__p0017__c006",
+        "score": 0.5940605998039246,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0017",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7320__p0017__c003",
+        "score": 0.5603270530700684,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0022",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADXL362__p0022__c001",
+        "score": 0.5469492077827454,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL362__p0034",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL362__p0034__c002",
+        "score": 0.5427350401878357,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c001",
+        "score": 0.5411946177482605,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0007",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL362__p0007__c001",
+        "score": 0.537158727645874,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL362__p0024",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL362__p0024__c001",
+        "score": 0.5294521450996399,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0014",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL345__p0014__c003",
+        "score": 0.5269910097122192,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.7140439748764038
+  },
+  {
+    "id": "X-T06",
+    "query": "Component: ADT7410. When reading the TLOW setpoint, which byte is read first from address 0x06: the MSB or LSB?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7410__p0015"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7410__p0015",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7410__p0015__c002",
+        "score": 0.708541989326477,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7410__p0013",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7410__p0013__c003",
+        "score": 0.6945128440856934,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7420__p0015",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7420__p0015__c001",
+        "score": 0.6936320662498474,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7420__p0019",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7420__p0019__c001",
+        "score": 0.6828716993331909,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7320__p0012",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7320__p0012__c002",
+        "score": 0.6589062213897705,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c003",
+        "score": 0.6572492718696594,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7410__p0018",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7410__p0018__c002",
+        "score": 0.6496986150741577,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7420__p0018",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7420__p0018__c001",
+        "score": 0.6463915109634399,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7310__p0013",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7310__p0013__c002",
+        "score": 0.6316386461257935,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0012",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7420__p0012__c003",
+        "score": 0.628749668598175,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7410__p0019",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7410__p0019__c002",
+        "score": 0.6220376491546631,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0012",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7410__p0012__c002",
+        "score": 0.6168805360794067,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7320__p0015",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7320__p0015__c003",
+        "score": 0.6064997911453247,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7310__p0016",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7310__p0016__c003",
+        "score": 0.6018738746643066,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c003",
+        "score": 0.5968268513679504,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7320__p0013",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7320__p0013__c003",
+        "score": 0.5959863662719727,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7310__p0017",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7310__p0017__c002",
+        "score": 0.5952024459838867,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c004",
+        "score": 0.5935685038566589,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7410__p0020",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADT7410__p0020__c002",
+        "score": 0.593061089515686,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0017",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7320__p0017__c003",
+        "score": 0.5906907320022583,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 1,
+    "top_score": 0.708541989326477
+  },
+  {
+    "id": "X-T07",
+    "query": "Component: ADT7310. Which bit positions in the ID register store the silicon revision?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7310__p0016"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7320__p0015",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7320__p0015__c001",
+        "score": 0.6658976674079895,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c003",
+        "score": 0.6596051454544067,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0016",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7410__p0016__c002",
+        "score": 0.6507558226585388,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7310__p0016",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7310__p0016__c001",
+        "score": 0.637967586517334,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7420__p0014",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7420__p0014__c004",
+        "score": 0.62584388256073,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0002",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL362__p0002__c002",
+        "score": 0.6104695200920105,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7320__p0013",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7320__p0013__c001",
+        "score": 0.608863115310669,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7310__p0019",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7310__p0019__c001",
+        "score": 0.6027208566665649,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7320__p0012",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7320__p0012__c002",
+        "score": 0.5936939716339111,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7410__p0013",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7410__p0013__c002",
+        "score": 0.5932174921035767,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c001",
+        "score": 0.5922287702560425,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c001",
+        "score": 0.5864876508712769,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0012",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7420__p0012__c002",
+        "score": 0.5814144611358643,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0018",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7320__p0018__c001",
+        "score": 0.5813848376274109,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c002",
+        "score": 0.5781290531158447,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7310__p0013",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7310__p0013__c002",
+        "score": 0.577953577041626,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7420__p0016",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7420__p0016__c002",
+        "score": 0.5769696235656738,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7420__p0015",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7420__p0015__c001",
+        "score": 0.575890064239502,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7310__p0017",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7310__p0017__c002",
+        "score": 0.5745869278907776,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7410__p0012",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7410__p0012__c002",
+        "score": 0.5676113367080688,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 4,
+    "top_score": 0.6658976674079895
+  },
+  {
+    "id": "X-T08",
+    "query": "Component: ADT7320. Which bits of THYST contain the temperature hysteresis value?",
+    "category": "text",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7320__p0016"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7410__p0016",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7410__p0016__c001",
+        "score": 0.7957146763801575,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7420__p0016",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7420__p0016__c001",
+        "score": 0.7822507619857788,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7310__p0017",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7310__p0017__c001",
+        "score": 0.7574654817581177,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7320__p0016",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7320__p0016__c002",
+        "score": 0.7308622002601624,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7420__p0014",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7420__p0014__c002",
+        "score": 0.7118439674377441,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7320__p0021",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADT7320__p0021__c001",
+        "score": 0.70265132188797,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7420__p0022",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADT7420__p0022__c001",
+        "score": 0.7003597021102905,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7410__p0022",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADT7410__p0022__c001",
+        "score": 0.6873756647109985,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7310__p0022",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADT7310__p0022__c001",
+        "score": 0.6847298741340637,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7410__p0014",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7410__p0014__c002",
+        "score": 0.6806493997573853,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c003",
+        "score": 0.6459536552429199,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7320__p0013",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7320__p0013__c003",
+        "score": 0.6302023530006409,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c002",
+        "score": 0.6241112947463989,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c003",
+        "score": 0.6225510835647583,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c003",
+        "score": 0.6159665584564209,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7410__p0012",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7410__p0012__c002",
+        "score": 0.6097805500030518,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7320__p0015",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7320__p0015__c001",
+        "score": 0.6095267534255981,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7420__p0012",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7420__p0012__c003",
+        "score": 0.607108473777771,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c003",
+        "score": 0.6039610505104065,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0012",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7320__p0012__c002",
+        "score": 0.6026291847229004,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 4,
+    "top_score": 0.7957146763801575
+  },
+  {
+    "id": "X-B01",
+    "query": "Component: ADXL335. According to the specifications table, what Z-axis bandwidth is listed with no external filter?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL335__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c005",
+        "score": 0.6118700504302979,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0035",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL362__p0035__c002",
+        "score": 0.6045420169830322,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c004",
+        "score": 0.6039175987243652,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c005",
+        "score": 0.575292706489563,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c004",
+        "score": 0.5706511735916138,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c004",
+        "score": 0.5642754435539246,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0013",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL362__p0013__c005",
+        "score": 0.5640293955802917,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c002",
+        "score": 0.5609877109527588,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.5527390837669373,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0033",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL345__p0033__c002",
+        "score": 0.5514250993728638,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL326__p0003",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL326__p0003__c004",
+        "score": 0.5359506607055664,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL377__p0002",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL377__p0002__c006",
+        "score": 0.5291944742202759,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c005",
+        "score": 0.5122995972633362,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL335__p0001",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL335__p0001__c002",
+        "score": 0.5114306211471558,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0025",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 25,
+        "best_chunk_id": "ADXL345__p0025__c007",
+        "score": 0.5094318985939026,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0010",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL345__p0010__c001",
+        "score": 0.5083226561546326,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL335__p0011",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL335__p0011__c005",
+        "score": 0.5063418745994568,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL337__p0002",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL337__p0002__c003",
+        "score": 0.5053932070732117,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL337__p0001",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL337__p0001__c002",
+        "score": 0.5017229318618774,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0032",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL345__p0032__c003",
+        "score": 0.501605749130249,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 3,
+    "top_score": 0.6118700504302979
+  },
+  {
+    "id": "X-B02",
+    "query": "Component: ADXL337. What is the minimum specified zero-g voltage at XOUT and YOUT with a 3 V supply?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL337__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL335__p0004",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL335__p0004__c001",
+        "score": 0.5668991804122925,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.5648746490478516,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c007",
+        "score": 0.5637748837471008,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL337__p0002",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL337__p0002__c006",
+        "score": 0.551451563835144,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.5487980246543884,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c001",
+        "score": 0.5486276149749756,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c001",
+        "score": 0.5417424440383911,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL335__p0002",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL335__p0002__c007",
+        "score": 0.5413579344749451,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL377__p0006",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL377__p0006__c002",
+        "score": 0.532309889793396,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c001",
+        "score": 0.5312074422836304,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL337__p0004",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL337__p0004__c001",
+        "score": 0.5303714275360107,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c001",
+        "score": 0.5286076664924622,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL335__p0006",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL335__p0006__c003",
+        "score": 0.5231000185012817,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.5084130764007568,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL337__p0001",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL337__p0001__c001",
+        "score": 0.5052317380905151,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0005",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL345__p0005__c001",
+        "score": 0.5048542022705078,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0044",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 44,
+        "best_chunk_id": "ADXL362__p0044__c006",
+        "score": 0.5037151575088501,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c007",
+        "score": 0.5037112236022949,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL377__p0004",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL377__p0004__c001",
+        "score": 0.5015621781349182,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0005",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7320__p0005__c001",
+        "score": 0.5008897185325623,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 10,
+    "top_score": 0.5668991804122925
+  },
+  {
+    "id": "X-B03",
+    "query": "Component: ADXL377. What is the typical sensor resonant frequency in the frequency response specifications?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL377__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c001",
+        "score": 0.5926629304885864,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c004",
+        "score": 0.5317103266716003,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL377__p0003",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL377__p0003__c002",
+        "score": 0.5204347372055054,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c003",
+        "score": 0.515737771987915,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL377__p0007",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL377__p0007__c001",
+        "score": 0.5143179297447205,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL326__p0003",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL326__p0003__c004",
+        "score": 0.5120237469673157,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0012",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL362__p0012__c001",
+        "score": 0.509047269821167,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c004",
+        "score": 0.5060516595840454,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL362__p0005",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL362__p0005__c001",
+        "score": 0.4946941137313843,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL362__p0011",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL362__p0011__c001",
+        "score": 0.4833011329174042,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c004",
+        "score": 0.47953954339027405,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL377__p0009",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL377__p0009__c005",
+        "score": 0.4779811501502991,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c001",
+        "score": 0.47697365283966064,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL362__p0008",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL362__p0008__c001",
+        "score": 0.46626996994018555,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL377__p0002",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL377__p0002__c010",
+        "score": 0.4618406295776367,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL337__p0001",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL337__p0001__c002",
+        "score": 0.461254745721817,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL345__p0009",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL345__p0009__c001",
+        "score": 0.460548460483551,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0013",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL362__p0013__c005",
+        "score": 0.45612144470214844,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL377__p0001",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL377__p0001__c001",
+        "score": 0.4525473117828369,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL335__p0001",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL335__p0001__c002",
+        "score": 0.4479827284812927,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 3,
+    "top_score": 0.5926629304885864
+  },
+  {
+    "id": "X-B04",
+    "query": "Component: ADXL326. What is the typical sensitivity at XOUT, YOUT and ZOUT when VS is 3 V?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL326__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c002",
+        "score": 0.6614217162132263,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.6587911248207092,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.658104419708252,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL326__p0003",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL326__p0003__c001",
+        "score": 0.6443646550178528,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c007",
+        "score": 0.6302463412284851,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0008",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL362__p0008__c001",
+        "score": 0.6286536455154419,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c001",
+        "score": 0.6264929175376892,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL326__p0008",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL326__p0008__c003",
+        "score": 0.6242702007293701,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL337__p0008",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL337__p0008__c002",
+        "score": 0.6154879331588745,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL337__p0003",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL337__p0003__c003",
+        "score": 0.6140909194946289,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c003",
+        "score": 0.6132051944732666,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c001",
+        "score": 0.6035338640213013,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL335__p0008",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL335__p0008__c003",
+        "score": 0.6005936861038208,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL377__p0003",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL377__p0003__c001",
+        "score": 0.5997477173805237,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL326__p0009",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL326__p0009__c001",
+        "score": 0.5982644557952881,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c001",
+        "score": 0.5819293260574341,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0044",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 44,
+        "best_chunk_id": "ADXL362__p0044__c006",
+        "score": 0.571487545967102,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0010",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL345__p0010__c001",
+        "score": 0.5712350010871887,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL377__p0007",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL377__p0007__c003",
+        "score": 0.5675710439682007,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL326__p0006",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL326__p0006__c003",
+        "score": 0.5653311014175415,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 4,
+    "top_score": 0.6614217162132263
+  },
+  {
+    "id": "X-B05",
+    "query": "Component: ADXL345. What is the typical scale factor in full-resolution mode for all g ranges, according to Table 1?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL345__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL345__p0001",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL345__p0001__c001",
+        "score": 0.655907928943634,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c002",
+        "score": 0.6445412635803223,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL345__p0032",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL345__p0032__c003",
+        "score": 0.5942541360855103,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c009",
+        "score": 0.5800278186798096,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL345__p0027",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL345__p0027__c001",
+        "score": 0.5651183128356934,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0013",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL362__p0013__c004",
+        "score": 0.548835277557373,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0044",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 44,
+        "best_chunk_id": "ADXL362__p0044__c007",
+        "score": 0.5391952991485596,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0010",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL345__p0010__c001",
+        "score": 0.5380680561065674,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.534248948097229,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL362__p0008",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL362__p0008__c001",
+        "score": 0.5329293012619019,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0009",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL345__p0009__c001",
+        "score": 0.5316702127456665,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0033",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL345__p0033__c002",
+        "score": 0.5316454172134399,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0007",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL345__p0007__c001",
+        "score": 0.5306779146194458,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0024",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL345__p0024__c002",
+        "score": 0.5121942758560181,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c001",
+        "score": 0.4961751699447632,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0008",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL345__p0008__c001",
+        "score": 0.4925690293312073,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.4888893961906433,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c001",
+        "score": 0.48707711696624756,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0022",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADXL345__p0022__c002",
+        "score": 0.4865211248397827,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c007",
+        "score": 0.47864770889282227,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.655907928943634
+  },
+  {
+    "id": "X-B06",
+    "query": "Component: ADXL362. In the register summary table, what is the reset value of the FIFO_SAMPLES register at address 0x29?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL362__p0025"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c001",
+        "score": 0.6323913931846619,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0033",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL362__p0033__c001",
+        "score": 0.6289881467819214,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL362__p0042",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 42,
+        "best_chunk_id": "ADXL362__p0042__c004",
+        "score": 0.621927797794342,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL362__p0032",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL362__p0032__c001",
+        "score": 0.6186249852180481,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0037",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 37,
+        "best_chunk_id": "ADXL362__p0037__c001",
+        "score": 0.5985002517700195,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0027",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL362__p0027__c004",
+        "score": 0.5938512086868286,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0041",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 41,
+        "best_chunk_id": "ADXL362__p0041__c002",
+        "score": 0.5870062708854675,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c001",
+        "score": 0.5861818790435791,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL362__p0043",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 43,
+        "best_chunk_id": "ADXL362__p0043__c001",
+        "score": 0.5829487442970276,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c001",
+        "score": 0.5679793357849121,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL362__p0040",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 40,
+        "best_chunk_id": "ADXL362__p0040__c005",
+        "score": 0.5635161399841309,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0013",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7410__p0013__c001",
+        "score": 0.5614619255065918,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0021",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL345__p0021__c003",
+        "score": 0.5579665899276733,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0028",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL345__p0028__c001",
+        "score": 0.5569590926170349,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0021",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL362__p0021__c004",
+        "score": 0.546979546546936,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL362__p0029",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 29,
+        "best_chunk_id": "ADXL362__p0029__c002",
+        "score": 0.529281735420227,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c002",
+        "score": 0.5276116132736206,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7410__p0019",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7410__p0019__c001",
+        "score": 0.5274816751480103,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL362__p0035",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL362__p0035__c001",
+        "score": 0.5194348096847534,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0020",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADXL345__p0020__c001",
+        "score": 0.516677975654602,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6323913931846619
+  },
+  {
+    "id": "X-B07",
+    "query": "Component: ADT7410. What maximum pin capacitance is listed in the digital inputs specification?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7410__p0003"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7410__p0004",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7410__p0004__c003",
+        "score": 0.5813084840774536,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c004",
+        "score": 0.5717388391494751,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7420__p0007",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7420__p0007__c003",
+        "score": 0.5632556080818176,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c004",
+        "score": 0.5627048015594482,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c003",
+        "score": 0.5626733303070068,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7410__p0006",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7410__p0006__c003",
+        "score": 0.5625652074813843,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c011",
+        "score": 0.5558347702026367,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7320__p0023",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 23,
+        "best_chunk_id": "ADT7320__p0023__c001",
+        "score": 0.536424458026886,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7420__p0006",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7420__p0006__c002",
+        "score": 0.5347014665603638,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c005",
+        "score": 0.5346615314483643,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7320__p0005",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7320__p0005__c001",
+        "score": 0.5343850255012512,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0005",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7410__p0005__c001",
+        "score": 0.5338783264160156,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c002",
+        "score": 0.5324317216873169,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c003",
+        "score": 0.5319113731384277,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7310__p0001",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7310__p0001__c003",
+        "score": 0.5315966606140137,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7420__p0010",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADT7420__p0010__c004",
+        "score": 0.5301591157913208,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7410__p0009",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADT7410__p0009__c003",
+        "score": 0.5301481485366821,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7310__p0006",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7310__p0006__c003",
+        "score": 0.5295783281326294,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7420__p0024",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADT7420__p0024__c001",
+        "score": 0.5248358249664307,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0024",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADT7320__p0024__c001",
+        "score": 0.5247316956520081,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.5813084840774536
+  },
+  {
+    "id": "X-B08",
+    "query": "Component: ADT7310. What minimum data-valid-to-SCLK-edge hold time is specified (t5)?",
+    "category": "table",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7310__p0004"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7310__p0004",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7310__p0004__c002",
+        "score": 0.7361187934875488,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7320__p0004",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7320__p0004__c004",
+        "score": 0.6355618238449097,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0004",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7410__p0004__c002",
+        "score": 0.626757800579071,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0018",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADXL345__p0018__c003",
+        "score": 0.6119823455810547,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7420__p0005",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7420__p0005__c002",
+        "score": 0.5912317037582397,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL345__p0016",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADXL345__p0016__c001",
+        "score": 0.5636634230613708,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7310__p0020",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADT7310__p0020__c002",
+        "score": 0.5405565500259399,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0024",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL362__p0024__c001",
+        "score": 0.539232075214386,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7310__p0010",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADT7310__p0010__c001",
+        "score": 0.5349205732345581,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7310__p0006",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7310__p0006__c001",
+        "score": 0.5294328927993774,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7320__p0010",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADT7320__p0010__c001",
+        "score": 0.5205081701278687,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7320__p0011",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADT7320__p0011__c001",
+        "score": 0.5024031400680542,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7310__p0019",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7310__p0019__c001",
+        "score": 0.5005855560302734,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0024",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL345__p0024__c006",
+        "score": 0.49981436133384705,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7320__p0006",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7320__p0006__c002",
+        "score": 0.49774178862571716,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7320__p0019",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7320__p0019__c002",
+        "score": 0.49570372700691223,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7310__p0018",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7310__p0018__c002",
+        "score": 0.4952022135257721,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0020",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADXL345__p0020__c001",
+        "score": 0.49363863468170166,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0014",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL345__p0014__c007",
+        "score": 0.4843406081199646,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0018",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7320__p0018__c001",
+        "score": 0.48191410303115845,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 1,
+    "top_score": 0.7361187934875488
+  },
+  {
+    "id": "X-D01",
+    "query": "Component: ADXL335. In Figure 22, which acceleration-output trace is plotted highest vertically during the powered plateau, considering that the traces are offset for clarity?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL335__p0009"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0045",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 45,
+        "best_chunk_id": "ADXL362__p0045__c001",
+        "score": 0.6012786626815796,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c004",
+        "score": 0.5961248874664307,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL345__p0035",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL345__p0035__c001",
+        "score": 0.5804325342178345,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c004",
+        "score": 0.5773255228996277,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL377__p0010",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL377__p0010__c001",
+        "score": 0.5697221755981445,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c011",
+        "score": 0.558564305305481,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0007",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL345__p0007__c001",
+        "score": 0.5467783212661743,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c005",
+        "score": 0.540810227394104,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c002",
+        "score": 0.533427357673645,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0002",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL345__p0002__c015",
+        "score": 0.520501971244812,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL335__p0010",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL335__p0010__c001",
+        "score": 0.503449022769928,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL337__p0010",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL337__p0010__c001",
+        "score": 0.4976634085178375,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL362__p0015",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADXL362__p0015__c001",
+        "score": 0.48780664801597595,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL335__p0011",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL335__p0011__c007",
+        "score": 0.48717057704925537,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL377__p0008",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL377__p0008__c001",
+        "score": 0.486538290977478,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL337__p0006",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL337__p0006__c001",
+        "score": 0.48497074842453003,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0008",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL362__p0008__c001",
+        "score": 0.48340269923210144,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0001",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL345__p0001__c001",
+        "score": 0.48285558819770813,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c006",
+        "score": 0.48228126764297485,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0030",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 30,
+        "best_chunk_id": "ADXL345__p0030__c008",
+        "score": 0.4801916182041168,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6012786626815796
+  },
+  {
+    "id": "X-D02",
+    "query": "Component: ADXL326. In Figure 21, approximately how much current is consumed at a 3.5 V supply?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL326__p0009"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL326__p0009",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL326__p0009__c001",
+        "score": 0.6903911828994751,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.6615753769874573,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.6473851203918457,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c001",
+        "score": 0.5816468596458435,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0014",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL362__p0014__c001",
+        "score": 0.560014009475708,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.5570366382598877,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c001",
+        "score": 0.5389226675033569,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL377__p0006",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL377__p0006__c005",
+        "score": 0.533443808555603,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.5289803743362427,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c006",
+        "score": 0.5269302129745483,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c002",
+        "score": 0.5126012563705444,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL362__p0005",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL362__p0005__c003",
+        "score": 0.5088568925857544,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0011",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL345__p0011__c001",
+        "score": 0.5067529678344727,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c002",
+        "score": 0.5032361149787903,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0011",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL362__p0011__c001",
+        "score": 0.48857057094573975,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c006",
+        "score": 0.4868212938308716,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL337__p0002",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL337__p0002__c006",
+        "score": 0.4795669913291931,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0013",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL345__p0013__c003",
+        "score": 0.47277694940567017,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c001",
+        "score": 0.47168803215026855,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL326__p0002",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL326__p0002__c007",
+        "score": 0.4715610146522522,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 1,
+    "top_score": 0.6903911828994751
+  },
+  {
+    "id": "X-D03",
+    "query": "Component: ADXL337. In Figure 3, approximately what output voltage corresponds to the tallest histogram bin of X-axis zero-g bias?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL337__p0006"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL335__p0006",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL335__p0006__c002",
+        "score": 0.6252128481864929,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL337__p0006",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL337__p0006__c001",
+        "score": 0.6223722696304321,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL377__p0006",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL377__p0006__c002",
+        "score": 0.6103315353393555,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c004",
+        "score": 0.6077512502670288,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c004",
+        "score": 0.5980557203292847,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL326__p0006",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL326__p0006__c001",
+        "score": 0.596524715423584,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL337__p0007",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL337__p0007__c001",
+        "score": 0.58562833070755,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL335__p0007",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL335__p0007__c003",
+        "score": 0.5715646743774414,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL326__p0007",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL326__p0007__c003",
+        "score": 0.5679327249526978,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c007",
+        "score": 0.5658632516860962,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.5657168030738831,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL377__p0010",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL377__p0010__c002",
+        "score": 0.5610169768333435,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c002",
+        "score": 0.5589242577552795,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c003",
+        "score": 0.5496633052825928,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c009",
+        "score": 0.5467491745948792,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7410__p0012",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7410__p0012__c006",
+        "score": 0.5210356712341309,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0045",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 45,
+        "best_chunk_id": "ADXL362__p0045__c001",
+        "score": 0.5120232105255127,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7420__p0012",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7420__p0012__c006",
+        "score": 0.5101090669631958,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0007",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL345__p0007__c001",
+        "score": 0.508530855178833,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c001",
+        "score": 0.5079526901245117,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.6252128481864929
+  },
+  {
+    "id": "X-D04",
+    "query": "Component: ADXL362. In Figure 25, approximately what current consumption corresponds to the tallest bin in ultralow-noise mode?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL362__p0011"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0014",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL362__p0014__c001",
+        "score": 0.6532379388809204,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0011",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL362__p0011__c001",
+        "score": 0.5386129021644592,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL326__p0009",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL326__p0009__c001",
+        "score": 0.5308883786201477,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0002",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL345__p0002__c014",
+        "score": 0.530372142791748,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL345__p0033",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL345__p0033__c003",
+        "score": 0.5283941626548767,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL345__p0013",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL345__p0013__c001",
+        "score": 0.5233904719352722,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0002",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL362__p0002__c010",
+        "score": 0.5092818140983582,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c006",
+        "score": 0.5003950595855713,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL362__p0001",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL362__p0001__c003",
+        "score": 0.49713289737701416,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.4967138469219208,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL326__p0011",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL326__p0011__c004",
+        "score": 0.4940093159675598,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL362__p0005",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL362__p0005__c003",
+        "score": 0.4916837513446808,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.4909588694572449,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c003",
+        "score": 0.48779433965682983,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL337__p0011",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL337__p0011__c004",
+        "score": 0.48731112480163574,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.485520601272583,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL345__p0001",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL345__p0001__c001",
+        "score": 0.48492544889450073,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0025",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 25,
+        "best_chunk_id": "ADXL362__p0025__c008",
+        "score": 0.4817548394203186,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL362__p0015",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADXL362__p0015__c001",
+        "score": 0.47971686720848083,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL362__p0004",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL362__p0004__c003",
+        "score": 0.47328129410743713,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.6532379388809204
+  },
+  {
+    "id": "X-D05",
+    "query": "Component: ADXL377. In Figure 12, near 200 g reference acceleration, which plotted axis has the lowest output among X, Y and Z?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADXL377__p0007"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c002",
+        "score": 0.6638656258583069,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c004",
+        "score": 0.6513196229934692,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL377__p0007",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL377__p0007__c001",
+        "score": 0.639066219329834,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL377__p0010",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL377__p0010__c001",
+        "score": 0.624984622001648,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c004",
+        "score": 0.6237242221832275,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL362__p0045",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 45,
+        "best_chunk_id": "ADXL362__p0045__c001",
+        "score": 0.6235767602920532,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c011",
+        "score": 0.6212781071662903,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.605920672416687,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL337__p0008",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL337__p0008__c002",
+        "score": 0.5973595380783081,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL337__p0006",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL337__p0006__c002",
+        "score": 0.5967735052108765,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL377__p0006",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL377__p0006__c003",
+        "score": 0.5882969498634338,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL377__p0009",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL377__p0009__c007",
+        "score": 0.5856856107711792,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL362__p0008",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL362__p0008__c001",
+        "score": 0.5793973803520203,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL326__p0006",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL326__p0006__c003",
+        "score": 0.5790612697601318,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0007",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL345__p0007__c001",
+        "score": 0.5656591653823853,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0002",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL345__p0002__c015",
+        "score": 0.5584945678710938,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0002",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL362__p0002__c003",
+        "score": 0.5561578869819641,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0035",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 35,
+        "best_chunk_id": "ADXL345__p0035__c001",
+        "score": 0.5557422637939453,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL335__p0008",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADXL335__p0008__c003",
+        "score": 0.5500916838645935,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL335__p0006",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL335__p0006__c002",
+        "score": 0.5443111062049866,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 3,
+    "top_score": 0.6638656258583069
+  },
+  {
+    "id": "X-D06",
+    "query": "Component: ADT7410. In Figure 7, approximately what operating supply current is plotted at 150°C for continuous conversion at 5.5 V?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7410__p0007"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c002",
+        "score": 0.6865971088409424,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c002",
+        "score": 0.6797728538513184,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0007",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7410__p0007__c001",
+        "score": 0.648044228553772,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.6406742930412292,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7410__p0008",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7410__p0008__c002",
+        "score": 0.6198144555091858,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c006",
+        "score": 0.5895026922225952,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7310__p0008",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7310__p0008__c002",
+        "score": 0.5864585638046265,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c006",
+        "score": 0.5728083848953247,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL377__p0006",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL377__p0006__c002",
+        "score": 0.5664322972297668,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c002",
+        "score": 0.5631558299064636,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c002",
+        "score": 0.5624722242355347,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c006",
+        "score": 0.5605250000953674,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0009",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADT7420__p0009__c001",
+        "score": 0.5593456029891968,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.5590524077415466,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7420__p0004",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7420__p0004__c001",
+        "score": 0.5550844073295593,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7420__p0012",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADT7420__p0012__c007",
+        "score": 0.5544740557670593,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7310__p0007",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7310__p0007__c001",
+        "score": 0.5504879355430603,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7410__p0014",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7410__p0014__c006",
+        "score": 0.5489563941955566,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7410__p0005",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7410__p0005__c002",
+        "score": 0.5469620227813721,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.5446861982345581,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 3,
+    "top_score": 0.6865971088409424
+  },
+  {
+    "id": "X-D07",
+    "query": "Component: ADT7420. In Figure 8, approximately what operating current is plotted at a 5.5 V supply in 1 SPS mode?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7420__p0008"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c006",
+        "score": 0.7081130146980286,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c002",
+        "score": 0.6521410346031189,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.6476255655288696,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c005",
+        "score": 0.6410449743270874,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c002",
+        "score": 0.6364801526069641,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c006",
+        "score": 0.6038524508476257,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c002",
+        "score": 0.5916848182678223,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.5877582430839539,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.5755647420883179,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0004",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7420__p0004__c001",
+        "score": 0.573827862739563,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7410__p0014",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7410__p0014__c006",
+        "score": 0.5675649642944336,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0007",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7410__p0007__c001",
+        "score": 0.5588185787200928,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c017",
+        "score": 0.5562406778335571,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0001",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7320__p0001__c003",
+        "score": 0.555251955986023,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7410__p0008",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7410__p0008__c002",
+        "score": 0.5541914701461792,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c002",
+        "score": 0.5487894415855408,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7420__p0014",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7420__p0014__c005",
+        "score": 0.5480682253837585,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL326__p0009",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL326__p0009__c001",
+        "score": 0.5474583506584167,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7320__p0004",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7320__p0004__c001",
+        "score": 0.546712338924408,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0014",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7320__p0014__c003",
+        "score": 0.5461692214012146,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 2,
+    "top_score": 0.7081130146980286
+  },
+  {
+    "id": "X-D08",
+    "query": "Component: ADT7320. In Figure 7, among the 4.5 V, 5.0 V and 5.5 V traces, which supply voltage has the highest shutdown current at 150°C?",
+    "category": "diagram",
+    "answerable": true,
+    "gold_page_ids": [
+      "ADT7320__p0007"
+    ],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7410__p0008",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7410__p0008__c002",
+        "score": 0.7183405160903931,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7310__p0008",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7310__p0008__c002",
+        "score": 0.7137117981910706,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c003",
+        "score": 0.7108086943626404,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c003",
+        "score": 0.6999647617340088,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.6614869832992554,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c006",
+        "score": 0.6286500692367554,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c003",
+        "score": 0.6178953647613525,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7420__p0004",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7420__p0004__c001",
+        "score": 0.6150606870651245,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7310__p0007",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7310__p0007__c002",
+        "score": 0.6143625974655151,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c003",
+        "score": 0.613300085067749,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7410__p0007",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7410__p0007__c002",
+        "score": 0.6114513278007507,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7320__p0001",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7320__p0001__c003",
+        "score": 0.605299174785614,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7310__p0001",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7310__p0001__c002",
+        "score": 0.589692234992981,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0004",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7320__p0004__c001",
+        "score": 0.5828174352645874,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7420__p0014",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7420__p0014__c006",
+        "score": 0.5506728887557983,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c019",
+        "score": 0.5485231876373291,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7420__p0002",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7420__p0002__c020",
+        "score": 0.5448934435844421,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7410__p0002",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7410__p0002__c018",
+        "score": 0.535895824432373,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7420__p0006",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7420__p0006__c002",
+        "score": 0.5304403305053711,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c004",
+        "score": 0.53006911277771,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": 4,
+    "top_score": 0.7183405160903931
+  },
+  {
+    "id": "X-U01",
+    "query": "Component: ADXL344. What maximum output data rate is specified for this component?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c005",
+        "score": 0.6654950380325317,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0002",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL345__p0002__c013",
+        "score": 0.6630155444145203,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL345__p0033",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL345__p0033__c002",
+        "score": 0.6602456569671631,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL362__p0002",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL362__p0002__c010",
+        "score": 0.6459366083145142,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL362__p0024",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL362__p0024__c001",
+        "score": 0.643871545791626,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL345__p0025",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 25,
+        "best_chunk_id": "ADXL345__p0025__c007",
+        "score": 0.6334952712059021,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c004",
+        "score": 0.6331076622009277,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0032",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL345__p0032__c003",
+        "score": 0.6174014210700989,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c002",
+        "score": 0.6130674481391907,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0017",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADXL345__p0017__c001",
+        "score": 0.6089426279067993,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0014",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL345__p0014__c004",
+        "score": 0.6081986427307129,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0013",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL345__p0013__c001",
+        "score": 0.6081911325454712,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0001",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADXL345__p0001__c001",
+        "score": 0.597888708114624,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0011",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL345__p0011__c001",
+        "score": 0.5945098996162415,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c009",
+        "score": 0.5937131643295288,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0016",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADXL345__p0016__c003",
+        "score": 0.5931516289710999,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0005",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADXL362__p0005__c003",
+        "score": 0.5912466645240784,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0023",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 23,
+        "best_chunk_id": "ADXL362__p0023__c002",
+        "score": 0.5893152952194214,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0022",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADXL345__p0022__c005",
+        "score": 0.5878769159317017,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0015",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADXL345__p0015__c002",
+        "score": 0.58259117603302,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6654950380325317
+  },
+  {
+    "id": "X-U02",
+    "query": "Component: ADXL346. What is the typical self-test output change for the Z-axis?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL326__p0006",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL326__p0006__c003",
+        "score": 0.7396087646484375,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0034",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 34,
+        "best_chunk_id": "ADXL345__p0034__c002",
+        "score": 0.6996116638183594,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL337__p0006",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL337__p0006__c002",
+        "score": 0.6895041465759277,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0031",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 31,
+        "best_chunk_id": "ADXL345__p0031__c009",
+        "score": 0.6890637874603271,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL345__p0022",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADXL345__p0022__c005",
+        "score": 0.6720017194747925,
+        "rank": 5
+      },
+      {
+        "page_id": "ADXL335__p0012",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL335__p0012__c002",
+        "score": 0.6500111818313599,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL335__p0006",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL335__p0006__c003",
+        "score": 0.645594596862793,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c002",
+        "score": 0.6394646167755127,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL345__p0032",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 32,
+        "best_chunk_id": "ADXL345__p0032__c002",
+        "score": 0.6360349059104919,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0003",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL345__p0003__c005",
+        "score": 0.6256861686706543,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL337__p0012",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL337__p0012__c004",
+        "score": 0.619299054145813,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL362__p0010",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL362__p0010__c001",
+        "score": 0.608153760433197,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0010",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 10,
+        "best_chunk_id": "ADXL345__p0010__c001",
+        "score": 0.6008323431015015,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL335__p0003",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL335__p0003__c005",
+        "score": 0.6007956862449646,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0011",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADXL345__p0011__c001",
+        "score": 0.5911552309989929,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL345__p0027",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL345__p0027__c005",
+        "score": 0.5895577073097229,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL326__p0012",
+        "doc_id": "ADXL326",
+        "doc_name": "ADXL326.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL326__p0012__c001",
+        "score": 0.5852925777435303,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL362__p0044",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 44,
+        "best_chunk_id": "ADXL362__p0044__c006",
+        "score": 0.5837441682815552,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0033",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 33,
+        "best_chunk_id": "ADXL345__p0033__c004",
+        "score": 0.5808320045471191,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL345__p0009",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL345__p0009__c001",
+        "score": 0.5807917714118958,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.7396087646484375
+  },
+  {
+    "id": "X-U03",
+    "query": "Component: ADT7311. What is the specified temperature accuracy at 3 V?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7310__p0007",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7310__p0007__c001",
+        "score": 0.7722615599632263,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c001",
+        "score": 0.762750506401062,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c001",
+        "score": 0.7480159997940063,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7310__p0001",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7310__p0001__c002",
+        "score": 0.7368018627166748,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c001",
+        "score": 0.7345530390739441,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7320__p0001",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7320__p0001__c001",
+        "score": 0.7288354635238647,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c001",
+        "score": 0.7035433650016785,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7410__p0007",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7410__p0007__c001",
+        "score": 0.7020879983901978,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c001",
+        "score": 0.6994386911392212,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c001",
+        "score": 0.689081072807312,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c001",
+        "score": 0.6882421970367432,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c001",
+        "score": 0.6859744787216187,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL377__p0003",
+        "doc_id": "ADXL377",
+        "doc_name": "ADXL377.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADXL377__p0003__c001",
+        "score": 0.6782371997833252,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7310__p0005",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7310__p0005__c002",
+        "score": 0.6596976518630981,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7310__p0022",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 22,
+        "best_chunk_id": "ADT7310__p0022__c001",
+        "score": 0.6581628322601318,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7310__p0023",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 23,
+        "best_chunk_id": "ADT7310__p0023__c002",
+        "score": 0.6560906171798706,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7320__p0004",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7320__p0004__c001",
+        "score": 0.6475395560264587,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7310__p0013",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7310__p0013__c001",
+        "score": 0.6470760703086853,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7320__p0021",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADT7320__p0021__c001",
+        "score": 0.6459768414497375,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0005",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7320__p0005__c002",
+        "score": 0.6450157165527344,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.7722615599632263
+  },
+  {
+    "id": "X-U04",
+    "query": "Component: ADT7421. What supply current is specified in continuous conversion at 3.3 V?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7410__p0003",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7410__p0003__c006",
+        "score": 0.6780666708946228,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7420__p0003",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7420__p0003__c006",
+        "score": 0.645359456539154,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7320__p0003",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7320__p0003__c006",
+        "score": 0.6445778012275696,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7410__p0007",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7410__p0007__c001",
+        "score": 0.629523754119873,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c006",
+        "score": 0.6172956824302673,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0008",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 8,
+        "best_chunk_id": "ADT7420__p0008__c002",
+        "score": 0.6130905747413635,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7320__p0007",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7320__p0007__c002",
+        "score": 0.6124647259712219,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7320__p0001",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7320__p0001__c003",
+        "score": 0.6119200587272644,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7320__p0005",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7320__p0005__c002",
+        "score": 0.5842649340629578,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7310__p0007",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7310__p0007__c001",
+        "score": 0.5834193229675293,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7420__p0006",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7420__p0006__c002",
+        "score": 0.5774561166763306,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL337__p0009",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL337__p0009__c001",
+        "score": 0.5773872137069702,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7410__p0005",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7410__p0005__c002",
+        "score": 0.5718307495117188,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c014",
+        "score": 0.5708062052726746,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7310__p0005",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7310__p0005__c002",
+        "score": 0.5687487125396729,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7310__p0001",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7310__p0001__c002",
+        "score": 0.5674203634262085,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7420__p0004",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7420__p0004__c001",
+        "score": 0.5655843615531921,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL335__p0009",
+        "doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADXL335__p0009__c001",
+        "score": 0.5621256828308105,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7310__p0006",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7310__p0006__c003",
+        "score": 0.5590496063232422,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c003",
+        "score": 0.5564979314804077,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6780666708946228
+  },
+  {
+    "id": "X-U05",
+    "query": "Component: ADXL335. What is the reset value of its SPI POWER_CTL register?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c001",
+        "score": 0.6268306970596313,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL362__p0028",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "best_chunk_id": "ADXL362__p0028__c006",
+        "score": 0.6199424862861633,
+        "rank": 2
+      },
+      {
+        "page_id": "ADXL362__p0027",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL362__p0027__c001",
+        "score": 0.5993445515632629,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL362__p0036",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 36,
+        "best_chunk_id": "ADXL362__p0036__c001",
+        "score": 0.5914685130119324,
+        "rank": 4
+      },
+      {
+        "page_id": "ADXL345__p0013",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADXL345__p0013__c005",
+        "score": 0.5707399845123291,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c001",
+        "score": 0.5663735866546631,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL362__p0002",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADXL362__p0002__c008",
+        "score": 0.555060625076294,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL345__p0020",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADXL345__p0020__c001",
+        "score": 0.5538938045501709,
+        "rank": 8
+      },
+      {
+        "page_id": "ADXL362__p0040",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 40,
+        "best_chunk_id": "ADXL362__p0040__c003",
+        "score": 0.5535765886306763,
+        "rank": 9
+      },
+      {
+        "page_id": "ADXL345__p0025",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 25,
+        "best_chunk_id": "ADXL345__p0025__c005",
+        "score": 0.553330659866333,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0024",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADXL345__p0024__c005",
+        "score": 0.552090585231781,
+        "rank": 11
+      },
+      {
+        "page_id": "ADXL345__p0012",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 12,
+        "best_chunk_id": "ADXL345__p0012__c003",
+        "score": 0.5512329339981079,
+        "rank": 12
+      },
+      {
+        "page_id": "ADXL345__p0026",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL345__p0026__c001",
+        "score": 0.5488829612731934,
+        "rank": 13
+      },
+      {
+        "page_id": "ADXL345__p0027",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL345__p0027__c006",
+        "score": 0.5432146787643433,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL345__p0021",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL345__p0021__c004",
+        "score": 0.5431398153305054,
+        "rank": 15
+      },
+      {
+        "page_id": "ADXL362__p0019",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADXL362__p0019__c006",
+        "score": 0.5406850576400757,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c002",
+        "score": 0.5370614528656006,
+        "rank": 17
+      },
+      {
+        "page_id": "ADXL345__p0014",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL345__p0014__c002",
+        "score": 0.5353596210479736,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0004",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADXL345__p0004__c004",
+        "score": 0.5352195501327515,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL362__p0007",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL362__p0007__c001",
+        "score": 0.5340491533279419,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6268306970596313
+  },
+  {
+    "id": "X-U06",
+    "query": "Component: ADXL337. What seven-bit I2C slave address is specified for this device?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7420__p0017",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7420__p0017__c002",
+        "score": 0.6397502422332764,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7420__p0020",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 20,
+        "best_chunk_id": "ADT7420__p0020__c001",
+        "score": 0.6312242746353149,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0019",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7410__p0019__c002",
+        "score": 0.6176477670669556,
+        "rank": 3
+      },
+      {
+        "page_id": "ADXL345__p0017",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADXL345__p0017__c002",
+        "score": 0.6145527958869934,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7410__p0017",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7410__p0017__c002",
+        "score": 0.6108042001724243,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0007",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7420__p0007__c002",
+        "score": 0.5869824886322021,
+        "rank": 6
+      },
+      {
+        "page_id": "ADXL345__p0036",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 36,
+        "best_chunk_id": "ADXL345__p0036__c002",
+        "score": 0.5837838649749756,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0007",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADXL362__p0007__c001",
+        "score": 0.5647847652435303,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7420__p0002",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7420__p0002__c008",
+        "score": 0.5600663423538208,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7410__p0006",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADT7410__p0006__c001",
+        "score": 0.5582256317138672,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0006",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 6,
+        "best_chunk_id": "ADXL345__p0006__c001",
+        "score": 0.5566356182098389,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7410__p0002",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7410__p0002__c007",
+        "score": 0.5563409328460693,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c011",
+        "score": 0.543994665145874,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7420__p0024",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADT7420__p0024__c002",
+        "score": 0.5337501764297485,
+        "rank": 14
+      },
+      {
+        "page_id": "ADXL362__p0026",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 26,
+        "best_chunk_id": "ADXL362__p0026__c003",
+        "score": 0.532940685749054,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7420__p0001",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7420__p0001__c003",
+        "score": 0.5299357771873474,
+        "rank": 16
+      },
+      {
+        "page_id": "ADXL362__p0042",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 42,
+        "best_chunk_id": "ADXL362__p0042__c002",
+        "score": 0.5293207764625549,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7310__p0003",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 3,
+        "best_chunk_id": "ADT7310__p0003__c002",
+        "score": 0.5224921107292175,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0014",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADXL345__p0014__c001",
+        "score": 0.5177602767944336,
+        "rank": 19
+      },
+      {
+        "page_id": "ADXL337__p0016",
+        "doc_id": "ADXL337",
+        "doc_name": "ADXL337.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADXL337__p0016__c001",
+        "score": 0.5159876346588135,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6397502422332764
+  },
+  {
+    "id": "X-U07",
+    "query": "Component: ADT7420. Which SPI command byte initiates a burst register read?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7320__p0017",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7320__p0017__c003",
+        "score": 0.6284536123275757,
+        "rank": 1
+      },
+      {
+        "page_id": "ADT7420__p0014",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7420__p0014__c001",
+        "score": 0.6234556436538696,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0014",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7410__p0014__c001",
+        "score": 0.6020862460136414,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7320__p0013",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7320__p0013__c001",
+        "score": 0.58658766746521,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7320__p0002",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7320__p0002__c008",
+        "score": 0.5830236673355103,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7420__p0017",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7420__p0017__c003",
+        "score": 0.5762065052986145,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7420__p0019",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7420__p0019__c005",
+        "score": 0.5738028883934021,
+        "rank": 7
+      },
+      {
+        "page_id": "ADXL362__p0021",
+        "doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL362__p0021__c006",
+        "score": 0.5719126462936401,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7310__p0014",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7310__p0014__c001",
+        "score": 0.5712375640869141,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7420__p0011",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADT7420__p0011__c003",
+        "score": 0.5682159662246704,
+        "rank": 10
+      },
+      {
+        "page_id": "ADXL345__p0021",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 21,
+        "best_chunk_id": "ADXL345__p0021__c004",
+        "score": 0.5663297176361084,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7420__p0013",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7420__p0013__c002",
+        "score": 0.5649985671043396,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7420__p0015",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7420__p0015__c002",
+        "score": 0.5645037889480591,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7410__p0017",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7410__p0017__c003",
+        "score": 0.5604997873306274,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7320__p0015",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7320__p0015__c001",
+        "score": 0.5584186315536499,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7410__p0019",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7410__p0019__c002",
+        "score": 0.5558087825775146,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7420__p0018",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADT7420__p0018__c002",
+        "score": 0.5543866753578186,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7320__p0019",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 19,
+        "best_chunk_id": "ADT7320__p0019__c002",
+        "score": 0.5535427331924438,
+        "rank": 18
+      },
+      {
+        "page_id": "ADXL345__p0027",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 27,
+        "best_chunk_id": "ADXL345__p0027__c005",
+        "score": 0.5522405505180359,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7320__p0011",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 11,
+        "best_chunk_id": "ADT7320__p0011__c001",
+        "score": 0.5511311888694763,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6284536123275757
+  },
+  {
+    "id": "X-U08",
+    "query": "Component: ADT7320. What maximum I2C clock-stretching interval is specified?",
+    "category": "unanswerable",
+    "answerable": false,
+    "gold_page_ids": [],
+    "ranked_pages": [
+      {
+        "page_id": "ADT7420__p0005",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 5,
+        "best_chunk_id": "ADT7420__p0005__c001",
+        "score": 0.6459600925445557,
+        "rank": 1
+      },
+      {
+        "page_id": "ADXL345__p0018",
+        "doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 18,
+        "best_chunk_id": "ADXL345__p0018__c004",
+        "score": 0.6335139274597168,
+        "rank": 2
+      },
+      {
+        "page_id": "ADT7410__p0004",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7410__p0004__c001",
+        "score": 0.6199407577514648,
+        "rank": 3
+      },
+      {
+        "page_id": "ADT7420__p0002",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7420__p0002__c008",
+        "score": 0.5956007242202759,
+        "rank": 4
+      },
+      {
+        "page_id": "ADT7320__p0016",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7320__p0016__c002",
+        "score": 0.543136715888977,
+        "rank": 5
+      },
+      {
+        "page_id": "ADT7320__p0004",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7320__p0004__c002",
+        "score": 0.5347961187362671,
+        "rank": 6
+      },
+      {
+        "page_id": "ADT7310__p0004",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 4,
+        "best_chunk_id": "ADT7310__p0004__c001",
+        "score": 0.5331887006759644,
+        "rank": 7
+      },
+      {
+        "page_id": "ADT7320__p0009",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADT7320__p0009__c004",
+        "score": 0.5234377980232239,
+        "rank": 8
+      },
+      {
+        "page_id": "ADT7410__p0024",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 24,
+        "best_chunk_id": "ADT7410__p0024__c004",
+        "score": 0.5162184238433838,
+        "rank": 9
+      },
+      {
+        "page_id": "ADT7310__p0017",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7310__p0017__c002",
+        "score": 0.509299099445343,
+        "rank": 10
+      },
+      {
+        "page_id": "ADT7420__p0017",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 17,
+        "best_chunk_id": "ADT7420__p0017__c002",
+        "score": 0.5090367197990417,
+        "rank": 11
+      },
+      {
+        "page_id": "ADT7310__p0002",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 2,
+        "best_chunk_id": "ADT7310__p0002__c007",
+        "score": 0.5064330101013184,
+        "rank": 12
+      },
+      {
+        "page_id": "ADT7310__p0009",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADT7310__p0009__c004",
+        "score": 0.5064003467559814,
+        "rank": 13
+      },
+      {
+        "page_id": "ADT7310__p0015",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 15,
+        "best_chunk_id": "ADT7310__p0015__c003",
+        "score": 0.50623619556427,
+        "rank": 14
+      },
+      {
+        "page_id": "ADT7410__p0001",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 1,
+        "best_chunk_id": "ADT7410__p0001__c003",
+        "score": 0.5035523772239685,
+        "rank": 15
+      },
+      {
+        "page_id": "ADT7410__p0009",
+        "doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 9,
+        "best_chunk_id": "ADT7410__p0009__c002",
+        "score": 0.5019938945770264,
+        "rank": 16
+      },
+      {
+        "page_id": "ADT7320__p0014",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 14,
+        "best_chunk_id": "ADT7320__p0014__c003",
+        "score": 0.5017618536949158,
+        "rank": 17
+      },
+      {
+        "page_id": "ADT7310__p0016",
+        "doc_id": "ADT7310",
+        "doc_name": "ADT7310.pdf",
+        "page_num": 16,
+        "best_chunk_id": "ADT7310__p0016__c001",
+        "score": 0.4989752769470215,
+        "rank": 18
+      },
+      {
+        "page_id": "ADT7320__p0013",
+        "doc_id": "ADT7320",
+        "doc_name": "ADT7320.pdf",
+        "page_num": 13,
+        "best_chunk_id": "ADT7320__p0013__c004",
+        "score": 0.4976481795310974,
+        "rank": 19
+      },
+      {
+        "page_id": "ADT7420__p0007",
+        "doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 7,
+        "best_chunk_id": "ADT7420__p0007__c001",
+        "score": 0.49661412835121155,
+        "rank": 20
+      }
+    ],
+    "first_relevant_rank": null,
+    "top_score": 0.6459600925445557
+  }
+]

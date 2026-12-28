@@ -1,0 +1,6 @@
+comparison,n,gains,losses,delta,ci_low,ci_high,exact_mcnemar_p
+original D vs scoped: R@3,24,4,0,0.16666666666666666,0.041666666666666664,0.3333333333333333,0.125
+original full vs scoped auto: answer_accuracy,24,2,2,0.0,-0.125,0.16666666666666666,1
+original full vs scoped auto: task_accuracy,32,8,3,0.15625,-0.03125,0.3125,0.2265625
+original full vs scoped auto: gold_cited_correct,24,3,1,0.08333333333333333,-0.041666666666666664,0.25,0.625
+scoped full vs scoped auto: answer accuracy,24,1,0,0.041666666666666664,0.0,0.125,1

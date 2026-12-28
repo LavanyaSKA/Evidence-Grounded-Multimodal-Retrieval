@@ -1,0 +1,51 @@
+id,variant,category,answer,reference,correct,review_method
+E-B01,oracle_text,table,1.2 V,1.8 V.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B01,oracle_full_page,table,1.2 V,1.8 V.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B02,oracle_text,table,NOT_FOUND,Plus or minus 1.6 mg per degree Celsius.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B02,oracle_full_page,table,NOT_FOUND,Plus or minus 1.6 mg per degree Celsius.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B03,oracle_text,table,5.8 mV/g,5.8 mV/g.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B03,oracle_full_page,table,5.8 mV/g,5.8 mV/g.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B04,oracle_text,table,NOT_FOUND,Positive 105 mV.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B04,oracle_full_page,table,NOT_FOUND,Positive 105 mV.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B05,oracle_text,table,11,11 bits.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B05,oracle_full_page,table,11,11 bits.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B06,oracle_text,table,NOT_FOUND,550 micrograms per square root hertz.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B06,oracle_full_page,table,NOT_FOUND,550 micrograms per square root hertz.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B07,oracle_text,table,±0.8 °C,Plus or minus 0.8 degrees Celsius.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B07,oracle_full_page,table,±0.8 °C,Plus or minus 0.8 degrees Celsius.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B08,oracle_text,table,NOT_FOUND,Plus or minus 0.66 degrees Celsius.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B08,oracle_full_page,table,±0.50 °C,Plus or minus 0.66 degrees Celsius.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B09,oracle_text,table,80 ns,80 ns.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-B09,oracle_full_page,table,,80 ns.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B10,oracle_text,table,5.2 µA,25 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-B10,oracle_full_page,table,5.2 µA,25 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D01,oracle_text,diagram,NOT_FOUND,Approximately 280 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D01,oracle_full_page,diagram,NOT_FOUND,Approximately 280 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D01,oracle_region,diagram,250 µA,Approximately 280 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D02,oracle_text,diagram,NOT_FOUND,Approximately 52 percent.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D02,oracle_full_page,diagram,NOT_FOUND,Approximately 52 percent.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D02,oracle_region,diagram,50%,Approximately 52 percent.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-D03,oracle_text,diagram,Z-axis response,The X/Y-axis response.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D03,oracle_full_page,diagram,Z-axis response,The X/Y-axis response.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D03,oracle_region,diagram,Z-axis response,The X/Y-axis response.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D04,oracle_text,diagram,NOT_FOUND,Approximately 5 milliseconds.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D04,oracle_full_page,diagram,NOT_FOUND,Approximately 5 milliseconds.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D04,oracle_region,diagram,NOT_FOUND,Approximately 5 milliseconds.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D05,oracle_text,diagram,NOT_FOUND,The digital filter.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D05,oracle_full_page,diagram,NOT_FOUND,The digital filter.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D05,oracle_region,diagram,Digital Filter,The digital filter.,1,AI-assisted strict comparison; oracle supplied reference evidence
+E-D06,oracle_text,diagram,NOT_FOUND,The antialiasing filters.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D06,oracle_full_page,diagram,NOT_FOUND,The antialiasing filters.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D06,oracle_region,diagram,Axis Demodulators,The antialiasing filters.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D07,oracle_text,diagram,NOT_FOUND,Approximately 24 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D07,oracle_full_page,diagram,NOT_FOUND,Approximately 24 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D07,oracle_region,diagram,NOT_FOUND,Approximately 24 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D08,oracle_text,diagram,NOT_FOUND,Approximately 3.6 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D08,oracle_full_page,diagram,NOT_FOUND,Approximately 3.6 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D08,oracle_region,diagram,NOT_FOUND,Approximately 3.6 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D09,oracle_text,diagram,NOT_FOUND,"GND, pin 7.",0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D09,oracle_full_page,diagram,NOT_FOUND,"GND, pin 7.",0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D09,oracle_region,diagram,NOT_FOUND,"GND, pin 7.",0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D10,oracle_text,diagram,NOT_FOUND,Approximately 185 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D10,oracle_full_page,diagram,NOT_FOUND,Approximately 185 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence
+E-D10,oracle_region,diagram,NOT_FOUND,Approximately 185 microamperes.,0,AI-assisted strict comparison; oracle supplied reference evidence

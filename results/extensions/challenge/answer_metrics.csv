@@ -1,0 +1,5 @@
+variant,answerable_n,answer_correct,answer_accuracy,unanswerable_n,correct_rejections,unanswerable_rejection_rate,task_correct,task_accuracy,accepted,coverage,selective_risk,gold_page_cited,citation_accuracy_all_answerable,correct_gold_cited,correct_and_gold_cited_rate,invalid_page_id_among_accepted,crop_selected
+original_D_full_page,24,12,0.5,8,2,0.25,14,0.4375,19,0.59375,0.3684210526315789,7,0.2916666666666667,7,0.2916666666666667,2,0
+original_D_auto_region,24,12,0.5,8,2,0.25,14,0.4375,19,0.59375,0.3684210526315789,7,0.2916666666666667,7,0.2916666666666667,2,8
+scoped_full_page,24,11,0.4583333333333333,8,7,0.875,18,0.5625,14,0.4375,0.21428571428571427,8,0.3333333333333333,7,0.2916666666666667,2,0
+scoped_auto_region,24,12,0.5,8,7,0.875,19,0.59375,15,0.46875,0.2,10,0.4166666666666667,9,0.375,1,8

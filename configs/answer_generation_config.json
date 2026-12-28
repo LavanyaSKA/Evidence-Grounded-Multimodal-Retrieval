@@ -1,0 +1,44 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "top_k": 3,
+  "max_page_chars": 12000,
+  "max_new_tokens": 256,
+  "min_pixels": 200704,
+  "max_pixels": 802816,
+  "seed": 42,
+  "dtype": "float16",
+  "decoding": "greedy",
+  "prompt": "You answer technical questions using ONLY the supplied evidence pages.\nUse the exact component named in the question; never substitute similar components.\nDo not use prior knowledge, guesses, or values from unsupported operating conditions.\nIf the evidence is insufficient, return NOT_FOUND exactly.\nFor an answer, cite one supplied page_id that directly supports it.\nReturn ONLY a JSON object with these keys:\n{\"answer\":\"concise answer or NOT_FOUND\",\"page_id\":\"supplied page ID or null\",\n\"evidence_quote\":\"verbatim supporting text or null\",\n\"evidence_region\":\"specific visual location/figure or null\",\n\"bbox_norm\":[0.0,0.0,1.0,1.0]}\nFor bbox_norm provide [left,top,right,bottom] in normalized 0 to 1 page coordinates\nonly when visual evidence supports the answer, otherwise null.\nFor NOT_FOUND, all evidence and citation fields must be null.\nPreserve units, signs, and conditions. For charts a reasonable approximate value is allowed.\n",
+  "script_sha256": "53f337c2f6904f2af3a5fe9950058618c377c7ad3d47f4e9c3b8ad4ae13a3aa4",
+  "page_records_sha256": "18622dd1bd355f683e3f8228298713d51515c066e8df9bb12a6a175482dfdb81",
+  "transformers_version": "5.24.1",
+  "torch_version": "2.14.1+cu130",
+  "experiments": [
+    [
+      "A_dense",
+      "A_dense",
+      false
+    ],
+    [
+      "B_hybrid",
+      "B_hybrid",
+      false
+    ],
+    [
+      "C_reranked",
+      "C_reranked",
+      false
+    ],
+    [
+      "D_text_diagnostic",
+      "D_multimodal",
+      false
+    ],
+    [
+      "D_multimodal",
+      "D_multimodal",
+      true
+    ]
+  ],
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+}

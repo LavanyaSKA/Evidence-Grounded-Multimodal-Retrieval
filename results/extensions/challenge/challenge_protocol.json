@@ -1,0 +1,9 @@
+{
+  "split": "challenge",
+  "challenge_sha256": "2689011ffdaabbcdf71453c29a1be80a5cb6b2b567e4b6c08d46b1f0d1a7f5e2",
+  "original_extension_protocol_sha256": "96c0884efdab83beba758e5af0d3515e4041eba99c0d32dabc80b7384b1144c6",
+  "challenge_script_sha256": "8c4ca4c93b7ae620fa10589eeba657e8c51453e288d26a13a12822f8522a7d21",
+  "answer_config_sha256": "8b2e077ff194ef5b5e7ff8e0a7a33b9654c0749fe78d3861c6408d9ef625f181",
+  "visual_config_sha256": "f7d75504633d9c6d851f949699b7d6ac73d135360ad0fc08df14775774a3cf90",
+  "note": "Fresh questions on the same corpus; use original fixed rules without retuning."
+}

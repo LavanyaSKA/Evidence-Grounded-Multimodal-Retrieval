@@ -1,0 +1,14 @@
+{
+    "model_id": "vidore/colSmol-256M",
+    "page_records_sha256": "18622dd1bd355f683e3f8228298713d51515c066e8df9bb12a6a175482dfdb81",
+    "page_count": 239,
+    "dtype": "float16",
+    "image_batch_size": 2,
+    "device": "Tesla T4",
+    "model_revision": "c79b633e17e060cc109b11aa2bf92a1517d3bd6f",
+    "rrf_k": 60,
+    "rerank_pool": "Config C top 20",
+    "fusion": "equal_weight_rrf_cross_encoder_rank_and_visual_maxsim_rank",
+    "benchmark_version": 2,
+    "latency_scope": "visual reranking with cached Config C candidates, not end-to-end"
+}

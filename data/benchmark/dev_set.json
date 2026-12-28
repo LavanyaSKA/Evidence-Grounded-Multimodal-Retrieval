@@ -1,0 +1,270 @@
+[
+    {
+        "id": "D-T01",
+        "split": "dev",
+        "query": "Component: ADXL335. How is displacement of the internal moving mass converted into an electrical sensing signal?",
+        "category": "text",
+        "answerable": true,
+        "ground_truth_answer": "The moving mass changes a differential capacitance, producing an electrical signal proportional to acceleration.",
+        "target_doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 10,
+        "gold_page_ids": [
+            "ADXL335__p0010"
+        ],
+        "evidence_locator": "Theory of operation",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "How is displacement of the internal moving mass converted into an electrical sensing signal?"
+    },
+    {
+        "id": "D-T02",
+        "split": "dev",
+        "query": "Component: ADXL345. When activity and inactivity detection are both enabled and the link bit is set, when does activity detection begin?",
+        "category": "text",
+        "answerable": true,
+        "ground_truth_answer": "After inactivity has been detected.",
+        "target_doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 26,
+        "gold_page_ids": [
+            "ADXL345__p0026",
+            "ADXL345__p0030"
+        ],
+        "evidence_locator": "Link bit and link mode sections",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "When activity and inactivity detection are both enabled and the link bit is set, when does activity detection begin?"
+    },
+    {
+        "id": "D-T03",
+        "split": "dev",
+        "query": "Component: ADXL362. What happens to the interrupt pins after executing a soft reset?",
+        "category": "text",
+        "answerable": true,
+        "ground_truth_answer": "They enter a high-impedance mode and are held at a valid state by bus keepers.",
+        "target_doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 28,
+        "gold_page_ids": [
+            "ADXL362__p0028"
+        ],
+        "evidence_locator": "Soft reset register",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "What happens to the interrupt pins after executing a soft reset?"
+    },
+    {
+        "id": "D-B01",
+        "split": "dev",
+        "query": "Component: ADXL335. What storage temperature range is listed in the absolute maximum ratings table?",
+        "category": "table",
+        "answerable": true,
+        "ground_truth_answer": "Minus 65 to positive 150 degrees Celsius.",
+        "target_doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 4,
+        "gold_page_ids": [
+            "ADXL335__p0004"
+        ],
+        "evidence_locator": "Table 2, storage temperature range",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "What storage temperature range is listed in the absolute maximum ratings table?"
+    },
+    {
+        "id": "D-B02",
+        "split": "dev",
+        "query": "Component: ADXL345. Which FIFO mode is selected when bits D7 and D6 are both set to 1?",
+        "category": "table",
+        "answerable": true,
+        "ground_truth_answer": "Trigger mode.",
+        "target_doc_id": "ADXL345",
+        "doc_name": "ADXL345.pdf",
+        "page_num": 28,
+        "gold_page_ids": [
+            "ADXL345__p0028"
+        ],
+        "evidence_locator": "Table 37, FIFO modes",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "Which FIFO mode is selected when bits D7 and D6 are both set to 1?"
+    },
+    {
+        "id": "D-B03",
+        "split": "dev",
+        "query": "Component: ADT7410. What is the minimum SCL low pulse width in the I2C timing specifications?",
+        "category": "table",
+        "answerable": true,
+        "ground_truth_answer": "1.3 microseconds.",
+        "target_doc_id": "ADT7410",
+        "doc_name": "ADT7410.pdf",
+        "page_num": 4,
+        "gold_page_ids": [
+            "ADT7410__p0004"
+        ],
+        "evidence_locator": "Table 2, tLOW",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "numeric",
+            "expected_value": 1.3,
+            "absolute_tolerance": 0.0,
+            "unit": "us"
+        },
+        "negative_type": null,
+        "original_query": "What is the minimum SCL low pulse width in the I2C timing specifications?"
+    },
+    {
+        "id": "D-D01",
+        "split": "dev",
+        "query": "Component: ADXL335. In the top-view pin configuration drawing, toward which edge of the package does the positive X-axis arrow point?",
+        "category": "diagram",
+        "answerable": true,
+        "ground_truth_answer": "The bottom edge, toward pins 5 to 8.",
+        "target_doc_id": "ADXL335",
+        "doc_name": "ADXL335.pdf",
+        "page_num": 5,
+        "gold_page_ids": [
+            "ADXL335__p0005"
+        ],
+        "evidence_locator": "Figure 2",
+        "gold_region_norm": [
+            0.38,
+            0.14,
+            0.63,
+            0.37
+        ],
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "In the top-view pin configuration drawing, toward which edge of the package does the positive X-axis arrow point?"
+    },
+    {
+        "id": "D-D02",
+        "split": "dev",
+        "query": "Component: ADXL362. In the wake-up mode current consumption histogram, approximately what percentage of the population is represented by the tallest bin?",
+        "category": "diagram",
+        "answerable": true,
+        "ground_truth_answer": "Approximately 64 percent.",
+        "target_doc_id": "ADXL362",
+        "doc_name": "ADXL362.pdf",
+        "page_num": 11,
+        "gold_page_ids": [
+            "ADXL362__p0011"
+        ],
+        "evidence_locator": "Figure 26",
+        "gold_region_norm": [
+            0.54,
+            0.09,
+            0.93,
+            0.35
+        ],
+        "grading": {
+            "type": "numeric",
+            "expected_value": 64.0,
+            "absolute_tolerance": 5.0,
+            "unit": "percent"
+        },
+        "negative_type": null,
+        "original_query": "In the wake-up mode current consumption histogram, approximately what percentage of the population is represented by the tallest bin?"
+    },
+    {
+        "id": "D-D03",
+        "split": "dev",
+        "query": "Component: ADT7420. Which two temperature comparators feed the INT output in the functional block diagram?",
+        "category": "diagram",
+        "answerable": true,
+        "ground_truth_answer": "THIGH and TLOW.",
+        "target_doc_id": "ADT7420",
+        "doc_name": "ADT7420.pdf",
+        "page_num": 1,
+        "gold_page_ids": [
+            "ADT7420__p0001"
+        ],
+        "evidence_locator": "Figure 1",
+        "gold_region_norm": [
+            0.15,
+            0.67,
+            0.87,
+            0.88
+        ],
+        "grading": {
+            "type": "semantic"
+        },
+        "negative_type": null,
+        "original_query": "Which two temperature comparators feed the INT output in the functional block diagram?"
+    },
+    {
+        "id": "D-U01",
+        "split": "dev",
+        "query": "Component: ADXL312. What is the maximum selectable measurement range of this component?",
+        "category": "unanswerable",
+        "answerable": false,
+        "ground_truth_answer": "NOT_FOUND",
+        "target_doc_id": "ADXL312",
+        "doc_name": null,
+        "page_num": null,
+        "gold_page_ids": [],
+        "evidence_locator": "Component outside the fixed document corpus.",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "abstention"
+        },
+        "negative_type": "out_of_corpus",
+        "original_query": "What is the maximum selectable measurement range of the ADXL312?"
+    },
+    {
+        "id": "D-U02",
+        "split": "dev",
+        "query": "Component: ADXL326. What is the register address used to configure the digital interrupt mapping on this component?",
+        "category": "unanswerable",
+        "answerable": false,
+        "ground_truth_answer": "NOT_FOUND",
+        "target_doc_id": "ADXL326",
+        "doc_name": null,
+        "page_num": null,
+        "gold_page_ids": [],
+        "evidence_locator": "Analog-output device; no documented digital interrupt mapping register.",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "abstention"
+        },
+        "negative_type": "unsupported_feature",
+        "original_query": "What is the register address used to configure the digital interrupt mapping on the ADXL326?"
+    },
+    {
+        "id": "D-U03",
+        "split": "dev",
+        "query": "Component: ADT7320. What is the I2C address of this component when A0 is low and A1 is high?",
+        "category": "unanswerable",
+        "answerable": false,
+        "ground_truth_answer": "NOT_FOUND",
+        "target_doc_id": "ADT7320",
+        "doc_name": null,
+        "page_num": null,
+        "gold_page_ids": [],
+        "evidence_locator": "SPI temperature sensor; wrong interface premise.",
+        "gold_region_norm": null,
+        "grading": {
+            "type": "abstention"
+        },
+        "negative_type": "unsupported_feature",
+        "original_query": "What is the I2C address of the ADT7320 when A0 is low and A1 is high?"
+    }
+]

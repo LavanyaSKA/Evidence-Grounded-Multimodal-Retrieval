@@ -1,0 +1,163 @@
+{
+  "benchmark_version": 2,
+  "selection_split": "dev",
+  "heldout_split": "eval",
+  "retrieval_depth": 20,
+  "answer_evidence_page_count": 3,
+  "settings": {
+    "retrieval_config": {
+      "benchmark_version": 2,
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "dense_index_hash": "1466212dd73d144d451c4ece0c6dfd03010855953ee8123cc1884bfd2338993d",
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75,
+      "rrf_k": 60,
+      "page_aggregation": "maximum_chunk_score",
+      "reranker_candidate_depth": 20,
+      "final_retrieval_depth": 3
+    },
+    "reranker_config": {
+      "model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "candidate_depth": 20,
+      "max_chunks_per_page": 2,
+      "max_length": 512,
+      "batch_size": 16,
+      "activation": "identity",
+      "score_type": "raw_logit",
+      "page_aggregation": "maximum_chunk_logit",
+      "device": "cpu",
+      "model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "dense_index_hash": "1466212dd73d144d451c4ece0c6dfd03010855953ee8123cc1884bfd2338993d",
+      "benchmark_version": 2
+    },
+    "visual_retrieval_config": {
+      "model_id": "vidore/colSmol-256M",
+      "page_records_sha256": "18622dd1bd355f683e3f8228298713d51515c066e8df9bb12a6a175482dfdb81",
+      "page_count": 239,
+      "dtype": "float16",
+      "image_batch_size": 2,
+      "device": "Tesla T4",
+      "model_revision": "c79b633e17e060cc109b11aa2bf92a1517d3bd6f",
+      "rrf_k": 60,
+      "rerank_pool": "Config C top 20",
+      "fusion": "equal_weight_rrf_cross_encoder_rank_and_visual_maxsim_rank",
+      "benchmark_version": 2,
+      "latency_scope": "visual reranking with cached Config C candidates, not end-to-end"
+    }
+  },
+  "input_sha256": {
+    "configs/retrieval_config.json": "ec01d3c7acaab494fcf5c75e1b6d1367c9fb965de0c3dd2a04834932ab9ee477",
+    "configs/reranker_config.json": "d53eabed4c91d7dc89cf436a89c7bccd88b52c4d28da2f7108953bc91e126c57",
+    "configs/visual_retrieval_config.json": "f7d75504633d9c6d851f949699b7d6ac73d135360ad0fc08df14775774a3cf90",
+    "results/predictions/retrieval_C_reranked_dev.json": "cf4a940994ec0486ed9094e06712fc035c99d217a90006910f6f3a97560a8225",
+    "results/predictions/retrieval_D_multimodal_dev.json": "14d6d8d6bdacf9b5ce217f057edc36ac8434e3b2e4c0b072e13dc81b8cc05855",
+    "data/benchmark/benchmark_manifest.json": "27273d478981c1e04d14c52bf6e76061156174c9364647563399c218afc5560a"
+  },
+  "abstention": {
+    "score": "maximum raw Config C cross-encoder logit",
+    "accept_rule": "score >= threshold",
+    "selection_objective": "development balanced accuracy; ties favor coverage",
+    "chosen": {
+      "threshold": 5.7248382568359375,
+      "balanced_accuracy": 0.7222222222222222,
+      "answerable_acceptance": 0.4444444444444444,
+      "unanswerable_rejection": 1.0,
+      "coverage": 0.3333333333333333
+    },
+    "development_sweep": [
+      {
+        "threshold": 0.7555515766143799,
+        "balanced_accuracy": 0.5,
+        "answerable_acceptance": 1.0,
+        "unanswerable_rejection": 0.0,
+        "coverage": 1.0
+      },
+      {
+        "threshold": 1.8622081279754639,
+        "balanced_accuracy": 0.4444444444444444,
+        "answerable_acceptance": 0.8888888888888888,
+        "unanswerable_rejection": 0.0,
+        "coverage": 0.9166666666666666
+      },
+      {
+        "threshold": 2.0490328073501587,
+        "balanced_accuracy": 0.3888888888888889,
+        "answerable_acceptance": 0.7777777777777778,
+        "unanswerable_rejection": 0.0,
+        "coverage": 0.8333333333333334
+      },
+      {
+        "threshold": 2.784626841545105,
+        "balanced_accuracy": 0.3333333333333333,
+        "answerable_acceptance": 0.6666666666666666,
+        "unanswerable_rejection": 0.0,
+        "coverage": 0.75
+      },
+      {
+        "threshold": 3.64617121219635,
+        "balanced_accuracy": 0.5,
+        "answerable_acceptance": 0.6666666666666666,
+        "unanswerable_rejection": 0.3333333333333333,
+        "coverage": 0.6666666666666666
+      },
+      {
+        "threshold": 3.8532010316848755,
+        "balanced_accuracy": 0.4444444444444444,
+        "answerable_acceptance": 0.5555555555555556,
+        "unanswerable_rejection": 0.3333333333333333,
+        "coverage": 0.5833333333333334
+      },
+      {
+        "threshold": 4.5431870222091675,
+        "balanced_accuracy": 0.6111111111111112,
+        "answerable_acceptance": 0.5555555555555556,
+        "unanswerable_rejection": 0.6666666666666666,
+        "coverage": 0.5
+      },
+      {
+        "threshold": 5.277622222900391,
+        "balanced_accuracy": 0.5555555555555556,
+        "answerable_acceptance": 0.4444444444444444,
+        "unanswerable_rejection": 0.6666666666666666,
+        "coverage": 0.4166666666666667
+      },
+      {
+        "threshold": 5.7248382568359375,
+        "balanced_accuracy": 0.7222222222222222,
+        "answerable_acceptance": 0.4444444444444444,
+        "unanswerable_rejection": 1.0,
+        "coverage": 0.3333333333333333
+      },
+      {
+        "threshold": 6.129242181777954,
+        "balanced_accuracy": 0.6666666666666666,
+        "answerable_acceptance": 0.3333333333333333,
+        "unanswerable_rejection": 1.0,
+        "coverage": 0.25
+      },
+      {
+        "threshold": 6.402799367904663,
+        "balanced_accuracy": 0.6111111111111112,
+        "answerable_acceptance": 0.2222222222222222,
+        "unanswerable_rejection": 1.0,
+        "coverage": 0.16666666666666666
+      },
+      {
+        "threshold": 7.115904092788696,
+        "balanced_accuracy": 0.5555555555555556,
+        "answerable_acceptance": 0.1111111111111111,
+        "unanswerable_rejection": 1.0,
+        "coverage": 0.08333333333333333
+      },
+      {
+        "threshold": 8.558000087738037,
+        "balanced_accuracy": 0.5,
+        "answerable_acceptance": 0.0,
+        "unanswerable_rejection": 1.0,
+        "coverage": 0.0
+      }
+    ],
+    "note": "A threshold is not a calibrated probability; development n=12."
+  }
+}

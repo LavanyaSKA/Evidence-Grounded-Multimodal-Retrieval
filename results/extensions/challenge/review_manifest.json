@@ -1,0 +1,15 @@
+{
+  "review_method": "AI-assisted, unblinded reference comparison; no independent human adjudication",
+  "grading": "Only answer field graded; correct citation separate. Numeric tolerances fixed before inference. Correct rejection requires NOT_FOUND.",
+  "sha256": {
+    "results/extensions/challenge/answer_review.csv": "70c7002b05d9ab4b3c42e52101b693a6c8e1d66b733b24bf99e96fefba759888",
+    "results/extensions/challenge/challenge_answers.json": "13955e3cc78e1786371833facd0c1e9ee32acd1c94aa52ea10141a94be52c543",
+    "results/extensions/challenge/challenge_protocol.json": "bd67f4275d05a79b570a661dffe6abb3152287ce5adef621cbaadaf24a3fe7c3",
+    "results/extensions/challenge/original_D_rankings.json": "8e585c9398858e7300963085576112e998f86a792a662786bc50315963060e01",
+    "results/extensions/challenge/extension_rankings.json": "38203490ba32c405186d1ccff2c169858f737aba85d78ce4eed5d30c0fe6c70d",
+    "results/predictions/retrieval_A_dense_challenge.json": "2e748b86c2ee345ddd7569824974d13c1f54531e6d619724d508965a37b9d182",
+    "results/predictions/retrieval_BM25_only_challenge.json": "8495ad36bdf3e43d598ced3615676e8e2a2ceadbe69cff0555815c2b07d5ff1e",
+    "results/predictions/retrieval_B_hybrid_challenge.json": "6cec26eac97819c0c61bd34f831f7806718c5de9149b85405ceb41e596f2337a",
+    "results/predictions/retrieval_C_reranked_challenge.json": "0f3cfbed3451c8a212679e202828fd948ca33ffd22cc706dde9afa395a7fd0fe"
+  }
+}
